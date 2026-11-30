@@ -1,0 +1,3 @@
+bus_id,team7_connection_capacity_mw,aggregate_load_mw,team7_generator_capacity_mw,aggregate_generator_mw,team7_storage_power_mw,aggregate_storage_power_mw,team7_storage_energy_mwh,aggregate_storage_energy_mwh,numeric_comparison,interpretation_status
+6141,500,500,97,97,99,99,396,396,"Exact numeric match across all four measures","Strongly suggests Team 7 is represented at this bus, but source documentation does not establish field semantics or team inclusion"
+ALL_OTHER_BUSES,"","","","","","","","","Not reconcilable to Team 7 because aggregate file has no team IDs or site-level records","No team ownership mapping available"

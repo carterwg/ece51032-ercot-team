@@ -1,0 +1,13 @@
+﻿{
+  "path": "submissions\\week1\\team07_week1_sub1.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "7",
+  "submission_id": null,
+  "row_count": 1,
+  "bus_count": 1,
+  "generator_count": 1,
+  "storage_count": 1,
+  "site_count": 1,
+  "horizon": null
+}
