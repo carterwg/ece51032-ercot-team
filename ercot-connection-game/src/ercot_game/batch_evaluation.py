@@ -134,6 +134,10 @@ class BatchScoringRules:
     max_generator_to_connection_ratio: float = 1.0
     # Cap on a team's total connection capacity per submission (None: no cap).
     max_team_connection_capacity_mw: float | None = None
+    # Grid purchases are settled at min(LMP, cap): a congested line can raise
+    # a bus's LMP far above any offer, and ERCOT caps settlement prices
+    # (None: no cap).
+    energy_price_cap_per_mwh: float | None = None
 
     def __post_init__(self) -> None:
         for field_name in ("it_value_per_mwh", "energy_price_per_mwh", "period_weight_hours"):
@@ -162,6 +166,8 @@ class BatchScoringRules:
                 self.max_team_connection_capacity_mw,
                 positive=True,
             )
+        if self.energy_price_cap_per_mwh is not None:
+            _validate_rule_number("energy_price_cap_per_mwh", self.energy_price_cap_per_mwh, positive=True)
         _validate_rule_number("site_cost_per_site", self.site_cost_per_site, nonnegative=True)
         _validate_rule_number("site_cost_per_mw", self.site_cost_per_mw, nonnegative=True)
         _validate_rule_number("infeasible_score", self.infeasible_score)
@@ -289,7 +295,7 @@ class ProjectionDiagnostics:
     total_projected_load_mwh: float
     proportional_fair_utility: float
     total_load_tolerance_mwh: float
-    objective: str = "utilitarian_max_served_capacity"
+    objective: str = "utilitarian_max_grid_request"
     cap_policy: dict[str, float] = field(default_factory=dict)
     site_fraction_by_team: dict[str, dict[str, float]] = field(default_factory=dict)
 
@@ -353,6 +359,11 @@ def load_scoring_rules(
             None
             if payload.get("max_team_connection_capacity_mw") is None
             else float(payload["max_team_connection_capacity_mw"])
+        ),
+        energy_price_cap_per_mwh=(
+            None
+            if payload.get("energy_price_cap_per_mwh") is None
+            else float(payload["energy_price_cap_per_mwh"])
         ),
     )
 
@@ -596,7 +607,7 @@ def _score_team(
 
             def settlement_price(bus_id: str) -> float:
                 if bus_id in lmp_by_bus:
-                    return max(0.0, float(lmp_by_bus[bus_id]))
+                    return capped_lmp(float(lmp_by_bus[bus_id]), rules.energy_price_cap_per_mwh)
                 if period_index >= len(rules.energy_price_per_mwh):
                     raise ValueError(
                         "Submission 2 requires a dispatch LMP for every grid purchase "
@@ -698,6 +709,12 @@ def _score_team(
         competition_scope="joint",
         submission_key=submission_key,
     )
+
+
+def capped_lmp(lmp: float, cap: float | None) -> float:
+    """Settlement price of a grid purchase: the LMP floored at 0 and capped."""
+    price = max(0.0, lmp)
+    return price if cap is None else min(price, cap)
 
 
 def _energy_cost_enabled(submission_number: int | None, energy_cost_enabled: bool | None) -> bool:
@@ -1056,6 +1073,13 @@ def _allocation_sites(
     return tuple(sites)
 
 
+# The site allocation starts each day's LP with network rows in this many
+# hours of least generation reserve and adds hours until the full day fits
+# (tools.activsg2000.allocation._Day); the allocation is the same, about
+# five times faster on the 11-team test.  None solves every hour throughout.
+ALLOCATION_SCREENED_HOURS: int | None = 4
+
+
 def _utilitarian_allocation(
     artifact_dir: str | Path,
     plans: Sequence[TeamPlan],
@@ -1064,6 +1088,7 @@ def _utilitarian_allocation(
     *,
     time_step_hours: float = 1.0,
     workers: int = 1,
+    screened_hours: int | None = None,
     **dispatch_options,
 ) -> FairProjectionResult | None:
     """Allocate the sites when the full plans do not fit together.
@@ -1096,6 +1121,9 @@ def _utilitarian_allocation(
             time_step_hours=time_step_hours,
             block_periods=block_periods,
             workers=workers,
+            solver_backend=dispatch_options.get("storage_solver_backend", "auto"),
+            solver_threads=dispatch_options.get("storage_solver_threads", 1),
+            screened_hours=screened_hours,
         )
     except (DCOPFInfeasible, DCOPFUnresolved, ValueError, OSError):
         return None
@@ -1168,9 +1196,10 @@ def _utilitarian_allocation(
             _FAIR_PROJECTION_TOTAL_LOAD_TOLERANCE,
             sum(requested_loads.values()) * _FAIR_PROJECTION_TOTAL_LOAD_TOLERANCE,
         ),
-        objective="utilitarian_max_served_capacity",
+        objective="utilitarian_max_grid_request",
         cap_policy={
             "max_total_capacity_mw": allocation.max_total_capacity_mw,
+            "max_grid_capacity_mw": allocation.max_grid_capacity_mw,
             "total_capacity_mw": sum(projected_capacity.values()),
             "requested_capacity_mw": allocation.requested_capacity_mw,
             "iterations": float(allocation.iterations),
@@ -1405,6 +1434,7 @@ def evaluate_csv_batch(
     submission_number: int | None = None,
     energy_cost_enabled: bool | None = None,
     reserved_site_ids_by_team: Mapping[str, Iterable[str]] | None = None,
+    allocation_screened_hours: int | None = ALLOCATION_SCREENED_HOURS,
 ) -> BatchEvaluation:
     """Collect and score valid submissions with deterministic failure isolation.
 
@@ -1601,6 +1631,7 @@ def evaluate_csv_batch(
                 storage_solver_backend=storage_solver_backend,
                 storage_wall_time_limit_seconds=storage_wall_time_limit_seconds,
                 storage_max_iterations=storage_max_iterations,
+                screened_hours=allocation_screened_hours,
             )
             if projection is not None:
                 dispatch = projection.dispatch

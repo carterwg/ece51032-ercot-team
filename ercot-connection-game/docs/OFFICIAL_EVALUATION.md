@@ -146,7 +146,14 @@ or visualization (the grid map reads its line loading).
 periods without storage are solved in `N` threads, and the site allocation
 solves its five daily load-shedding LPs in up to five worker processes (one
 per day, each with its own model, so the fractions do not depend on `N`; the
-tie-break makes them unique). The
+tie-break makes them unique). `--solver-backend` and `--solver-threads` also
+apply to these daily LPs (`auto`: Gurobi when licensed, otherwise HiGHS).
+The allocation first solves each day with network rows in only its
+`--allocation-screened-hours` hours of least generation reserve (default 4).
+It checks each converged point against the full 24-hour LPs and adds the hours
+that shed load, until the full LPs fit. The allocation is the same as solving
+every hour throughout, which `--allocation-screened-hours 0` does; on the
+11-team test it was about five times faster (98 s against 460 s). The
 Benders recourse inside one dispatch stays serial: parallel recourse threads
 warm-start the recourse models in a scheduling-dependent order and can move a
 result at solver tolerance. Use at most the cores you may occupy.
@@ -193,7 +200,7 @@ Every row is one site. The file has no `period`, hourly `load_mw`,
 horizon rows. `bus_id` must exist in the selected block's `bus.csv`.
 Generator capacity cannot exceed connection capacity (G <= C; a site may run
 off the grid), a generator may run in every hour, the sites of one file add up
-to at most 1,000 MW of connection capacity, and storage is either zero or has
+to at most 1,500 MW of connection capacity, and storage is either zero or has
 energy equal to four times power (B = 4P).
 Co-located private generators of different teams share the bus's private
 generation in proportion to their capacity. The LP fixes only each bus's
@@ -203,6 +210,23 @@ around each generator's caps (capacity and segment structure, and its team's
 own load at the bus). Bus totals, flows, LMPs and the objective are unchanged.
 A bus whose proportional split cannot be applied keeps the solver split and is
 listed under `generator_split_fallbacks` in the evaluation metadata.
+
+Equally priced team generators at *different* buses are interchangeable too
+whenever the network lets their output move, so the LP's split among them
+depended on the solver's column order, which follows the generator (and so
+site) IDs: renaming sites could move generator operating cost between teams.
+Before the co-located split, every period in which some cost segment is shared
+by two or more team generators and is neither empty nor full is solved again:
+the period's cost is held at the LP optimum (relative 1e-9) and storage at
+its solved schedule, and the evaluator minimizes
+`sum_g (output_g)^2 / G_g` over team generators. This runs equally priced
+generators at the same fraction of their capacity wherever bounds and lines
+allow, and is strictly convex in their outputs, so the split no longer
+depends on IDs or file order. LMPs are kept from the LP (they stay valid
+prices for any optimal dispatch); generation, angles and flows come from the
+second solve. The QP is solved with Gurobi's barrier when licensed (HiGHS's
+QP solver otherwise); a period whose QP fails keeps the LP split and is listed
+in `generator_split_fallbacks` with reason `qp_unsolved`.
 
 Run the student-facing checker:
 
@@ -271,8 +295,9 @@ The active coefficients are:
 | Team-generator curve | 80 / 150 / 250 over 25% / 50% / 25% | USD/MWh | Source-informed convex curve for colocated natural-gas engines/turbines with standby/scarcity premium. |
 | Generator capital | 2,000,000 | USD/MW | Installed on-site gas engines/aeroderivative turbines about $1,700–2,000/kW (Rabobank 2026); EIA-based Texas PUC filing figures: aeroderivative about $1,430/kW, internal-combustion engines about $2,240/kW. |
 | Generator cap | 1.0 | fraction of connection capacity | `max_generator_to_connection_ratio`: G <= C, no run-hour limit; a site with G = C runs off the grid. A rules file that sets `generator_daily_energy_hours` is rejected. |
-| Team connection cap | 1,000 | MW per team per submission | `max_team_connection_capacity_mw`; a file above it is rejected. |
-| Reference plan B | 49.67 | billion USD | Final score (sum of W2S1, W2S2, W3S1, W3S2) of one team alone running 1,000 MW off the grid (G = C): 24.84B + 0 + 24.84B + 0; computed analytically (`data/teaching/reference_plan/`). |
+| Team connection cap | 1,500 | MW per team per submission | `max_team_connection_capacity_mw` (500 MW in Week 1); a file above it is rejected. |
+| Settlement price cap | 5,000 | USD/MWh | `energy_price_cap_per_mwh`: Week 3 grid purchases are settled at the joint-dispatch LMP floored at 0 and capped at $5,000/MWh (ERCOT's offer cap). |
+| Reference plan B | 74.51 | billion USD | Final score (sum of W2S1, W2S2, W3S1, W3S2) of one team alone running 1,500 MW off the grid (G = C): 37.25B + 0 + 37.25B + 0; computed analytically (`data/teaching/reference_plan/`). |
 | Connection-site cost | 25,000,000 | USD/MW | AI-data-center facility-capital proxy, not a universal grid-interconnection tariff; informed by JLL and Morgan Stanley. |
 | Storage power capital | 400,000 | USD/MW | Rounded component of NREL's 2028 moderate four-hour projection. |
 | Storage energy capital | 250,000 | USD/MWh | Rounded component of the same NREL projection. |
@@ -283,7 +308,8 @@ The active coefficients are:
 
 The rules file contains a 120-period constant IT-value vector. Week 3
 settlement uses the LMP
-from the selected joint dispatch, not a student-chosen price vector. Existing
+from the selected joint dispatch, not a student-chosen price vector, floored at
+0 and capped at $5,000/MWh. Existing
 public generators use dataset marginal costs; team-built generators use the
 common convex curve above.
 
@@ -295,17 +321,24 @@ the valid joint request is infeasible, the evaluator allocates the sites:
 - every site `s` (of any team) gets a fraction `alpha_s` in [0, 1] that scales
   its connection capacity, generator capacity, storage power and storage
   energy together; different sites of one team can get different fractions;
-- stage 1 maximizes the total served capacity `sum_s alpha_s C_s` subject to
-  the joint DCOPF in all 120 periods (storage cycling daily from half full,
-  each team's generator and storage serving only its own load at the bus);
-- stage 2 breaks ties by minimizing `sum_s C_s (1 - alpha_s)^2` at the
+- stage 1 maximizes the total grid request served, `sum_s alpha_s w_s` with
+  `w_s = C_s - G_s`, subject to the joint DCOPF in all 120 periods (storage
+  cycling daily from half full, each team's generator and storage serving
+  only its own load at the bus). A site's generator is behind the meter, so
+  only `C_s - G_s` is a request to the grid; storage is dispatched by the
+  grid and is not subtracted. A site with `G_s = C_s` gets the floor weight
+  `1e-6 C_s` so that its fraction is determined (it is always 1);
+- stage 2 breaks ties by minimizing `sum_s w_s (1 - alpha_s)^2` at the
   stage-1 total (within a relative 1e-7); the objective is strictly convex, so
-  the allocation is unique and solver-independent;
+  the allocation is unique and solver-independent, and sites that tie in
+  stage 1 get the same fraction;
 - there is no minimum allocation, and capital is charged on the allocated
   capacities.
 
-The rule favors sites that need the least network per MW served: a site with
-G = C needs none and is never cut. The fractions are the same in every period,
+The rule favors sites that use the least of the bottleneck per grid MW (for
+example buses with small shift factors on it, or a battery that moves the
+site's draw out of the tightest hours); a site's own generation does not buy
+priority. A site with G = C needs no grid and is never cut. The fractions are the same in every period,
 so they couple the five days. They are computed by cutting planes: a small
 master over the fractions (an LP in stage 1, a QP in stage 2) proposes a
 point, and one load-shedding LP per representative day (built once, first

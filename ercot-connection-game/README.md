@@ -54,7 +54,7 @@ of connection capacity, generator capital cost of \$2.0M/MW, and storage
 capital costs of \$400k/MW plus \$250k/MWh, all on the allocated
 capacities. Generator capacity is capped at the site's connection capacity
 (G <= C, so a site can run off the grid) with no run-hour limit; a team's
-sites add up to at most 1,000 MW of connection capacity per submission;
+sites add up to at most 1,500 MW of connection capacity per submission;
 storage is zero or exactly four hours (B = 4P). A MW served from the grid nets
 about \$36.5M; a MW run off the grid (G = C, full output every hour) about
 \$24.8M. Storage operating cost is not charged, and an invalid submission
@@ -107,7 +107,7 @@ ercot-game-check-csv \
   --artifact-dir data/processed/activsg2000_representative_v1
 ```
 
-The checker enforces the release's G <= C generator cap and the 1,000 MW
+The checker enforces the release's G <= C generator cap and the 1,500 MW
 team cap.
 
 The active canonical header is exactly seven columns, with one data row per
@@ -167,9 +167,11 @@ sets the LMP energy charge directly. Submission number is evaluator-side
 metadata and is not a CSV column. The `classroom` command runs all six
 submissions from one manifest.
 
-Generator status, PMIN, PMAX, and marginal costs come from the dataset; because
-ACTIVSg2000 does not provide technology labels or hourly availability data, the
-release uses static generator limits.
+Generator PMAX and marginal costs come from the dataset. Since revision 2 of
+the package (from Week 2) every generator is available in every hour with
+PMIN = 0 and every branch limit is 90% of its ACTIVSg2000 rating; because ACTIVSg2000 does not provide technology labels or hourly
+availability data, the release uses static generator limits. Week 3 grid
+purchases are settled at the LMP, capped at $5,000/MWh.
 See `docs/ACTIVSG2000_SCENARIO_PACKAGE.md`.
 
 For practice, the IEEE 14-bus demo uses the same flow with
@@ -182,9 +184,10 @@ Hosting capacity on the full package (`ercot-game-hosting-capacity`) solves
 
 If the joint plan is infeasible in a period, the evaluator allocates the
 sites: each site gets a fraction alpha in [0, 1] that scales its C, G, P and B;
-the fractions maximize the total served capacity sum alpha C over all 120
-periods, ties broken by minimizing sum C (1 - alpha)^2 (unique), with no
-minimum allocation. Deterministic fallback isolation follows only if no
+the fractions maximize the total grid request served, sum alpha (C - G), over
+all 120 periods (the generator is behind the meter; storage is not
+subtracted), ties broken by minimizing sum (C - G) (1 - alpha)^2 (unique),
+with no minimum allocation. Deterministic fallback isolation follows only if no
 allocation exists.
 Malformed submissions are rejected independently so valid teams can still be
 scored. The output directory of the official run is the source of truth for scores.
