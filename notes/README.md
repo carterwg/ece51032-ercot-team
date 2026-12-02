@@ -7,6 +7,7 @@ submission**. Earlier recommendations may predate that finalization; use the
 
 | Note | Subject |
 | --- | --- |
+| [Saket Week 2 S1 Findings 1.5 gw](Saket%20Week%202%20S1%20Findings%201.5%20gw.md) | Bus 5033 equipment, grid-only site splits, transmission bottlenecks, and the verified 50 MW adjustment |
 | [Saket findings after W1S1 results](saket_findings_after_w1s1_results.md) | Nine-team reconstruction, W1S1 calibration, W1S2 carryover and candidates, hourly-LMP sensitivity |
 | [Garcia candidate validation for ten teams](Garcia_Official_Validation_11-21-2026.md) | Full-horizon S1 tests with nine rivals, compared with our generator and battery findings |
 | [Saket findings for November 19, 2026](Saket_Findings_11-19-2026.md) | S1 generator and battery sizing with targeted optimization across 36 ten-team fields |

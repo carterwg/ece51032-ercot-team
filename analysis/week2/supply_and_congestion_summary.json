@@ -1,0 +1,176 @@
+{
+  "scenario_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "grid_revision": 2,
+  "round": "Week 2 Submission 1",
+  "new_load_mw": 15000,
+  "team_cap_mw": 1500,
+  "team_count": 10,
+  "settings": {
+    "solver": "Gurobi",
+    "solver_threads": 1,
+    "zero_local_supply_tolerance_mw": 0.0001,
+    "aggregate_balance_tolerance_mw": 0.01
+  },
+  "cases": {
+    "crowd_6141": {
+      "buses": [
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "6141"
+      ],
+      "hours_with_full_grid_service": 0,
+      "minimum_local_supply_mw": 7439.372065,
+      "worst_local_supply_mw": 11001.823107,
+      "worst_period": 109,
+      "worst_grid_service_mw": 3998.176893,
+      "worst_day_local_energy_mwh": 222267.223459,
+      "worst_period_local_supply_by_bus_mw": {
+        "6141": 11001.823107
+      },
+      "positive_line_duals_at_worst_period": 14,
+      "line_rating_test": {
+        "branch": "b02389",
+        "from_bus": "7078",
+        "to_bus": "7077",
+        "flow_mw": -198.0,
+        "rating_mw": 198.0,
+        "relaxation_mw": 1.0,
+        "recovered_grid_service_mw": 207.238377,
+        "dual_mw_per_mw": 266.024255
+      }
+    },
+    "top_10_standalone": {
+      "buses": [
+        "3048",
+        "5045",
+        "5179",
+        "5033",
+        "5049",
+        "5236",
+        "6107",
+        "5260",
+        "5015",
+        "5018"
+      ],
+      "hours_with_full_grid_service": 98,
+      "minimum_local_supply_mw": 0.0,
+      "worst_local_supply_mw": 2610.072088,
+      "worst_period": 109,
+      "worst_grid_service_mw": 12389.927912,
+      "worst_day_local_energy_mwh": 17844.630116,
+      "worst_period_local_supply_by_bus_mw": {
+        "5033": 779.940909,
+        "5049": 1500.0,
+        "5236": 330.131179
+      },
+      "positive_line_duals_at_worst_period": 15,
+      "line_rating_test": {
+        "branch": "b02160",
+        "from_bus": "6335",
+        "to_bus": "6334",
+        "flow_mw": -244.62,
+        "rating_mw": 244.62,
+        "relaxation_mw": 1.0,
+        "recovered_grid_service_mw": 129.203523,
+        "dual_mw_per_mw": 130.74401
+      }
+    },
+    "spread_10": {
+      "buses": [
+        "3048",
+        "7098",
+        "2002",
+        "6342",
+        "6197",
+        "5360",
+        "5015",
+        "6062",
+        "5033",
+        "6292"
+      ],
+      "hours_with_full_grid_service": 115,
+      "minimum_local_supply_mw": 0.0,
+      "worst_local_supply_mw": 1610.073308,
+      "worst_period": 109,
+      "worst_grid_service_mw": 13389.926692,
+      "worst_day_local_energy_mwh": 4639.838108,
+      "worst_period_local_supply_by_bus_mw": {
+        "7098": 583.520749,
+        "6062": 1026.552559
+      },
+      "positive_line_duals_at_worst_period": 12,
+      "line_rating_test": {
+        "branch": "b02389",
+        "from_bus": "7078",
+        "to_bus": "7077",
+        "flow_mw": -198.0,
+        "rating_mw": 198.0,
+        "relaxation_mw": 1.0,
+        "recovered_grid_service_mw": 336.947217,
+        "dual_mw_per_mw": 345.338768
+      }
+    },
+    "five_at_6141": {
+      "buses": [
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "6141",
+        "3048",
+        "7098",
+        "2002",
+        "6342",
+        "6197"
+      ],
+      "hours_with_full_grid_service": 0,
+      "minimum_local_supply_mw": 1030.175287,
+      "worst_local_supply_mw": 6912.630131,
+      "worst_period": 109,
+      "worst_grid_service_mw": 8087.369869,
+      "worst_day_local_energy_mwh": 87315.08471,
+      "worst_period_local_supply_by_bus_mw": {
+        "6141": 5412.630131,
+        "7098": 1500.0
+      },
+      "positive_line_duals_at_worst_period": 13,
+      "line_rating_test": {
+        "branch": "b02389",
+        "from_bus": "7078",
+        "to_bus": "7077",
+        "flow_mw": -198.0,
+        "rating_mw": 198.0,
+        "relaxation_mw": 1.0,
+        "recovered_grid_service_mw": 274.936944,
+        "dual_mw_per_mw": 337.774352
+      }
+    },
+    "verified_grid_only_10": {
+      "buses": [
+        "2127",
+        "3058",
+        "5049",
+        "5358",
+        "6062",
+        "6197",
+        "6254",
+        "8043",
+        "8057",
+        "8126"
+      ],
+      "hours_with_full_grid_service": 120,
+      "worst_grid_service_mw": 15000,
+      "worst_local_supply_mw": 0,
+      "placement_method": "Peak-hour mixed-integer placement; fixed layout verified in all 120 hours with native grid generators only",
+      "placement_attempts": 1
+    }
+  },
+  "two_site_swap_trials": 435
+}

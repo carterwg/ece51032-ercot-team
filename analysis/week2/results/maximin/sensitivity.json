@@ -1,0 +1,22 @@
+{
+  "description": "Two grid-only rivals at each of 5262 and 5263, and one each at 6003, 8155, 3048, 8043 and 6197.",
+  "method": "Tested every candidate that already passed the full-service requirement in all ten original fields.",
+  "candidates": [
+    {
+      "candidate": "Two-bus grid-only at 5262 and 5263",
+      "allocated_mw": 1007.8991596840362,
+      "score_usd": 36815103541.65516,
+      "expanded_worst_score_usd": 36815103541.65516,
+      "eligible_in_all_eleven": false,
+      "result_path": "runs/week2-s1-maximin-sensitivity/crowd_5262_5263__5262_5263__g0_p0/result.json"
+    },
+    {
+      "candidate": "Bus 5033 with full local generation",
+      "allocated_mw": 1500.0,
+      "score_usd": 51788840054.3232,
+      "expanded_worst_score_usd": 40090814237.85495,
+      "eligible_in_all_eleven": true,
+      "result_path": "runs/week2-s1-maximin-sensitivity/crowd_5262_5263__5033__g1500_p0/result.json"
+    }
+  ]
+}

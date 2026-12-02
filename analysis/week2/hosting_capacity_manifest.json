@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "week": 2,
+  "base_load": "Grid revision 2 before Submission 1",
+  "instructor_grid_commit": "7a402e772a10d018755f866f45c4112f04b0ce3a",
+  "team_release": "configs/rounds/week2_release_1500mw.json",
+  "team_release_sha256": "ce9e53512f5a0ad520ed5aff9bc6eb5c0273c3c0482247aa227ecd39d98254bd",
+  "team_cap_mw": 1500.0,
+  "scenario_directory": "ercot-connection-game/data/processed/activsg2000_representative_v1",
+  "scenario_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "candidate_set_manifest": "analysis/clustering/part1/manifest.json",
+  "candidate_set_manifest_sha256": "1c8da9beef1ef2c668539d6ba790380d64de23a11c1c04f779786e82886895a4",
+  "solver": {
+    "requested": "auto",
+    "resolved": "gurobi",
+    "version": "(13, 0, 3)"
+  },
+  "solver_threads": 1,
+  "formulation": "one_bus_additional_demand_v1",
+  "counts": {
+    "bus_count": 101,
+    "completed_count": 12120,
+    "completed_period_count": 120,
+    "failed_count": 0,
+    "optimal_count": 12120,
+    "pending_count": 0,
+    "period_count": 120,
+    "point_count": 12120
+  },
+  "binding_period_tolerance_mw": 1e-06,
+  "summary_sha256": "b51de4eec94b560b37805251e388a9adf1249cbe66bb0faf01f63d702914c0b9",
+  "hourly_capacity_matrix_sha256": "089381bfa99bd31881e4d3656617002f02516b1c356d07499c338ad8b904e99b"
+}

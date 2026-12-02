@@ -1,0 +1,132 @@
+{
+  "week": 2,
+  "submission": 1,
+  "horizon": 120,
+  "scenario_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "rules_sha256": "0373aa6fbc2ea23410c067442a834177aadc4d22cbb4e120f354dbaabdddc1f2",
+  "evaluator": "instructor-ercot-game-0.3+7a402e7",
+  "scope": "Hypothetical nine-rival fields reconstructed from published layouts and informed by the Week 2 bus screen. Team-specific capacities and locations are scenario assumptions.",
+  "case_counts": {
+    "valid": 41
+  },
+  "case_count_by_field": {
+    "balanced": 8,
+    "rank_crowd": 19,
+    "ptdf_adoption": 14
+  },
+  "grid_only_comparison": {
+    "5033": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1500.0,
+        "ptdf_adoption": 1500.0
+      },
+      "worst_allocated_mw": 1500.0,
+      "full_award_field_count": 3
+    },
+    "6141": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1233.512275036933,
+        "ptdf_adoption": 1500.0
+      },
+      "worst_allocated_mw": 1233.512275,
+      "full_award_field_count": 2
+    },
+    "2011": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1500.0,
+        "ptdf_adoption": 1068.1810247864644
+      },
+      "worst_allocated_mw": 1068.181025,
+      "full_award_field_count": 2
+    },
+    "5360": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1500.0,
+        "ptdf_adoption": 1199.0654423386702
+      },
+      "worst_allocated_mw": 1199.065442,
+      "full_award_field_count": 2
+    },
+    "6003": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1500.0,
+        "ptdf_adoption": 1500.0
+      },
+      "worst_allocated_mw": 1500.0,
+      "full_award_field_count": 3
+    },
+    "8155": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1500.0,
+        "ptdf_adoption": 1500.0
+      },
+      "worst_allocated_mw": 1500.0,
+      "full_award_field_count": 3
+    },
+    "ten_sites": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1500.0,
+        "ptdf_adoption": 1500.0
+      },
+      "worst_allocated_mw": 1500.0,
+      "full_award_field_count": 3
+    },
+    "ten_sites_joint": {
+      "allocation_mw_by_field": {
+        "balanced": 1500.0,
+        "rank_crowd": 1500.0,
+        "ptdf_adoption": 1500.0
+      },
+      "worst_allocated_mw": 1500.0,
+      "full_award_field_count": 3
+    }
+  },
+  "matched_rival_input_sha256_by_field": {
+    "balanced": {
+      "rival-04.csv": "ee44ef0a4f27e7ed57502ab6a7ffe7b4bc0d80f43386daf9becff00181571f2f",
+      "rival-05.csv": "3b9a073635a26bdbbb16498681b1c876e23e8e13fffa00a5ce23646344c67066",
+      "rival-07.csv": "a762d6512cb19f3fa5c39863e488f509953ea730964649565cf76a7dbe7495d2",
+      "rival-06.csv": "36b7edbe9eaa8736890d5d82d32d3b05c26bb6b0ffca40bbc5c72843e2ffc926",
+      "rival-02.csv": "b8c00445e02b752edd18718929988f06ef84638a67d7d9f6230aca9c543069a8",
+      "rival-03.csv": "70fdc2a4af598709219efe491e8e1c706af3fba42decee47f10adefcc4ee4d06",
+      "rival-01.csv": "07991dc6f630ff435fa1232dd8e1a64412c4536a6705f2773190dbac6de1f702",
+      "rival-08.csv": "f4b79226b3878b3c1790c61e71e691aa87c961a92628b902b370075351a7938f",
+      "rival-09.csv": "5786b67a0ef40f7c7b404809ab139dd0f161754999a33558c320f923e194b27e"
+    },
+    "ptdf_adoption": {
+      "rival-04.csv": "f17aa42415a86b800cefc2a57d1e676daf9ec3f4329b52c79b93db07626e9ab0",
+      "rival-05.csv": "2e79bf596afa3a52a378039ebe75a0add3e35f0eb4c85bed8eb1353eec78eb02",
+      "rival-07.csv": "3275b042015b4c8d6d6785fd01604916be9acc73f9bd24eb407df85936e6e4dc",
+      "rival-06.csv": "5c06f1c2b2eaafa34e9fd39bfdad00c89b8995c914de067958f943d9dfd48245",
+      "rival-02.csv": "1ceb9f190024d8db12a31030f6db3d884f1d7a33658a4f2d0cc2ffccb3749fab",
+      "rival-03.csv": "143b8222aa81aa632f39677c6e6d1e7b8787264dd4d25b046698c7246fde60ed",
+      "rival-01.csv": "52d4fdf181c2e577bc9dcdb3ad0237e5d5ab2f35043fea46fb66b7eb0e94baab",
+      "rival-08.csv": "5c508a80a6a0017e0fd02cb6a620951a1b4d4359746feedcc19685f7dd6692cd",
+      "rival-09.csv": "fb30bccda69c04971147cd0ae58ab441b36391ff3764d71b952e49a105e8dc77"
+    },
+    "rank_crowd": {
+      "rival-04.csv": "304896232742e98b3a073cbad94bc8e1829549969b88fcfeb2c8f66ebcfd87a5",
+      "rival-05.csv": "ec9307663d619ea7d49cae884d9cbd29f70ecb83e0ffc993684338c257116926",
+      "rival-07.csv": "827cd4d1186788f87f0c280935a511779b3808db95ae12c725024bdfe87f3eba",
+      "rival-06.csv": "1a64b64ea549033d55e6ddb736ebc875faf7fb854bdb2e9805262c390f2d0904",
+      "rival-02.csv": "b8c00445e02b752edd18718929988f06ef84638a67d7d9f6230aca9c543069a8",
+      "rival-03.csv": "143cdd79da48f2284e407d30c4282e15ecd4846ed8278e12d66ddc22a5e405cf",
+      "rival-01.csv": "dbd6bc09048a7f640135b1096569487e0b4ea29343ddc90720170864f15b25a0",
+      "rival-08.csv": "13741a09f09ca7c9e5f758548808b29633a09303ccc6e2b44727a53c4373e07a",
+      "rival-09.csv": "85cab09ddcafaf61a0fbb82b27f0b5d21b44052785d6aa2742184f51b09a4c72"
+    }
+  },
+  "method_notes": {
+    "matching": "Within each rival field, the 9 rival CSVs were byte-identical across every tested candidate and equipment case.",
+    "rival_assumptions": "Rescaled Week 1 site counts and modeled equipment choices. Nine teams each request 1500 MW. Each field uses the same archetypes and changes locations; the exact inputs are in joint_competition_rivals.csv.",
+    "battery_only_6141_retry": "The instructor daily allocation LP established 6.443303 MWh of unavoidable shed on peak day with all class requests served. The evaluator then used its normal joint projection, C-G objective, and full 120-hour redispatch."
+  },
+  "full_award_tolerance_mw": 0.009999999999990905
+}
