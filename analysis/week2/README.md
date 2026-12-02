@@ -10,6 +10,12 @@ by the runners and verified with per-rival hashes. Study outputs are under
 tables record additional strategy comparisons. See their coverage columns for
 which modeled fields each candidate completed.
 
+The [five-bus verification](results/five_bus_search/final-5358/) includes the
+frozen bid, exact rival requests, allocation results and CSV audit. The result
+archive also includes the [15 follow-up cases](results/five_bus_search/followup-15/),
+[14 battery-only cases](results/five_bus_search/rival-storage-14/) and
+[12 generation-plus-battery cases](results/five_bus_search/rival-hybrid-12/).
+
 ## Reproduce the grid-only studies
 
 Use the instructor's grid revision 2 at
@@ -30,4 +36,18 @@ python analysis/week2/line_siting.py
 python analysis/week2/line_siting.py --lines-only
 python analysis/week2/line_siting.py --ramp-only
 python analysis/week2/line_threshold.py
+```
+
+## Reproduce the five-bus stress tests
+
+Use the same instructor checkout and Gurobi setup. The runners read the
+committed verification inputs and write fresh evaluations under
+`runs/week2-five-bus-search/`. Each uses the frozen bid at `2011`, `5015`,
+`5179`, `5358`, and `8155`, with 300 MW requested at each bus. The source
+scenario fingerprint is `ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9`.
+
+```sh
+python analysis/week2/five_bus_followup.py
+python analysis/week2/five_bus_rival_storage.py
+python analysis/week2/five_bus_rival_hybrid.py
 ```

@@ -1,0 +1,41 @@
+{
+  "file": "verified_2011_5015_5179_5358_8155.csv",
+  "sha256": "4b9e374e8231659878b48ba65608ab7ea012ed21067a46b4751dc00cf4e8afc4",
+  "checker": {
+    "path": "runs/week2-five-bus-search/final-5358/verified_2011_5015_5179_5358_8155.csv",
+    "valid": true,
+    "issues": [],
+    "team_id": "our-team",
+    "submission_id": null,
+    "row_count": 5,
+    "bus_count": 5,
+    "generator_count": 0,
+    "storage_count": 0,
+    "site_count": 5,
+    "horizon": 120
+  },
+  "qualifying": {
+    "valid_cases": 49,
+    "minimum_mw": 1500.0,
+    "worst_field": "five_overlap",
+    "full_awards": 49,
+    "mean_mw": 1500.0,
+    "fields_below_target": {}
+  },
+  "holdout": {
+    "valid_cases": 3,
+    "minimum_mw": 1500.0,
+    "worst_field": "holdout_balanced",
+    "full_awards": 3,
+    "mean_mw": 1500.0,
+    "fields_below_target": {}
+  },
+  "diagnostics": {
+    "valid_cases": 3,
+    "minimum_mw": 1500.0,
+    "worst_field": "diagnostic_5033",
+    "full_awards": 3,
+    "mean_mw": 1500.0,
+    "fields_below_target": {}
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "frozen_bid_sha256": "4b9e374e8231659878b48ba65608ab7ea012ed21067a46b4751dc00cf4e8afc4",
+  "horizon_hours": 120,
+  "scenarios": 14,
+  "full_awards": 14,
+  "valid_evaluations": 14,
+  "minimum_mw": 1500.0,
+  "shortfalls": [],
+  "unresolved": [],
+  "results": [
+    {
+      "scenario": "direct_2011_battery5",
+      "description": "One 1,500 MW rival at 2011 plus a second rival at 2017 and 5204. Both focused rivals are grid-only. Add 5 MW / 20 MWh per battery at 2011. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13890.329621909768,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_5015_battery5",
+      "description": "One 1,500 MW rival at 5015 plus a second rival at 5063 and 5350. Both focused rivals are grid-only. Add 5 MW / 20 MWh per battery at 5015. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13825.18062894869,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_5179_battery5",
+      "description": "One 1,500 MW rival at 5179 plus a second rival at 5260 and 8043. Both focused rivals are grid-only. Add 5 MW / 20 MWh per battery at 5179. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14161.765914554355,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_5358_battery5",
+      "description": "One 1,500 MW rival at 5358 plus a second rival at 5239 and 2096. Both focused rivals are grid-only. Add 5 MW / 20 MWh per battery at 5358. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14274.801213676392,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_8155_battery5",
+      "description": "One 1,500 MW rival at 8155 plus a second rival at 8082 and 8043. Both focused rivals are grid-only. Add 5 MW / 20 MWh per battery at 8155. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14412.602885516333,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "imitators_battery5",
+      "description": "Two five-site rivals each reuse four of our five buses, with different fifth sites. Add 5 MW / 20 MWh per battery at 5015 and 8155. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14311.154229977656,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_5015_battery100",
+      "description": "One 1,500 MW rival at 5015 plus a second rival at 5063 and 5350. Both focused rivals are grid-only. Add 100 MW / 400 MWh per battery at 5015. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13917.525358006502,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_5015_battery200",
+      "description": "One 1,500 MW rival at 5015 plus a second rival at 5063 and 5350. Both focused rivals are grid-only. Add 200 MW / 800 MWh per battery at 5015. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14014.805339917486,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_5179_battery100",
+      "description": "One 1,500 MW rival at 5179 plus a second rival at 5260 and 8043. Both focused rivals are grid-only. Add 100 MW / 400 MWh per battery at 5179. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14248.449164148898,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "direct_5179_battery200",
+      "description": "One 1,500 MW rival at 5179 plus a second rival at 5260 and 8043. Both focused rivals are grid-only. Add 200 MW / 800 MWh per battery at 5179. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14339.446271570077,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "dual_2011_5358_battery100",
+      "description": "Single-site grid-only rivals at 2011 and 5358, with seven rivals on other bids. Add 100 MW / 400 MWh per battery at 2011 and 5358. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14444.686601154763,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "dual_2011_5358_battery200",
+      "description": "Single-site grid-only rivals at 2011 and 5358, with seven rivals on other bids. Add 200 MW / 800 MWh per battery at 2011 and 5358. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14633.434852295413,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "imitators_battery100",
+      "description": "Two five-site rivals each reuse four of our five buses, with different fifth sites. Add 100 MW / 400 MWh per battery at 5015 and 8155. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14489.718746782413,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "imitators_battery200",
+      "description": "Two five-site rivals each reuse four of our five buses, with different fifth sites. Add 200 MW / 800 MWh per battery at 5015 and 8155. Other sites stay grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14677.228798836908,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    }
+  ]
+}

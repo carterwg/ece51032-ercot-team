@@ -1,0 +1,270 @@
+{
+  "layout": "2011_5015_5179_5358_8155",
+  "cases": {
+    "diagnostic_5033": {
+      "source": "cases/diagnostic_5033__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "2af78c351ebcee9fa80ffca51b628e1b08ff78a0efc3b33f6b3d27b9c82a88fb"
+    },
+    "diagnostic_5033_battery": {
+      "source": "cases/diagnostic_5033_battery__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "ca4c87cf84b5a8b6e3e4dd2b6edbbd7e1863cbfd616bc68874daf1c26a9668ae"
+    },
+    "diagnostic_composite_corridor": {
+      "source": "cases/diagnostic_composite_corridor__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "76e0b2beba5dca4c9add8a4df78808df2c47f362d4073e991211b53016ab08f4"
+    },
+    "five_overlap": {
+      "source": "cases/five_overlap__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "dc49ecba5143f10b370fa2786a43f9204a50f8cb7d763e37eaa7fde552831242"
+    },
+    "five_shared": {
+      "source": "cases/five_shared__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "836763540e89a51398dae4847ab915a634a3d59891616ab2006256f572043bfe"
+    },
+    "five_spread": {
+      "source": "cases/five_spread__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "527c0a1df70a8c2546a61a388cb1e0f56d68899b110fd918908d3ae8f65687b1"
+    },
+    "hub_mix": {
+      "source": "cases/hub_mix__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "808ce2aac0e19a7aa3f5a9e66ef453092680a10573c200df0fb6e0a71705fcc9"
+    },
+    "mixed_overlap": {
+      "source": "cases/mixed_overlap__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "e56c588b62ae8ea473e061847dcdc3e98ccbb3cce57ad0d0d57fd5685941eb64"
+    },
+    "mixed_shared": {
+      "source": "cases/mixed_shared__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "0a56e9ac4bfc356a790ec4a478efbf7abbab2821e355bfbf05dbff66eeb5ac46"
+    },
+    "mixed_spread": {
+      "source": "cases/mixed_spread__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "3d68ebd4193a9f74be008d35a2c84627568471632fa1c9a657feaba58948a6fa"
+    },
+    "regional_mix": {
+      "source": "cases/regional_mix__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "45c9c216febe23e163ace381181d649c479a553a2421141195ded0b2c64ce14d"
+    },
+    "shifted_mix": {
+      "source": "cases/shifted_mix__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "23648349fc7ab1bed81f0a68bdfeb5e7b79fb545e964232383a247edb82bcaec"
+    },
+    "stress_1047_2011_2096_5015_7209_copy_three": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_copy_three__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "33beb6feff42a813253956a6f4f58b5b0e58cf3e9cadf71781d4ec33c392ff05"
+    },
+    "stress_1047_2011_2096_5015_7209_single_1047": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_1047__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "7c61a97c7a4f33e58424fa34b10a0f3af4a2d02fbce217b93a99f46e378bf329"
+    },
+    "stress_1047_2011_2096_5015_7209_single_1047_battery5": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_1047_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "8317510f4d57968a160ef8c3c4fddac1485ac27b0ee80d787b101905e9db12e0"
+    },
+    "stress_1047_2011_2096_5015_7209_single_2011": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_2011__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "725922127533e01fefbd795c253a2823983d03fd1a963d5ad98663ee6a9b54fe"
+    },
+    "stress_1047_2011_2096_5015_7209_single_2011_battery5": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_2011_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "4b78453c492ad1e2645cdf9ecffeab81ba4de30be014c1461f351ef4d899bb43"
+    },
+    "stress_1047_2011_2096_5015_7209_single_2096": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_2096__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "c3b87a53877bf1bb34a254d2f0dd6a63bacf76d7a152f5b76d3bd5aa5d960190"
+    },
+    "stress_1047_2011_2096_5015_7209_single_2096_battery5": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_2096_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "2d3291b5c1f2a032ac5de6613ea9b2ef72ea0f91e953783e5f6b3674513fcb83"
+    },
+    "stress_1047_2011_2096_5015_7209_single_5015": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_5015__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "21f57f58d3b25b61f7e1ae0accdde0e316e057538cd1a5e0a3b94bfc1ae500d6"
+    },
+    "stress_1047_2011_2096_5015_7209_single_5015_battery5": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_5015_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "a4d906f7bfd750106290aa71ef8f4ec93adf71a06c89fd6ddf83248d139e0ebb"
+    },
+    "stress_1047_2011_2096_5015_7209_single_7209": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_7209__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "306033629a9c4231a50d056e40cf9997cd4d8195a5f617425a2ff93b30756211"
+    },
+    "stress_1047_2011_2096_5015_7209_single_7209_battery5": {
+      "source": "cases/stress_1047_2011_2096_5015_7209_single_7209_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "5e8f107ea31f5733f2b409175a8ba68b5b8330b00d97d1d9d9ccae1fffacde48"
+    },
+    "stress_2011_3041_3048_6254_8155_copy_three": {
+      "source": "cases/stress_2011_3041_3048_6254_8155_copy_three__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "e0f205512e267f2d9f16fb5d858442e390f9f2fcb3d537f56d448d2777031cb1"
+    },
+    "stress_2011_3041_3048_6254_8155_corridor_3041": {
+      "source": "cases/stress_2011_3041_3048_6254_8155_corridor_3041__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "4a14d2cc1b6967187e18a7f192e6c0613d34a24ea05a83cee0d08d77649cab7d"
+    },
+    "stress_2011_3041_3048_6254_8155_corridor_6254": {
+      "source": "cases/stress_2011_3041_3048_6254_8155_corridor_6254__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "5e641dc9eef9fb6610f3b35c5f8f8ee37cf9c9d08a34f4f8a44ac3a7483be3d7"
+    },
+    "stress_2011_3041_3048_6254_8155_single_3041": {
+      "source": "cases/stress_2011_3041_3048_6254_8155_single_3041__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "3916b881f9d54524c934dc7555e580ecfbfd6521b475bfc28f3666f6f4d39e29"
+    },
+    "stress_2011_3041_3048_6254_8155_single_3041_battery5": {
+      "source": "cases/stress_2011_3041_3048_6254_8155_single_3041_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "014a3c7f19d1a37596352bb6a5b732d7c86ef20b7f92fd5f1f403216178fd7a5"
+    },
+    "stress_2011_3041_3048_6254_8155_single_6254": {
+      "source": "cases/stress_2011_3041_3048_6254_8155_single_6254__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "ace40cc3352e43ccde84e22b6fb56a382c6ce1dae029da6680d9b7cf65fba986"
+    },
+    "stress_2011_3041_3048_6254_8155_single_6254_battery5": {
+      "source": "cases/stress_2011_3041_3048_6254_8155_single_6254_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "5a817d52c4d0fd689a49dad93c83450e42fced67f2c629b0e6dd0cf771c0a6e1"
+    },
+    "stress_2011_3048_3058_5015_8155_copy_three": {
+      "source": "cases/stress_2011_3048_3058_5015_8155_copy_three__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "dfc17c7f7fc48a148bd09cd8fbc7ff8823b4bebe278bf9017dfda10eb6dd1028"
+    },
+    "stress_2011_3048_3058_5015_8155_corridor_3058": {
+      "source": "cases/stress_2011_3048_3058_5015_8155_corridor_3058__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "cb3971f48873a4c33ab710380177f1f661b39596d39b29e192972ff6ef9e2007"
+    },
+    "stress_2011_3048_3058_5015_8155_single_3058": {
+      "source": "cases/stress_2011_3048_3058_5015_8155_single_3058__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "0eef2be1e09cd94a4da6af0c859b10c70f7a53bf36e0101ec6d8558d651b82f0"
+    },
+    "stress_2011_3048_3058_5015_8155_single_3058_battery5": {
+      "source": "cases/stress_2011_3048_3058_5015_8155_single_3058_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "58b3da4b9676702cc8e49156da1338a3bfcfebecc5ddfa01c0a2e66f876138ca"
+    },
+    "stress_2011_3048_5262_8087_8155_copy_three": {
+      "source": "cases/stress_2011_3048_5262_8087_8155_copy_three__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "72557dea115df3c3609290ced49877c82e56b87828119fed91190fd69d9c4e31"
+    },
+    "stress_2011_3048_5262_8087_8155_corridor_5262": {
+      "source": "cases/stress_2011_3048_5262_8087_8155_corridor_5262__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "9858b7a6f512ae15da221bf7be9cbc91e6896f933cb1e1541d8933b18eb59ce3"
+    },
+    "stress_2011_3048_5262_8087_8155_corridor_8087": {
+      "source": "cases/stress_2011_3048_5262_8087_8155_corridor_8087__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "412e041564768237499941eb31d982fff896f2871b085aabd4d4c95c24cb7bf4"
+    },
+    "stress_2011_3048_5262_8087_8155_single_5262": {
+      "source": "cases/stress_2011_3048_5262_8087_8155_single_5262__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "c449e7f0409c89ce562e5c532221e2dabd80b5ce2d8ac373e9549490c67cf2af"
+    },
+    "stress_2011_3048_5262_8087_8155_single_5262_battery5": {
+      "source": "cases/stress_2011_3048_5262_8087_8155_single_5262_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "d81966182ec158ec9123268be7a8648b19885431cd1ee8946339f8a4ae11f562"
+    },
+    "stress_2011_3048_5262_8087_8155_single_8087": {
+      "source": "cases/stress_2011_3048_5262_8087_8155_single_8087__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "98037e440c48cec0c15d0c948d25f06436589fd24da520b8da7b7f743feed21e"
+    },
+    "stress_2011_3048_5262_8087_8155_single_8087_battery5": {
+      "source": "cases/stress_2011_3048_5262_8087_8155_single_8087_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "9fb1c81282eabfc843d12872c443c3d2c89dd445d232e8168e58d44047a9451d"
+    },
+    "stress_2011_5015_5179_5358_8155_copy_three": {
+      "source": "cases/stress_2011_5015_5179_5358_8155_copy_three__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "5bdf23119313504ea42980c69af08d7d2a6559e37cce8ff661c1041a149a0ac4"
+    },
+    "stress_2011_5015_5179_5358_8155_corridor_5179": {
+      "source": "cases/stress_2011_5015_5179_5358_8155_corridor_5179__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "ee197ee635d328d0576dc113908a8ba719723057a33f2da736e7ae5195089662"
+    },
+    "stress_2011_5015_5179_5358_8155_corridor_5358": {
+      "source": "cases/stress_2011_5015_5179_5358_8155_corridor_5358__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "9ed009b01013ef08abf6e5479973dc79b49cc76234c6dd32a1b58a7062ad800d"
+    },
+    "stress_2011_5015_5179_5358_8155_single_5179": {
+      "source": "gurobi-master-check/cases/stress_2011_5015_5179_5358_8155_single_5179__2011_5015_5179_5358_8155__g0_p0",
+      "master": "gurobi",
+      "result_sha256": "e57f018a91cd215868200ac78c25f4551798fdaebb17958ee943b1770774f2b9"
+    },
+    "stress_2011_5015_5179_5358_8155_single_5179_battery5": {
+      "source": "gurobi-master-check/cases/stress_2011_5015_5179_5358_8155_single_5179_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "gurobi",
+      "result_sha256": "ffbc122cc4de453213e35910d6ad9bc54545a88c76f473fdbb5c5c2279c902ec"
+    },
+    "stress_2011_5015_5179_5358_8155_single_5358": {
+      "source": "cases/stress_2011_5015_5179_5358_8155_single_5358__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "83f0f89e60c73cf048e99e74090c3ae116e53faf6fb5c4aa231ef630e4d74001"
+    },
+    "stress_2011_5015_5179_5358_8155_single_5358_battery5": {
+      "source": "cases/stress_2011_5015_5179_5358_8155_single_5358_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "79bdfc5e797fb4b93fbfa58cde118a4c21fb21bd426f151f1c1c778f115d723f"
+    },
+    "top9_composite": {
+      "source": "cases/top9_composite__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "9e5b85369d756e6bb635b955824e1f82b8157e58149628ff92e6cd84df7323fe"
+    },
+    "top9_composite_battery5": {
+      "source": "cases/top9_composite_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "77a64c4645dca816193320f843ad70f51cb5a990735be35d6a44b4ab2ef99c98"
+    },
+    "top9_hosting": {
+      "source": "cases/top9_hosting__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "e820c65a5948f561156c9ef52b07439fd3893dbd818e3c272f2662dc749727b4"
+    },
+    "top9_hosting_battery5": {
+      "source": "cases/top9_hosting_battery5__2011_5015_5179_5358_8155__g0_p0",
+      "master": "highs",
+      "result_sha256": "08af8cb05ec849fd4c8444e46c922dabe0c0d980d5b177b0f2d4cdcc93ee98c9"
+    }
+  },
+  "comparison_case": "top9_hosting_battery5",
+  "comparison_class_award_mw": {
+    "highs": 12791.146139900347,
+    "gurobi": 12791.146141707008
+  }
+}
