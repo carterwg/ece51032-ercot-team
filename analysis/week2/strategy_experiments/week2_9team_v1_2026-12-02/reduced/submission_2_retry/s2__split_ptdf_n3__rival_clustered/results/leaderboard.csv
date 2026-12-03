@@ -1,0 +1,10 @@
+team_id,rank,valid,feasible,score,served_load_mwh,it_value,energy_cost,generator_operating_cost,generator_capital_cost,site_cost,storage_capital_cost,competition_scope,failure_reason,service_fraction,dropped
+7,1,True,True,168479618.9217619,40405.690653900034,283792663.02538246,0.0,0.0,0.0,115313044.10362056,0.0,joint_projection,,0.00307501,False
+1,2,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True
+2,3,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True
+3,4,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True
+4,5,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True
+5,6,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True
+6,7,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True
+8,8,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True
+9,9,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,joint_projection,,0,True

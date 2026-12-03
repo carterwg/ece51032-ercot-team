@@ -1,0 +1,9 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_01,5033,187.500000,0.000000,0.000000,0.000000
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_02,2011,187.500000,0.000000,0.000000,0.000000
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_03,5360,187.500000,0.000000,0.000000,0.000000
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_04,6003,187.500000,0.000000,0.000000,0.000000
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_05,8155,187.500000,0.000000,0.000000,0.000000
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_06,5262,187.500000,0.000000,0.000000,0.000000
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_07,5263,187.500000,0.000000,0.000000,0.000000
+8,w2s2_s2__single_gen_g500__rival_mixed_assets_8_08,5394,187.500000,0.000000,0.000000,0.000000

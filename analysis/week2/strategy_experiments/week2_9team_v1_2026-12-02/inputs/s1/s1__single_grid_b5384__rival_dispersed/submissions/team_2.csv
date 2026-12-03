@@ -1,0 +1,9 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_01,6107,187.500000,0.000000,0.000000,0.000000
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_02,5358,187.500000,0.000000,0.000000,0.000000
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_03,5045,187.500000,0.000000,0.000000,0.000000
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_04,5236,187.500000,0.000000,0.000000,0.000000
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_05,6003,187.500000,0.000000,0.000000,0.000000
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_06,5018,187.500000,0.000000,0.000000,0.000000
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_07,5049,187.500000,0.000000,0.000000,0.000000
+2,w2s1_s1__single_grid_b5384__rival_dispersed_2_08,6292,187.500000,0.000000,0.000000,0.000000

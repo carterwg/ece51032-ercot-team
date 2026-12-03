@@ -1,0 +1,4 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+submission 2 base load artifact: C:\Users\RZ1M4L\OneDrive - General Motors\Documents\GitHub\ece51032-ercot-team\analysis\week2\strategy_experiments\week2_9team_v1_2026-12-02\reduced\submission_2_retry\base_load\clustered
+submission 2 base load validation: passed 120 periods

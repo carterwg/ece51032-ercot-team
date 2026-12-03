@@ -1,0 +1,15 @@
+{
+  "source_revision": "7a402e772a10d018755f866f45c4112f04b0ce3a",
+  "source_repository": "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor",
+  "python": "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\.venv\\Scripts\\python.exe",
+  "team_count": 9,
+  "s1_scenarios_selected": 6,
+  "s2_scenarios_selected": 5,
+  "validation_rows": 99,
+  "result_rows": 99,
+  "s1_base_load_profiles": [
+    "clustered",
+    "dispersed"
+  ],
+  "scope": "bounded subset; not the full 129 scenarios per submission"
+}
