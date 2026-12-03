@@ -1,0 +1,207 @@
+{
+  "frozen_bid_sha256": "4b9e374e8231659878b48ba65608ab7ea012ed21067a46b4751dc00cf4e8afc4",
+  "horizon_hours": 120,
+  "scenarios": 15,
+  "full_awards": 15,
+  "valid_evaluations": 15,
+  "minimum_mw": 1500.0,
+  "shortfalls": [],
+  "unresolved": [],
+  "results": [
+    {
+      "scenario": "joint_2011_grid",
+      "description": "One 1,500 MW rival at 2011 plus a second rival at 2017 and 5204. Both focused rivals are grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13885.400029232122,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_2011_battery10",
+      "description": "One 1,500 MW rival at 2011 plus a second rival at 2017 and 5204. Both focused rivals have 10 MW / 40 MWh of storage each.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13902.036179093058,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_5015_grid",
+      "description": "One 1,500 MW rival at 5015 plus a second rival at 5063 and 5350. Both focused rivals are grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13820.320380277497,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_5015_battery10",
+      "description": "One 1,500 MW rival at 5015 plus a second rival at 5063 and 5350. Both focused rivals have 10 MW / 40 MWh of storage each.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13839.971440723108,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_5179_grid",
+      "description": "One 1,500 MW rival at 5179 plus a second rival at 5260 and 8043. Both focused rivals are grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14157.187697370297,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_5179_battery10",
+      "description": "One 1,500 MW rival at 5179 plus a second rival at 5260 and 8043. Both focused rivals have 10 MW / 40 MWh of storage each.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14175.849688832348,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_5358_grid",
+      "description": "One 1,500 MW rival at 5358 plus a second rival at 5239 and 2096. Both focused rivals are grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14270.275279212436,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_5358_battery10",
+      "description": "One 1,500 MW rival at 5358 plus a second rival at 5239 and 2096. Both focused rivals have 10 MW / 40 MWh of storage each.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14289.167454903018,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_8155_grid",
+      "description": "One 1,500 MW rival at 8155 plus a second rival at 8082 and 8043. Both focused rivals are grid-only.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14407.945179908224,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "joint_8155_battery10",
+      "description": "One 1,500 MW rival at 8155 plus a second rival at 8082 and 8043. Both focused rivals have 10 MW / 40 MWh of storage each.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14426.709936096533,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "dual_2011_5358",
+      "description": "Single-site grid-only rivals at 2011 and 5358, with seven rivals on other bids.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14255.526605954863,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "dual_5015_8155_hybrid",
+      "description": "Separate single-site rivals at 5015 and 8155. The 8155 rival has 50 MW / 200 MWh of storage.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14310.268651299588,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "two_distributed_imitators",
+      "description": "Two five-site rivals each reuse four of our five buses, with different fifth sites.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 14301.756216089372,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "split_overlap_storage",
+      "description": "Three rivals place split bids across six buses around 5179, 5358 and 8155. Two of the three have 25 MW / 100 MWh each.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13866.754323443685,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    },
+    {
+      "scenario": "split_overlap_local_supply",
+      "description": "Three rivals split their bids across seven buses. One has 150 MW of local generation and 25 MW / 100 MWh of storage, and another has 30 MW / 120 MWh of storage.",
+      "awarded_mw": 1500.0,
+      "class_awarded_mw": 13826.050016287913,
+      "awards_by_bus_mw": {
+        "2011": 300.0,
+        "5015": 300.0,
+        "5179": 300.0,
+        "5358": 300.0,
+        "8155": 300.0
+      }
+    }
+  ]
+}
