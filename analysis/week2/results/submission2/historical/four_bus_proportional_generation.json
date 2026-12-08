@@ -1,0 +1,24 @@
+{
+  "case": "grid_only__realistic_flexible_sizing_overlap_3_19",
+  "layout": "proportional",
+  "our_generation_by_bus": {
+    "1047": 377,
+    "1032": 188,
+    "7076": 339,
+    "7414": 226
+  },
+  "award_by_bus": {
+    "1047": 141.573801191414,
+    "1032": 59.1167295334247,
+    "7076": 157.98312705098792,
+    "7414": 77.15352202883665
+  },
+  "our_award_mw": 435.8271798046633,
+  "class_award_mw": 3909.6521943463645,
+  "horizon": 120,
+  "max_shed_mwh": 6.3485877138839424e-09,
+  "iterations": 100,
+  "full_checks": 2,
+  "backend": "gurobi",
+  "alternate_master": false
+}

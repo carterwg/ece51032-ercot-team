@@ -1,0 +1,65 @@
+{
+  "3x500": {
+    "cases": 100,
+    "full_awards": 100,
+    "firsts": 75,
+    "tied_with_first_at_cent": 4,
+    "worst_rank": 3,
+    "mean_rank": 1.27,
+    "mean_award_mw": 1500.0,
+    "median_award_mw": 1500.0,
+    "minimum_award_mw": 1500.0,
+    "minimum_case": "exp_battery_peak_shaving_01",
+    "minimum_case_family": "battery_peak_shaving",
+    "minimum_case_rank": 1,
+    "minimum_case_winner": "team07",
+    "rank_counts": {
+      "1": 75,
+      "2": 23,
+      "3": 2
+    },
+    "max_shed_mwh": 2.218814361496588e-09
+  },
+  "5x300": {
+    "cases": 100,
+    "full_awards": 99,
+    "firsts": 76,
+    "tied_with_first_at_cent": 2,
+    "worst_rank": 3,
+    "mean_rank": 1.27,
+    "mean_award_mw": 1499.152172185515,
+    "median_award_mw": 1500.0,
+    "minimum_award_mw": 1415.2172992402268,
+    "minimum_case": "exp_battery_peak_shaving_02",
+    "minimum_case_family": "battery_peak_shaving",
+    "minimum_case_rank": 2,
+    "minimum_case_winner": "rival-01",
+    "rank_counts": {
+      "1": 76,
+      "2": 21,
+      "3": 3
+    },
+    "max_shed_mwh": 3.0887956773677576e-08
+  },
+  "15x100": {
+    "cases": 100,
+    "full_awards": 87,
+    "firsts": 74,
+    "tied_with_first_at_cent": 0,
+    "worst_rank": 3,
+    "mean_rank": 1.27,
+    "mean_award_mw": 1494.6743427961928,
+    "median_award_mw": 1500.0,
+    "minimum_award_mw": 1370.6542968750007,
+    "minimum_case": "exp_shared_corridor_01",
+    "minimum_case_family": "shared_corridor",
+    "minimum_case_rank": 1,
+    "minimum_case_winner": "team07",
+    "rank_counts": {
+      "1": 74,
+      "2": 25,
+      "3": 1
+    },
+    "max_shed_mwh": 1.2747994226997906e-09
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "case": "hybrid_direct_2011_1_full",
+    "forced_full_feasible": true,
+    "free_class_grid_request_mw": 5771.17533368971,
+    "forced_class_grid_request_mw": 5770.78460101151,
+    "class_grid_request_loss_mw": 0.3907326782000382,
+    "days": [
+      4
+    ],
+    "max_shed_mwh": 3.32507542131567e-10
+  },
+  {
+    "case": "hybrid_direct_5015_3_full",
+    "forced_full_feasible": true,
+    "free_class_grid_request_mw": 5752.786465222868,
+    "forced_class_grid_request_mw": 5752.786460203442,
+    "class_grid_request_loss_mw": 5.019425771024544e-06,
+    "days": [
+      4
+    ],
+    "max_shed_mwh": 8.452700333412923e-11
+  },
+  {
+    "case": "one_2127_full",
+    "forced_full_feasible": true,
+    "free_class_grid_request_mw": 5771.99992779417,
+    "forced_class_grid_request_mw": 5771.155051841962,
+    "class_grid_request_loss_mw": 0.8448759522079854,
+    "days": [
+      4
+    ],
+    "max_shed_mwh": 8.474039917070653e-11
+  },
+  {
+    "case": "hybrid_all_targets_full",
+    "forced_full_feasible": true,
+    "free_class_grid_request_mw": 5762.830508223757,
+    "forced_class_grid_request_mw": 5762.83050802451,
+    "class_grid_request_loss_mw": 1.9924664229620248e-07,
+    "days": [
+      4
+    ],
+    "max_shed_mwh": 1.6306004849017916e-14
+  }
+]

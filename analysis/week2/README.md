@@ -1,5 +1,7 @@
 # Week 2 Submission 1 experiments
 
+[Week 2 Submission 2 scenarios and results](results/submission2/README.md)
+
 [Saket's findings](../../notes/Saket%20Week%202%20S1%20Findings%201.5%20gw.md)
 summarize these conditional simulations. The saved tables cover the bus screen,
 grid-only site splitting, mixed-rival line siting, the 198 MW threshold at

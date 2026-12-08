@@ -1,0 +1,716 @@
+[
+  {
+    "bus_id": "1004",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "1020",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "1025",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1026",
+    "net_load_mw": 7.647,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1033",
+    "net_load_mw": 50.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "1041",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1042",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1043",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1047",
+    "net_load_mw": 127.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1048",
+    "net_load_mw": 33.81,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1049",
+    "net_load_mw": 33.81,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1050",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1051",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1052",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "1053",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "1061",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "1071",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "1079",
+    "net_load_mw": 600.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "1081",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2002",
+    "net_load_mw": 500.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2011",
+    "net_load_mw": 300.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2017",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2021",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2054",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2055",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2096",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2101",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2113",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "2127",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3018",
+    "net_load_mw": 50.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3041",
+    "net_load_mw": 275.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3046",
+    "net_load_mw": 150.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3048",
+    "net_load_mw": 150.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3050",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3053",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3056",
+    "net_load_mw": 3.048,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "3058",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3078",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3082",
+    "net_load_mw": 50.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3085",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "3086",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "3087",
+    "net_load_mw": 2.501,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "3088",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "3133",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4014",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4028",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4030",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4039",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4073",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4131",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4146",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4195",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "4196",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5015",
+    "net_load_mw": 415.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "5018",
+    "net_load_mw": 265.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "5033",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5045",
+    "net_load_mw": 515.937,
+    "storage_mw": 74.0,
+    "storage_mwh": 296.0
+  },
+  {
+    "bus_id": "5047",
+    "net_load_mw": 115.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "5049",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5063",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5120",
+    "net_load_mw": 150.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5164",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5179",
+    "net_load_mw": 665.937,
+    "storage_mw": 74.0,
+    "storage_mwh": 296.0
+  },
+  {
+    "bus_id": "5204",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5236",
+    "net_load_mw": 765.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "5260",
+    "net_load_mw": 115.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "5317",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5322",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "5358",
+    "net_load_mw": 565.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "5413",
+    "net_load_mw": 250.0,
+    "storage_mw": 62.5,
+    "storage_mwh": 250.0
+  },
+  {
+    "bus_id": "6003",
+    "net_load_mw": 400.0,
+    "storage_mw": 62.5,
+    "storage_mwh": 250.0
+  },
+  {
+    "bus_id": "6004",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6038",
+    "net_load_mw": 250.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6056",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6066",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6076",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6102",
+    "net_load_mw": 50.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6107",
+    "net_load_mw": 615.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "6118",
+    "net_load_mw": 250.0,
+    "storage_mw": 62.5,
+    "storage_mwh": 250.0
+  },
+  {
+    "bus_id": "6141",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "6144",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "6145",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "6146",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "6147",
+    "net_load_mw": 250.0,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "6148",
+    "net_load_mw": 8.095,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "6149",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "6197",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6210",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6254",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6292",
+    "net_load_mw": 115.937,
+    "storage_mw": 11.5,
+    "storage_mwh": 46.0
+  },
+  {
+    "bus_id": "6342",
+    "net_load_mw": 150.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "6349",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7018",
+    "net_load_mw": 350.0,
+    "storage_mw": 62.5,
+    "storage_mwh": 250.0
+  },
+  {
+    "bus_id": "7042",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7058",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7076",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7095",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7098",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7099",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7186",
+    "net_load_mw": 50.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7204",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "7207",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "7208",
+    "net_load_mw": 95.175,
+    "storage_mw": 8.0,
+    "storage_mwh": 32.0
+  },
+  {
+    "bus_id": "7209",
+    "net_load_mw": 7.447,
+    "storage_mw": 1.25,
+    "storage_mwh": 5.0
+  },
+  {
+    "bus_id": "7210",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "7211",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "7212",
+    "net_load_mw": 2.455,
+    "storage_mw": 0.25,
+    "storage_mwh": 1.0
+  },
+  {
+    "bus_id": "7406",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "7414",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8043",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8057",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8067",
+    "net_load_mw": 100.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8070",
+    "net_load_mw": 150.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8071",
+    "net_load_mw": 150.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8074",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8082",
+    "net_load_mw": 500.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8112",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8126",
+    "net_load_mw": 0.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  },
+  {
+    "bus_id": "8155",
+    "net_load_mw": 1050.0,
+    "storage_mw": 0.0,
+    "storage_mwh": 0.0
+  }
+]

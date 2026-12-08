@@ -1,0 +1,55 @@
+{
+  "selection_rule": "Highest minimum award, then most full awards, then first-place finishes and average rank.",
+  "bus": "6161",
+  "matched_fields": [
+    "expanded__exp_battery_peak_shaving_02",
+    "expanded__exp_candidate_colocation_01",
+    "expanded__exp_economic_hubs_07",
+    "expanded__exp_firm_hybrid_adoption_01",
+    "expanded__exp_shared_corridor_01",
+    "original__battery750__corridor_crowd",
+    "original__battery750__top_ranked",
+    "original__generation750_battery750__corridor_spread",
+    "original__generation750_battery750__w2s1_hotspots",
+    "original__grid_only__top_ranked",
+    "stress__hybrid_all_targets_full",
+    "stress__one_2127_full"
+  ],
+  "finalists": {
+    "6161": {
+      "count": 12,
+      "full": 12,
+      "firsts": 7,
+      "minimum_mw": 1500.0,
+      "minimum_case": "expanded__exp_battery_peak_shaving_02",
+      "minimum_case_rank": 2,
+      "minimum_case_winner": "rival-01",
+      "median_mw": 1500.0,
+      "average_mw": 1500.0,
+      "average_rank": 1.5,
+      "worst_rank": 3,
+      "ranks": {
+        "1": 7,
+        "2": 4,
+        "3": 1
+      }
+    },
+    "6197": {
+      "count": 12,
+      "full": 12,
+      "firsts": 6,
+      "minimum_mw": 1500.0,
+      "minimum_case": "expanded__exp_battery_peak_shaving_02",
+      "minimum_case_rank": 2,
+      "minimum_case_winner": "rival-01",
+      "median_mw": 1500.0,
+      "average_mw": 1500.0,
+      "average_rank": 1.5,
+      "worst_rank": 2,
+      "ranks": {
+        "1": 6,
+        "2": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,1018 @@
+{
+  "grid_only__realistic_flexible_sizing_overlap_0_22": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 0 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 536.131036,
+      "class_award_mw": 3582.145492,
+      "rivals_overlapping_team07": 0
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "7282", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6333", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1041", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "3038", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "7187", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1025", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "1025", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7126", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "7077", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1025", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "1041", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "3038", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3038", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_flexible_sizing_overlap_2_14": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 2 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 468.833504,
+      "class_award_mw": 3582.145491,
+      "rivals_overlapping_team07": 2
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "7076", "request_mw": 750, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3038", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "7076", "request_mw": 750, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 187.5, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 187.5, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 187.5, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3056", "request_mw": 187.5, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "1041", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7126", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "7079", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1025", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3038", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "1081", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3038", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "3056", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6293", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_flexible_sizing_overlap_2_22": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 2 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 535.162703,
+      "class_award_mw": 3582.145492,
+      "rivals_overlapping_team07": 2
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "1032", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "1032", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7282", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3056", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "7077", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1025", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3038", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "7282", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3038", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7126", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "1081", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "7187", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_flexible_sizing_overlap_2_29": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 2 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 517.623316,
+      "class_award_mw": 3581.313134,
+      "rivals_overlapping_team07": 2
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "1047", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 166.66666666666666, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 166.66666666666666, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 166.66666666666666, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "7414", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1032", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7282", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "7282", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4195", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4140", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "1081", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3141", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6333", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4195", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4140", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7126", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6038", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6334", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "6334", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4195", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "7282", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3018", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6038", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_flexible_sizing_overlap_3_09": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 3 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 444.626345,
+      "class_award_mw": 3581.313492,
+      "rivals_overlapping_team07": 3
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "7414", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1047", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "1032", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1047", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7282", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "7076", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7414", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4195", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "6239", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "7187", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3141", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "7126", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3083", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6197", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6334", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_flexible_sizing_overlap_3_14": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 3 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 384.619047,
+      "class_award_mw": 3582.145492,
+      "rivals_overlapping_team07": 3
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "1047", "request_mw": 750, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "7076", "request_mw": 750, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7126", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6333", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "7076", "request_mw": 600, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3056", "request_mw": 450.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 450.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "1041", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3056", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "6334", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "1041", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "7077", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1025", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6149", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_flexible_sizing_overlap_3_19": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 3 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 369.898956,
+      "class_award_mw": 3581.313492,
+      "rivals_overlapping_team07": 3
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "1047", "request_mw": 750, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3083", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6057", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6299", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "7076", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6298", "request_mw": 333.3333333333333, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "1032", "request_mw": 600, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6299", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6334", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6066", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "6334", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "7126", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6066", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "6161", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6228", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_flexible_sizing_overlap_3_25": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 3 overlapping the reference bid. Rival sites could request above standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 431.256615,
+      "class_award_mw": 3581.313492,
+      "rivals_overlapping_team07": 3
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "7414", "request_mw": 375, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1047", "request_mw": 375, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6333", "request_mw": 750.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "7414", "request_mw": 375, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 375, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "7076", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1047", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6333", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "6161", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "6141", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7126", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "1081", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "6197", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3018", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "7187", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7282", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4195", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3083", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_standalone_screened_overlap_0_06": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 0 overlapping the reference bid. Rival sites were sized within standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 768.076783,
+      "class_award_mw": 3350.283274,
+      "rivals_overlapping_team07": 0
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "6239", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "1081", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "6239", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1041", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "1081", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "6147", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_standalone_screened_overlap_1_31": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 1 overlapping the reference bid. Rival sites were sized within standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 613.788978,
+      "class_award_mw": 3355.637401,
+      "rivals_overlapping_team07": 1
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "1047", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3038", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1025", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1041", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7282", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6299", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "4140", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "3083", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6057", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "1041", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4140", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "6107", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "6293", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6299", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "5236", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6298", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6066", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1041", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6056", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_standalone_screened_overlap_2_21": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 2 overlapping the reference bid. Rival sites were sized within standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 620.847908,
+      "class_award_mw": 3355.095903,
+      "rivals_overlapping_team07": 2
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "1047", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "7076", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1047", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "6161", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6333", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3141", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "6161", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6333", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6038", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "5236", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "4140", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3018", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6146", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3141", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_standalone_screened_overlap_2_22": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 2 overlapping the reference bid. Rival sites were sized within standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 487.604399,
+      "class_award_mw": 3582.145134,
+      "rivals_overlapping_team07": 2
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "7414", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 250.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "1047", "request_mw": 600, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6293", "request_mw": 225.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 225.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7187", "request_mw": 225.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7077", "request_mw": 225.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6239", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6333", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1041", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "6161", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1081", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6333", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6141", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_standalone_screened_overlap_3_21": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 3 overlapping the reference bid. Rival sites were sized within standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 588.331971,
+      "class_award_mw": 3361.63496,
+      "rivals_overlapping_team07": 3
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "1047", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "1047", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "7414", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6147", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6146", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6334", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "6146", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6161", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3018", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "4140", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1056", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4195", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "3141", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "4195", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6141", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5359", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6149", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  },
+  "grid_only__realistic_standalone_screened_overlap_3_29": {
+    "category": "stress",
+    "description": "Nine grid-only rivals with 3 overlapping the reference bid. Rival sites were sized within standalone hosting estimates.",
+    "reference_evaluation": {
+      "carried_sha256": "d0e13a2d55810c79b4331a04ccdfc0d99301c1bea51192d03a442db54bbedfb6",
+      "horizon": 120,
+      "team07_grid_only_bid_mw_by_bus": {
+        "1047": 500,
+        "1032": 250,
+        "7076": 450,
+        "7414": 300
+      },
+      "team07_award_mw": 592.86417,
+      "class_award_mw": 3366.874557,
+      "rivals_overlapping_team07": 3
+    },
+    "rivals": {
+      "rival-01": [
+        {"bus": "7414", "request_mw": 450, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 450, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "3018", "request_mw": 200.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 200.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 200.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-02": [
+        {"bus": "7414", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1047", "request_mw": 500, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7079", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-03": [
+        {"bus": "1047", "request_mw": 450, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7076", "request_mw": 450, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6146", "request_mw": 600.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-04": [
+        {"bus": "6107", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6145", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-05": [
+        {"bus": "1056", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "7282", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-06": [
+        {"bus": "6161", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6239", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "5236", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6038", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-07": [
+        {"bus": "3141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6197", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "1061", "request_mw": 300.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-08": [
+        {"bus": "4140", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6107", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6334", "request_mw": 500.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ],
+      "rival-09": [
+        {"bus": "6148", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "4140", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6177", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0},
+        {"bus": "6141", "request_mw": 375.0, "generator_mw": 0, "battery_mw": 0, "battery_mwh": 0}
+      ]
+    }
+  }
+}

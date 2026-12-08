@@ -1,0 +1,87 @@
+{
+  "scenarios": 100,
+  "solved_plan_evaluations": 300,
+  "horizons_checked_per_evaluation": 120,
+  "max_shed_mwh": 3.0887956773677576e-08,
+  "max_weighted_capacity_shortfall_mw": 8.338247425854206e-06,
+  "solver_methods": {
+    "shared_peak_matrix": 206,
+    "shared_tangent_peak_matrix": 78,
+    "independent_matrix_recourse": 16
+  },
+  "plans": {
+    "3x500": {
+      "valid_results": 100,
+      "full_awards": 100,
+      "minimum": [
+        1500.0,
+        "exp_battery_peak_shaving_01",
+        1,
+        "team07"
+      ],
+      "rank_counts": {
+        "2": 23,
+        "1": 75,
+        "3": 2
+      },
+      "winner_counts": {
+        "rival-02": 5,
+        "rival-09": 2,
+        "team07": 75,
+        "rival-04": 7,
+        "rival-01": 7,
+        "rival-08": 2,
+        "rival-03": 2
+      }
+    },
+    "5x300": {
+      "valid_results": 100,
+      "full_awards": 99,
+      "minimum": [
+        1415.2172992402268,
+        "exp_battery_peak_shaving_02",
+        2,
+        "rival-01"
+      ],
+      "rank_counts": {
+        "2": 21,
+        "1": 76,
+        "3": 3
+      },
+      "winner_counts": {
+        "rival-02": 4,
+        "rival-09": 2,
+        "team07": 76,
+        "rival-04": 7,
+        "rival-01": 7,
+        "rival-08": 2,
+        "rival-03": 2
+      }
+    },
+    "15x100": {
+      "valid_results": 100,
+      "full_awards": 87,
+      "minimum": [
+        1370.6542968750007,
+        "exp_shared_corridor_01",
+        1,
+        "team07"
+      ],
+      "rank_counts": {
+        "2": 25,
+        "1": 74,
+        "3": 1
+      },
+      "winner_counts": {
+        "rival-02": 5,
+        "rival-09": 2,
+        "team07": 74,
+        "rival-04": 4,
+        "rival-01": 9,
+        "rival-08": 2,
+        "rival-03": 2,
+        "rival-06": 2
+      }
+    }
+  }
+}

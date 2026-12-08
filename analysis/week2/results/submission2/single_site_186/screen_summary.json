@@ -1,0 +1,195 @@
+[
+  {
+    "bus": "6161",
+    "count": 6,
+    "full": 6,
+    "firsts": 3,
+    "minimum_mw": 1500.0,
+    "minimum_case": "expanded__exp_battery_peak_shaving_02",
+    "minimum_case_rank": 2,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 1500.0,
+    "average_mw": 1500.0,
+    "average_rank": 1.5,
+    "worst_rank": 2,
+    "ranks": {
+      "1": 3,
+      "2": 3
+    }
+  },
+  {
+    "bus": "6197",
+    "count": 6,
+    "full": 6,
+    "firsts": 2,
+    "minimum_mw": 1500.0,
+    "minimum_case": "expanded__exp_battery_peak_shaving_02",
+    "minimum_case_rank": 2,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 1500.0,
+    "average_mw": 1500.0,
+    "average_rank": 1.6666666666666667,
+    "worst_rank": 2,
+    "ranks": {
+      "1": 2,
+      "2": 4
+    }
+  },
+  {
+    "bus": "6239",
+    "count": 6,
+    "full": 5,
+    "firsts": 3,
+    "minimum_mw": 1437.5788179333508,
+    "minimum_case": "expanded__exp_battery_peak_shaving_02",
+    "minimum_case_rank": 3,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 1500.0,
+    "average_mw": 1489.5964696555584,
+    "average_rank": 1.6666666666666667,
+    "worst_rank": 3,
+    "ranks": {
+      "1": 3,
+      "2": 2,
+      "3": 1
+    }
+  },
+  {
+    "bus": "4196",
+    "count": 6,
+    "full": 0,
+    "firsts": 2,
+    "minimum_mw": 1281.5911659745318,
+    "minimum_case": "expanded__exp_shared_corridor_01",
+    "minimum_case_rank": 4,
+    "minimum_case_winner": "rival-05",
+    "median_mw": 1358.940787820258,
+    "average_mw": 1357.6605272553986,
+    "average_rank": 2.3333333333333335,
+    "worst_rank": 4,
+    "ranks": {
+      "1": 2,
+      "2": 2,
+      "4": 2
+    }
+  },
+  {
+    "bus": "6036",
+    "count": 6,
+    "full": 2,
+    "firsts": 2,
+    "minimum_mw": 1252.3048177062387,
+    "minimum_case": "expanded__exp_battery_peak_shaving_02",
+    "minimum_case_rank": 4,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 1364.3825118021396,
+    "average_mw": 1390.4488748874198,
+    "average_rank": 2,
+    "worst_rank": 4,
+    "ranks": {
+      "1": 2,
+      "2": 3,
+      "4": 1
+    }
+  },
+  {
+    "bus": "6333",
+    "count": 6,
+    "full": 4,
+    "firsts": 3,
+    "minimum_mw": 1137.907592541594,
+    "minimum_case": "expanded__exp_battery_peak_shaving_02",
+    "minimum_case_rank": 7,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 1500.0,
+    "average_mw": 1435.462573740666,
+    "average_rank": 2.3333333333333335,
+    "worst_rank": 7,
+    "ranks": {
+      "1": 3,
+      "2": 2,
+      "7": 1
+    }
+  },
+  {
+    "bus": "5179",
+    "count": 6,
+    "full": 4,
+    "firsts": 3,
+    "minimum_mw": 621.1221628256303,
+    "minimum_case": "stress__hybrid_all_targets_full",
+    "minimum_case_rank": 6,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 1500.0,
+    "average_mw": 1207.8022960657436,
+    "average_rank": 3,
+    "worst_rank": 7,
+    "ranks": {
+      "1": 3,
+      "2": 1,
+      "6": 1,
+      "7": 1
+    }
+  },
+  {
+    "bus": "8133",
+    "count": 6,
+    "full": 1,
+    "firsts": 0,
+    "minimum_mw": 569.0823988534182,
+    "minimum_case": "stress__one_2127_full",
+    "minimum_case_rank": 7,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 847.356316375748,
+    "average_mw": 928.6190151586969,
+    "average_rank": 5.666666666666667,
+    "worst_rank": 8,
+    "ranks": {
+      "2": 1,
+      "5": 1,
+      "6": 2,
+      "7": 1,
+      "8": 1
+    }
+  },
+  {
+    "bus": "5033",
+    "count": 6,
+    "full": 4,
+    "firsts": 3,
+    "minimum_mw": 0.0,
+    "minimum_case": "stress__hybrid_all_targets_full",
+    "minimum_case_rank": 10,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 1500.0,
+    "average_mw": 1093.7822358861958,
+    "average_rank": 3.6666666666666665,
+    "worst_rank": 10,
+    "ranks": {
+      "1": 3,
+      "2": 1,
+      "7": 1,
+      "10": 1
+    }
+  },
+  {
+    "bus": "3048",
+    "count": 6,
+    "full": 2,
+    "firsts": 1,
+    "minimum_mw": 0.0,
+    "minimum_case": "stress__hybrid_all_targets_full",
+    "minimum_case_rank": 10,
+    "minimum_case_winner": "rival-01",
+    "median_mw": 839.8078233635747,
+    "average_mw": 779.9359411211916,
+    "average_rank": 5.666666666666667,
+    "worst_rank": 10,
+    "ranks": {
+      "1": 1,
+      "2": 2,
+      "9": 1,
+      "10": 2
+    }
+  }
+]

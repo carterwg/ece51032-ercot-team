@@ -1,0 +1,25 @@
+{
+  "carried_csv_sha256": "afb2795e93456850851125c8109b3de554662a93a5ea46022aec8d4ddc68028a",
+  "base_grid_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "scoring_rules_sha256": "0373aa6fbc2ea23410c067442a834177aadc4d22cbb4e120f354dbaabdddc1f2",
+  "horizon": 120,
+  "baseline_mw": 12750.0,
+  "retained_inputs": {
+    "s1_retained_site_assets.json": "c36f5e1563c91d9775882d2216cbd221b5372106676b97f12154b06b700912cc",
+    "s1_public_bus_totals.json": "659157db59bad62aab7b5b5b9d38b8e3d51241a308619d7d5fb6d3affda2e106"
+  },
+  "plans": {
+    "3x500": {
+      "candidate_sha256": "72f4907432231f16124877a79b164e7c9988acc7e85d52ea5b37fa12aeb01400",
+      "source": "runs/week2-s2-3site-battery500/plan-2011-5015-5179"
+    },
+    "5x300": {
+      "candidate_sha256": "6befdac16155bd5fb3e935a81bf7495f43fbf0167b85a6fa860aca4850ea51a0",
+      "source": "runs/week2-s2-5site-battery300"
+    },
+    "15x100": {
+      "candidate_sha256": "38e03e85a63533ec397ebc5d23d53cd6aa1e81734cb8a606250ad093152b52e7",
+      "source": "runs/week2-s2-15site-battery100"
+    }
+  }
+}
