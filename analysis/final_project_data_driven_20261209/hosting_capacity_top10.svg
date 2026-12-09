@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:25px;font-weight:bold}.sub{font-size:13px;fill:#475569}.head{font-size:18px;font-weight:bold}.row{font-size:13px}.note{font-size:12px;fill:#475569}</style>
+<text x="34" y="38" class="title">Worst-period one-bus hosting-capacity screens</text>
+<text x="34" y="61" class="sub">MW; independent screens under different release/grid snapshots. Not a joint-allocation guarantee.</text>
+<text x="36" y="104" class="head">500 MW release</text>
+<text x="36" y="147" class="row">01 · 6349</text>
+<rect x="108" y="132" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="147" class="row">3,024.6</text>
+<text x="36" y="187" class="row">02 · 5045</text>
+<rect x="108" y="172" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="187" class="row">3,024.6</text>
+<text x="36" y="227" class="row">03 · 5120</text>
+<rect x="108" y="212" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="227" class="row">3,024.6</text>
+<text x="36" y="267" class="row">04 · 5131</text>
+<rect x="108" y="252" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="267" class="row">3,024.6</text>
+<text x="36" y="307" class="row">05 · 5236</text>
+<rect x="108" y="292" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="307" class="row">3,024.6</text>
+<text x="36" y="347" class="row">06 · 5279</text>
+<rect x="108" y="332" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="347" class="row">3,024.6</text>
+<text x="36" y="387" class="row">07 · 5018</text>
+<rect x="108" y="372" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="387" class="row">3,024.6</text>
+<text x="36" y="427" class="row">08 · 6045</text>
+<rect x="108" y="412" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="427" class="row">3,024.6</text>
+<text x="36" y="467" class="row">09 · 6056</text>
+<rect x="108" y="452" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="467" class="row">3,024.6</text>
+<text x="36" y="507" class="row">10 · 6197</text>
+<rect x="108" y="492" width="89.3" height="22" rx="3" fill="#2563eb"/>
+<text x="205.3" y="507" class="row">3,024.6</text>
+<text x="36" y="548" class="note">All 10 minima occur in period 109. Branch attribution is unavailable in these outputs.</text>
+<text x="610" y="104" class="head">1,500 MW release</text>
+<text x="610" y="147" class="row">01 · 3048</text>
+<rect x="682" y="132" width="295.7" height="22" rx="3" fill="#0f766e"/>
+<text x="985.7" y="147" class="row">10,015.5</text>
+<text x="610" y="187" class="row">02 · 5045</text>
+<rect x="682" y="172" width="288.4" height="22" rx="3" fill="#0f766e"/>
+<text x="978.4" y="187" class="row">9,768.8</text>
+<text x="610" y="227" class="row">03 · 5179</text>
+<rect x="682" y="212" width="282.4" height="22" rx="3" fill="#0f766e"/>
+<text x="972.4" y="227" class="row">9,563.7</text>
+<text x="610" y="267" class="row">04 · 5033</text>
+<rect x="682" y="252" width="230.5" height="22" rx="3" fill="#0f766e"/>
+<text x="920.5" y="267" class="row">7,807.1</text>
+<text x="610" y="307" class="row">05 · 5049</text>
+<rect x="682" y="292" width="219.8" height="22" rx="3" fill="#0f766e"/>
+<text x="909.8" y="307" class="row">7,446.0</text>
+<text x="610" y="347" class="row">06 · 5236</text>
+<rect x="682" y="332" width="217.7" height="22" rx="3" fill="#0f766e"/>
+<text x="907.7" y="347" class="row">7,372.1</text>
+<text x="610" y="387" class="row">07 · 6107</text>
+<rect x="682" y="372" width="211.0" height="22" rx="3" fill="#0f766e"/>
+<text x="901.0" y="387" class="row">7,147.3</text>
+<text x="610" y="427" class="row">08 · 5260</text>
+<rect x="682" y="412" width="209.9" height="22" rx="3" fill="#0f766e"/>
+<text x="899.9" y="427" class="row">7,109.8</text>
+<text x="610" y="467" class="row">09 · 5015</text>
+<rect x="682" y="452" width="206.7" height="22" rx="3" fill="#0f766e"/>
+<text x="896.7" y="467" class="row">6,999.7</text>
+<text x="610" y="507" class="row">10 · 5018</text>
+<rect x="682" y="492" width="206.2" height="22" rx="3" fill="#0f766e"/>
+<text x="896.2" y="507" class="row">6,984.6</text>
+<text x="610" y="548" class="note">All 10 minima occur in period 109. Branch attribution is unavailable in these outputs.</text>
+<line x1="36" y1="570" x2="1144" y2="570" stroke="#cbd5e1"/>
+<text x="36" y="593" class="note">500 MW source: team project all-bus screen. 1,500 MW source: instructor recovered 2,000-bus run (240,000/240,000 optimal points).</text>
+</svg>

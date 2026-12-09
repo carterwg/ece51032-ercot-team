@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="642" viewBox="0 0 1120 642">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="42" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#263238">Week 2 S1: aggregate load by bus</text>
+<text x="40" y="72" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#52616b">Top 12 reported bus totals, plus all five Team 7 site buses</text>
+<text x="40" y="102" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#52616b">Orange marks a Team 7 site location; each bar remains the all-team bus aggregate.</text>
+<text x="40" y="167" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">8155  BREMOND 0</text>
+<rect x="290" y="150" width="600.00" height="19" rx="3" fill="#d97706"/>
+<text x="902" y="166" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">1,070.000 MW</text>
+<text x="40" y="196" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">5179  CORSICANA 2 0</text>
+<rect x="290" y="179" width="468.75" height="19" rx="3" fill="#d97706"/>
+<text x="902" y="195" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">835.937 MW</text>
+<text x="40" y="225" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">5236  OLNEY 1 0</text>
+<rect x="290" y="208" width="440.71" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="224" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">785.937 MW</text>
+<text x="40" y="254" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">6107  ROCKDALE 1 0</text>
+<rect x="290" y="237" width="440.71" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">785.937 MW</text>
+<text x="40" y="283" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">5045  STEPHENVILLE 0</text>
+<rect x="290" y="266" width="384.64" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">685.937 MW</text>
+<text x="40" y="312" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">1079  ODESSA 1 8</text>
+<rect x="290" y="295" width="347.66" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="311" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">620.000 MW</text>
+<text x="40" y="341" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">5358  RIESEL 1 0</text>
+<rect x="290" y="324" width="328.56" height="19" rx="3" fill="#d97706"/>
+<text x="902" y="340" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">585.937 MW</text>
+<text x="40" y="370" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">2002  SAVOY 0</text>
+<rect x="290" y="353" width="291.59" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="369" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">520.000 MW</text>
+<text x="40" y="399" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">8082  FRANKLIN 0</text>
+<rect x="290" y="382" width="291.59" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">520.000 MW</text>
+<text x="40" y="428" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">5015  KELLER 2 0</text>
+<rect x="290" y="411" width="244.45" height="19" rx="3" fill="#d97706"/>
+<text x="902" y="427" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">435.937 MW</text>
+<text x="40" y="457" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">6003  BASTROP 0</text>
+<rect x="290" y="440" width="235.51" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="456" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">420.000 MW</text>
+<text x="40" y="486" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">7018  NURSERY 0</text>
+<rect x="290" y="469" width="207.48" height="19" rx="3" fill="#4b78a8"/>
+<text x="902" y="485" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">370.000 MW</text>
+<text x="40" y="515" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">2011  PANHANDLE 2 0</text>
+<rect x="290" y="498" width="179.44" height="19" rx="3" fill="#d97706"/>
+<text x="902" y="514" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#263238">320.000 MW</text>
+<text x="40" y="562" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">Source rows: 119 | Sum of reported load_mw: 15,000.003 MW</text>
+<text x="40" y="586" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#52616b">The aggregate does not identify site-level awards, owner-specific load, or hourly net grid withdrawal.</text>
+<text x="40" y="610" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#52616b">Team 7&#x27;s uploaded W2S1 CSV requests 300 MW at each highlighted bus; do not read 300 MW as the bar value.</text>
+</svg>

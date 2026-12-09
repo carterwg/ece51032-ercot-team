@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="500" viewBox="0 0 980 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:24px;font-weight:bold}.sub{font-size:13px;fill:#475569}.label{font-size:14px}.value{font-size:15px;font-weight:bold}.small{font-size:12px;fill:#475569}</style>
+<text x="34" y="36" class="title">Observed score evidence (USD billions)</text>
+<text x="34" y="59" class="sub">Week 1 is total-only; Week 2 S1 components are rounded instructor feedback. Week 2 S2 score was not provided.</text>
+<line x1="50" y1="410" x2="930" y2="410" stroke="#64748b"/>
+<rect x="95" y="347.2" width="115" height="62.8" fill="#64748b"/>
+<text x="103" y="337.2" class="value">$17.930B</text>
+<text x="92" y="438" class="label">Week 1 S1</text>
+<text x="90" y="462" class="small">practice; total only</text>
+<rect x="330" y="87.0" width="118" height="323.0" fill="#2563eb"/>
+<text x="343" y="77.0" class="value">+$92.290B</text>
+<text x="335" y="438" class="label">IT value</text>
+<rect x="480" y="87.0" width="118" height="131.2" fill="#dc2626"/>
+<text x="483" y="152.6" class="value">−$37.500B</text>
+<text x="473" y="438" class="label">Site cost</text>
+<line x1="448" y1="87.0" x2="480" y2="87.0" stroke="#64748b" stroke-dasharray="4 4"/>
+<rect x="630" y="218.2" width="118" height="191.8" fill="#0f766e"/>
+<text x="636" y="208.2" class="value">$54.790B</text>
+<text x="638" y="438" class="label">W2 S1 score</text>
+<line x1="598" y1="218.2" x2="630" y2="218.2" stroke="#64748b" stroke-dasharray="4 4"/>
+<text x="325" y="471" class="small">Generator, storage and grid-energy charges: $0 for this submitted grid-only plan.</text>
+<rect x="840" y="180" width="100" height="160" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="850" y="213" class="label">W2 S2</text>
+<text x="849" y="239" class="small">score not</text>
+<text x="849" y="258" class="small">provided;</text>
+<text x="849" y="277" class="small">no total</text>
+<text x="849" y="296" class="small">inferred</text>
+</svg>

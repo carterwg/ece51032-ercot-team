@@ -1,0 +1,54 @@
+{
+  "description": "Reproducible, presentation-ready figures for the ERCOT final project report.",
+  "scope": "No new simulations; figures summarize saved aggregate data and conditional scenario results.",
+  "inputs": {
+    "w2s1_aggregate_bus_summary": {
+      "path": "analysis\\week2\\public_results\\new_installations_by_bus_w2s1.csv",
+      "sha256": "ed452bcbbe9dda12be7dccbff9fa5c072b4793beeed5648ee8bb1afddaeb31b9"
+    },
+    "w2s2_scenario_comparison": {
+      "path": "analysis\\week2\\results\\submission2\\single_site_186\\scenario_awards_and_ranks.csv",
+      "sha256": "973ec7416f9bd4963621ff42d511184475af542bdc1f4bd46bd2cecd75161e41"
+    },
+    "w2s2_single_site_candidate": {
+      "path": "analysis\\week2\\results\\submission2\\candidates\\1x1500_bus_6161.csv",
+      "sha256": "bc054fe4f47c3b8e6392304ae35bcde1e34bfb1be1923dde96d7e506a9b8a6d3"
+    },
+    "actual_w2s1_upload_sha256": "7abeb4c591b5e1cd83faf8ed133388b29b0c705602712157cf3911b3c63bc7c2"
+  },
+  "w2s1_aggregate_summary": {
+    "rows": 119,
+    "unique_buses": 119,
+    "load_mw_sum": 15000.003,
+    "team7_site_buses": [
+      "2011",
+      "5015",
+      "5179",
+      "5358",
+      "8155"
+    ],
+    "chart_rows": 13
+  },
+  "w2s2_conditional_summary": {
+    "scenario_count": 186,
+    "single_site": {
+      "full_awards": 186,
+      "first_place_finishes": 141,
+      "minimum_award_mw": 1500.0,
+      "average_rank": 1.29
+    },
+    "three_site": {
+      "full_awards": 169,
+      "first_place_finishes": 138,
+      "minimum_award_mw": 829.196,
+      "average_rank": 1.48
+    },
+    "paired_award_wins_single_site": 17,
+    "paired_award_wins_three_site": 0
+  },
+  "outputs": [
+    "w2s1_aggregate_bus_load.svg",
+    "w2s2_conditional_scenario_comparison.svg"
+  ],
+  "reproduce": "From the team repository root: python .\\analysis\\final_project_content_20261208\\build_presentation_figures.py"
+}

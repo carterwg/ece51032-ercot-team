@@ -1,0 +1,11 @@
+rank,bus,min_hosting_capacity_mw,limiting_period,limiting_constraint_or_type,source
+1,6349,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+2,5045,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+3,5120,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+4,5131,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+5,5236,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+6,5279,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+7,5018,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+8,6045,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+9,6056,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"
+10,6197,3024.604,109,"Capacity ceiling matches aggregate generation headroom; per-bus constraint attribution not reported","analysis/carter_week1_material/hosting_capacity_all_buses.csv"

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="410" viewBox="0 0 1020 410">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:22px;font-weight:bold}.label{font-size:14px}.small{font-size:12px;fill:#475569}</style>
+<text x="30" y="34" class="title">Generation headroom is not deliverability</text>
+<text x="30" y="57" class="small">System-wide arithmetic and observed class allocation are distinct quantities; no class branch-flow record was located.</text>
+<text x="30" y="113" class="label">W1 supply headroom at peak</text>
+<rect x="360" y="95" width="66.9" height="27" rx="3" fill="#64748b"/>
+<text x="434.9" y="113" class="label">3.025 GW</text>
+<text x="860" y="113" class="small">screen; period 109</text>
+<text x="30" y="175" class="label">W2 class request</text>
+<rect x="360" y="157" width="331.6" height="27" rx="3" fill="#2563eb"/>
+<text x="699.6" y="175" class="label">15.000 GW</text>
+<text x="860" y="175" class="small">10 × 1.5 GW</text>
+<text x="30" y="237" class="label">W2 aggregate generation headroom</text>
+<rect x="360" y="219" width="400.4" height="27" rx="3" fill="#0f766e"/>
+<text x="768.4" y="237" class="label">18.114 GW</text>
+<text x="860" y="237" class="small">period 109; pre-request</text>
+<text x="30" y="299" class="label">W2 class allocation reported</text>
+<rect x="360" y="281" width="279.9" height="27" rx="3" fill="#d97706"/>
+<text x="647.9" y="299" class="label">12.660 GW</text>
+<text x="860" y="299" class="small">observed; 84.4%</text>
+<line x1="30" y1="350" x2="990" y2="350" stroke="#cbd5e1"/>
+<text x="30" y="375" class="small">Separate conditional diagnostic: branch b02389 (7077→7078), 198 MW rating, binds in a modeled hub-heavy field at period 109.</text>
+<text x="30" y="394" class="small">This branch example is not an observed class flow and is not attributed to the actual Team 7 awards.</text>
+</svg>

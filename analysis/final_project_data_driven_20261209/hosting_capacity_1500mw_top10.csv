@@ -1,0 +1,11 @@
+rank,bus,min_hosting_capacity_mw,limiting_period,limiting_constraint_or_type,source
+1,3048,10015.460,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+2,5045,9768.786,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+3,5179,9563.701,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+4,5033,7807.059,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+5,5049,7445.959,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+6,5236,7372.053,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+7,6107,7147.280,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+8,5260,7109.777,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+9,5015,6999.734,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"
+10,5018,6984.604,109,"Not attributed in capacity-only output","instructor/analysis/hosting_capacity/activsg2000_representative_v1/bus_min_hosting_capacity.csv"

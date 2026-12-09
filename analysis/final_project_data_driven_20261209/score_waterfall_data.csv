@@ -1,0 +1,12 @@
+week,submission,status,component,value_usd,notes
+Week 1 (practice),S1,observed class result,Submission score,17930236000,"Total-only: rank 3/9, full 500 MW allocation; component-level class feedback not available in a consistent source."
+Week 2,S1,observed private feedback,IT value,92290000000,"Rounded instructor feedback; value of served load."
+Week 2,S1,observed private feedback,Site capital cost,-37500000000,"Rounded instructor feedback."
+Week 2,S1,observed private feedback,Generator capital cost,0,"Submitted CSV has no generator."
+Week 2,S1,observed private feedback,Generator operating cost,0,"Submitted CSV has no generator."
+Week 2,S1,observed private feedback,Storage capital cost,0,"Submitted CSV has no storage."
+Week 2,S1,observed private feedback,Storage operating cost,0,"Submitted CSV has no storage."
+Week 2,S1,observed private feedback,Grid energy purchase cost,0,"Week 2 feedback: zero grid-energy charge; this does not imply other costs are zero."
+Week 2,S1,observed private feedback,Submission score,54790000000,"Rounded score; component arithmetic reconciles at the displayed precision."
+Week 2,S2,not provided,Team 7 score components,,"No private Team 7 feedback was provided; no waterfall or total inferred."
+Week 2,total,not provided,Combined Week 2 total,,"Do not sum a missing Team 7 S2 score."

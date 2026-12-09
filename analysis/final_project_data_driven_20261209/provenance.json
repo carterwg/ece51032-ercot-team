@@ -1,0 +1,151 @@
+{
+  "package": "final_project_data_driven_20261209",
+  "created": "2026-12-09",
+  "purpose": "Data-driven Week 1 practice and Week 2 ERCOT presentation/report materials; no new simulations run.",
+  "repository_state": {
+    "team_repository": {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team",
+      "revision": "1e7134956f420e2fd8d22cff3eb77ad7d10facc6",
+      "branch": "main",
+      "status_at_inspection": "Behind origin/main by one commit; prior untracked report package analysis/final_project_content_20261208/ existed. No pull or source changes made."
+    },
+    "instructor_checkout": {
+      "path": "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor",
+      "revision": "7a402e772a10d018755f866f45c4112f04b0ce3a",
+      "status_at_inspection": "Pre-existing untracked analysis/, notes/, and test.py were left untouched; checkout treated as read-only."
+    },
+    "week2_1500mw_workspace": {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ercot-week2-1500mw",
+      "status_at_inspection": "Not a Git repository; manifest used as configuration and provenance source."
+    }
+  },
+  "release_regimes": [
+    {
+      "scope": "Team repository 500 MW project; applies to Week 1/practice analysis",
+      "release_file": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\configs\\rounds\\finalized_release_500mw.json",
+      "release_sha256": "EA221773A00663A012A116F7C58D672922505FBC64C611C2C0C47A754C91B2E7",
+      "scoring_rules_file": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\configs\\scoring\\dispatch_scoring_rules_500mw.json",
+      "scoring_rules_sha256": "B9C266FEF650FBB9E7DE50D6ED87F385D07379213AD8643208A483A6CA2793F1",
+      "connection_limit_mw": 500,
+      "warning": "Not used to interpret Week 2 submissions."
+    },
+    {
+      "scope": "Separate Week 2/3 workspace; applies to Week 2 analysis",
+      "manifest_file": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ercot-week2-1500mw\\manifest.json",
+      "manifest_sha256": "8A3D543DBE532F8F398022314B2ADF08CB6827770DD4AB9CBAACDF6579757635",
+      "connection_limit_mw": 1500,
+      "verified_settings": "The project manifest records the updated 1,500 MW maximum, Week 3 energy price cap, all generators available, and 90% branch ratings. Week 3 is out of this report's scope."
+    }
+  ],
+  "sources": [
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\CLOUD_HANDOFF.md",
+      "sha256": "6ED346E6FF47248DA7CBEE593703C493EC1E9AD1E1DC2B00414FD21D843CBCBA",
+      "evidence": "Team strategy context and observed Week 1 result; read before analysis."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\submissions\\week1\\team07_week1_sub1.csv",
+      "sha256": "73FCD450797C56DA88E52FDF7A061CCCF034D9ACD12C0327AEE8D3349F0A2363",
+      "evidence": "Submitted Week 1 plan: 500 MW connection, 97 MW generator, 99 MW / 396 MWh storage at bus 6141."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\Downloads\\team07_week2_sub1.csv",
+      "sha256": "7ABEB4C591B5E1CD83FAF8ED133388B29B0C705602712157CF3911B3C63BC7C2",
+      "evidence": "User-supplied Week 2 S1 CSV; five 300 MW sites at 2011, 5015, 5179, 5358, 8155; no generation or storage."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\carter_week1_material\\hosting_capacity_all_buses.csv",
+      "sha256": "B3FAC131933FB269519D88F0F09C7F5853732F5925AE321B5328E192C1C48191",
+      "evidence": "500 MW project, all-bus hosting-capacity output; 2,000 buses."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\carter_week1_material\\manifest.json",
+      "sha256": "AADF138676C4B2BFBB3F118C35580D6235F68EFF40345DC8C056021C2AA46F35",
+      "evidence": "500 MW analysis input fingerprints and scope."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\notes\\carter_week1_notes\\system_reserve_margin_study.md",
+      "sha256": "6E8E3608F535EFD701342457FDC9DB5F0EFD126A0BDC04E08F120EBE1E3F2E14",
+      "evidence": "Period 109 aggregate generation headroom and its relationship to the 500 MW screening ceiling."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\analysis\\hosting_capacity\\activsg2000_representative_v1\\bus_min_hosting_capacity.csv",
+      "sha256": "658093EE53775FF8F9FEBA75D39F1C464BDA5F0E172DBB67F9A1711E1C1D37DE",
+      "evidence": "Recovered full 2,000-bus 1,500 MW-era ranking; 240,000 optimal points."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\notes\\activsg2000_representative_v1_hosting_capacity.md",
+      "sha256": "35D9FECBCA214E696FBDCCA7FBEC6ED8CF37E029E5BF05E7BB4DEA89E5FB15EB",
+      "evidence": "Definition of minimum hosting capacity, earliest limiting period, ranking, recovery, and limitations."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\hosting_capacity_by_bus.csv",
+      "sha256": "EA7B235D00FF338CC1FABF91F406FFB11C32B3CAE68D8C994BEF4464D7811204",
+      "evidence": "Team's 101-bus 1,500 MW subset; used to identify, not resolve, the period-37 versus period-51 mismatch at bus 2011."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\hosting_capacity_manifest.json",
+      "sha256": "846E5F4617366FDC9E92E4C2F176DAD908AE79FA528608278C105C60BF6103B0",
+      "evidence": "Fingerprint for the separate 101-bus screen."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\results\\line_siting\\lines_by_field.csv",
+      "sha256": "BC29D43DF0BD8D2A94223592C099F15A97B95FD79C47D21E78970FE9161CEC2B",
+      "evidence": "Conditional scenario-specific branch sensitivity; not actual class flow."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\results\\submission2\\README.md",
+      "sha256": "81EE1B05DD28E80A8B560597FC9D97C9A05185D8E9AF9AABCF7A7EE03D3604BE",
+      "evidence": "Synthetic S2 scenario definitions and result caveats."
+    },
+    {
+      "path": "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\results\\submission2\\candidates\\1x1500_bus_6161.csv",
+      "sha256": "BC054FE4F47C3B8E6392304AE35BCDE1E34BFB1BE1923DDE96D7E506A9B8A6D3",
+      "evidence": "Saved candidate matching the user-described S2 plan; not an independently located uploaded submission."
+    }
+  ],
+  "observed_feedback_sources": [
+    {
+      "scope": "W1 S1 class outcome",
+      "source": "Team notes recording instructor feedback",
+      "reported": "Rank 3/9; 500/500 MW; $17.930236B.",
+      "discrepancy": "Separate Team-7-only evaluator references report $17.930687B and $17.930580B under different run scopes. These are not substituted for the class result."
+    },
+    {
+      "scope": "W2 S1",
+      "source": "User-provided private feedback",
+      "reported": "Rank 1/10 tied by five teams; 1,500/1,500 MW; $54.790B; IT value +$92.290B; site cost -$37.500B; Week 2 grid energy charge $0."
+    },
+    {
+      "scope": "W2 class allocation",
+      "source": "User-provided results",
+      "reported": "12.66 GW of 15 GW allocated (84.4%); class score range is not assigned to Team 7."
+    },
+    {
+      "scope": "W2 S2 plan",
+      "source": "User confirmation",
+      "reported": "1,500 MW connection and 1,500 MW battery power at bus 6161; candidate file specifies 6,000 MWh. Uploaded S2 CSV and private Team 7 score/rank were not found."
+    }
+  ],
+  "analysis_methods": {
+    "hosting_capacity": "Worst added load for one candidate bus at a time across 120 hourly periods; rankings use underlying unrounded capacities. Not joint hosting capacity and not guaranteed award.",
+    "500mw_ties": "Top values vary by only sub-microwatt precision; table display rounds to 0.001 MW. Ranking follows source order/unrounded values.",
+    "1500mw_ranking": "Recovered instructor full-grid run chosen as primary; 101-bus subset period discrepancy at bus 2011 is disclosed.",
+    "new_simulations": 0
+  },
+  "generated_files": [
+    "README.md",
+    "report.md",
+    "slides.md",
+    "plan_inventory.csv",
+    "hosting_capacity_500mw_top10.csv",
+    "hosting_capacity_1500mw_top10.csv",
+    "hosting_capacity_selected_buses.csv",
+    "score_waterfall_data.csv",
+    "hosting_capacity_top10.svg",
+    "score_waterfalls.svg",
+    "constraint_evidence.svg",
+    "build_charts.py",
+    "provenance.json"
+  ]
+}
