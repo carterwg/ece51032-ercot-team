@@ -115,24 +115,135 @@ run because it finished first **seven times**, compared with **six** for
 `6197`. [Ten-bus screen](../analysis/week2/results/submission2/single_site_186/screen_summary.json) ·
 [Finalist comparison](../analysis/week2/results/submission2/single_site_186/selection.json)
 
-| Saved scenario set | Full awards at `6161` | First-place finishes | Lowest rank |
-| --- | ---: | ---: | ---: |
-| Original scenarios | 54 / 54 | 48 | 3rd |
-| Expanded scenarios | 100 / 100 | 74 | 3rd |
-| Three-site stress scenarios | 32 / 32 | 19 | 4th |
-| **Total** | **186 / 186** | **141** | **4th** |
+On the saved 186 scenarios, the **3 × 500 MW** bid had **169 full awards
+and 138 first-place finishes**. The 6161 single-site bid received more
+capacity in 17 cases and had a better score rank in 15 cases and a worse
+score rank in eight. In the `2127` stress case, 6161 received 1,500 MW
+and ranked second, tied with Rival 01 on score to the cent. The saved
+set included 79 cases with rivals bidding at 6161. The largest battery
+on any one of those rival sites was 750 MW.
 
-The `6161` bid averaged **1.29** in score rank, with 38 second-place,
-five third-place, and two fourth-place finishes. On the same 186 scenarios,
-the **3 × 500 MW** bid had **169 full awards and 138 first-place finishes**.
-The single-site bid received more capacity in 17 cases and had a better
-score rank in 15 cases and a worse score rank in eight. In the `2127`
-stress case, `6161` received 1,500 MW and ranked second, tied with Rival 01
-on score to the cent. The saved set included 79 cases with rivals bidding
-at `6161`. The largest battery on any one of those rival sites was 750 MW.
-All 186 allocations passed the class allocation and 120-hour feasibility checks.
-[Validated `6161` bid](../analysis/week2/results/submission2/candidates/1x1500_bus_6161.csv) ·
-[All 186 awards, ranks, and winners](../analysis/week2/results/submission2/single_site_186/scenario_awards_and_ranks.csv)
+### Matched comparison of buses 6161 and 6197
+
+Both bids were evaluated against **348 distinct rival fields** under the revised
+Week 2 Submission 2 rules, with 12,750 MW of carried grid demand and joint
+dispatch of retained and new batteries. Rival bids are modeled scenarios.
+The added cases comprise 40 targeted tests, 120 randomized fields (60
+grid-wide and 60 corridor-biased), and two additional matched controls.
+
+| Scenario set | Full awards at 6161 | Full awards at 6197 | First places at 6161 | First places at 6197 |
+| --- | ---: | ---: | ---: | ---: |
+| Original 54 scenarios | 54 / 54 | 52 / 54 | 48 | 48 |
+| Expanded 100 scenarios | 100 / 100 | 100 / 100 | 74 | 75 |
+| Three-site stress tests | 32 / 32 | 32 / 32 | 19 | 18 |
+| **Original saved set** | **186 / 186** | **184 / 186** | **141** | **141** |
+| Added targeted tests | 31 / 40 | 35 / 40 | 16 | 15 |
+| Added randomized fields | 119 / 120 | 120 / 120 | 45 | 45 |
+| Added matched controls | 2 / 2 | 2 / 2 | 0 | 0 |
+| **All distinct scenarios** | **338 / 348** | **341 / 348** | **202** | **201** |
+
+| Set and bus | 1st | 2nd | 3rd | 4th | 5th | 7th | Average rank | Lowest award (MW) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Saved 186, 6161 | 141 | 38 | 5 | 2 | 0 | 0 | 1.29 | 1,500.00 |
+| Saved 186, 6197 | 141 | 39 | 5 | 1 | 0 | 0 | 1.28 | 1,012.94 |
+| All 348, 6161 | 202 | 105 | 32 | 7 | 1 | 1 | 1.57 | 822.24 |
+| All 348, 6197 | 201 | 107 | 34 | 4 | 1 | 1 | 1.57 | 1,012.94 |
+
+The two matched controls each placed one 1,500 MW rival at 6161, with
+either 0 or 750 MW of battery power. Both bids received the full award and
+ranked second in both cases. The randomized fields use the supplied
+fixtures for both bids. Rounding put some rival bids up to 0.006 MW above
+the 1,500 MW team cap. An award within 0.01 MW of 1,500 MW counts as full.
+[Comparison with the official results](post_week_two_submission_two_analysis.md)
+
+### Rival bids in the 13 distinct cases with a shortfall
+
+Awards are in MW and ranks are by score. “Full battery” means battery power
+equals the requested site load. The `w2s1` backgrounds model rivals using variants
+of the reconstructed Submission 1 layouts. The hotspot backgrounds put
+the remaining rivals at single sites with 750 MW each of generation and battery power.
+
+| Scenario | 6161 award / rank | 6197 award / rank | Rival bids |
+| --- | ---: | ---: | --- |
+| Original corridor crowd, 1,000 MW generation | 1,500.00 / 1st | 1,267.94 / 1st | Nine 1,500 MW hybrid sites, three each at 6197, 6239, and 6333. Each has 1,000 MW generation and 500 MW battery power. |
+| Original corridor crowd, 750 MW generation | 1,500.00 / 1st | 1,012.94 / 1st | Same three-bus concentration, with 750 MW generation and 750 MW battery power at each rival site. |
+| `F1__hotspots__2rivals_6161_P1500` | 1,411.13 / 3rd | 1,310.62 / 3rd | Two 1,500 MW sites at 6161 with full batteries and zero generation. Seven hybrid hotspot rivals elsewhere. |
+| `F1__hotspots__3rivals_6161_P1500` | 1,067.17 / 4th | 1,025.75 / 7th | Three 1,500 MW sites at 6161 with full batteries and zero generation. Six hybrid hotspot rivals elsewhere. |
+| `F1__w2s1__2rivals_6161_P1500` | 1,445.91 / 1st | 1,500.00 / 1st | Two 1,500 MW sites at 6161 with full batteries and zero generation, alongside reconstructed split layouts. |
+| `F1__w2s1__3rivals_6161_P1500` | 1,096.53 / 4th | 1,500.00 / 1st | Three 1,500 MW sites at 6161 with full batteries and zero generation, alongside reconstructed split layouts. |
+| `F2__hotspots__5n_hop1` | 1,499.91 / 1st | 1,500.00 / 1st | Five 1,500 MW sites with full batteries at 6056, 6141, 6162, 6164, and 6165. Four hybrid hotspot rivals elsewhere. |
+| `F2__w2s1__2n_6141_6056_plus_6161` | 1,493.53 / 2nd | 1,500.00 / 2nd | Three 1,500 MW sites with full batteries at 6141, 6056, and 6161, alongside reconstructed split layouts. |
+| `F2__w2s1__5n_hop1` | 1,151.96 / 3rd | 1,500.00 / 2nd | The same five full-battery neighbors as the hotspot case, alongside reconstructed split layouts. |
+| `F3__top_ranked_PeqC` | 1,500.00 / 3rd | 1,372.31 / 3rd | Nine single-site rivals with 1,500 MW load and battery power each, including one at 6197 and eight at 6239, 6333, 6141, and 6145–6149. |
+| `F3__w2s1_PeqC_plus_6161` | 1,398.72 / 1st | 1,331.05 / 3rd | One full-battery 1,500 MW rival at 6161. All other rival sites also use full batteries in their split layouts, including a 100 MW site at 6197. |
+| `F6__w2s1__6161_6141_P3000` | 1,335.74 / 5th | 1,265.06 / 5th | Two 1,500 MW rival sites at 6161 and 6141 each install 3,000 MW / 12,000 MWh storage. Discharge remains capped by site load. Other rivals use reconstructed split layouts. |
+| `R035_corridor` | 822.24 / 7th | 1,500.00 / 1st | Nine rivals split across distinct corridor-biased buses. Examples include 743.66 MW at 6141 and 837.60 MW at 6148, both with full batteries, plus 359.06 MW at 6162 and 479.20 MW at 6163 with neither generation nor storage. No rival bids at either finalist bus. |
+
+Direct hybrid crowding at 6197 caused both cuts in the original saved set.
+The added tests showed that several full-battery rivals near 6161 can cut its
+award even without a bid directly at 6161. Changing the background rival
+layouts also changed whether moving to 6197 recovered the full award. The
+selected CSV uses **6161**, with a single 1,500 MW site, 1,500 MW /
+6,000 MWh of storage, and zero local generation. It matches the evaluated
+candidate byte for byte and passed the course checker with the Week 2 cap
+and the Submission 1 site-ID check. SHA-256:
+`352aa2c52188d286ee58be86d7c9802a71b20b697981ba497bd33ebd66c45bd2`.
+[Selected Week 2 Submission 2 CSV](../submission_archive/week_2_submission_2/team07_week2_sub2.csv)
+
+The matched runs passed the class allocation and 120-hour feasibility checks.
+
+## Official W2S2 results and nine-rival reconstruction
+
+The class requested 15,000 MW and received **12.66 GW (84.4%)**. Submission 2
+scores ranged from **$7.467B to $53.215B**, with a **$44.762B** median. Week 2
+totals ranged from **$62.073B to $107.480B**, with a **$99.274B** median.
+Team 07 received the full **1,500 MW** at 6161 with a 1,500 MW / 6,000 MWh
+battery and allocation factor 1.0000. Its score was **$52.690B**, tied for
+second with two teams. The breakdown was $92.290B in IT value, $37.500B in
+site cost, $2.100B in storage capital, and zero grid energy charge. Team 07's
+Submission 1 score of **$54.790B** brought its Week 2 and game total through
+two submissions to **$107.480B**, tied for first with two teams. The source
+for these results is the instructor announcement and Team 07's private
+feedback.
+
+The SVG changes attributable to Submission 2 total approximately **12,657.2
+MW of award** and **3,700.0 MW of local generation** across 136 buses. The
+following is one way to assign those changes to nine rivals, using the
+observed bus-level blocks. Storage is inferred from the score equation where
+there is a score to match. All capacities are awarded MW. Original requests,
+site-level allocation factors, battery locations, and team identities remain
+unknown. The reconstruction matches the load and generation totals and the
+reported Submission 2 score range, ties, and median by construction. It has
+yet to be replayed through the joint grid allocation.
+[Official bus results and updated battery evidence](../submission_archive/week_2_submission_2/result.md)
+
+| Hypothetical rival | Awarded load | Local generation | Four-hour battery power | Modeled score | One allocation of the observed bus blocks |
+| --- | ---: | ---: | ---: | ---: | --- |
+| First-place split | 1,500 | 0 | 1,125 | $53.215B | 15 × 100 MW sites, with 75 MW battery power per site. The map has 23 zero-generation 100 MW blocks. |
+| Tied-second split A | 1,500 | 0 | 1,500 | $52.690B | 450 MW each at 1047 and 7076, plus 300 MW each at 6239 and 8087. |
+| Tied-second split B | 1,500 | 0 | 1,500 | 550 MW at 5131, 350 MW at 6197, and 300 MW each at 2057 and 3045. |
+| Hybrid split A | 1,300 | 200 | 104.61 | $45.000B | Ten 20 MW self-powered blocks, four 150 MW grid-dependent blocks, and five 100 MW grid-dependent blocks. |
+| Hybrid split B | 1,300 | 200 | 444.61 | $44.524B | Ten 20 MW self-powered blocks, five 150 MW grid-dependent blocks, three 100 MW blocks, and ten 5 MW blocks. |
+| Three large self-powered sites | 1,500 | 1,500 | 0 | $37.254B | A 500 MW self-powered portion at each of 1079, 2002, and 8155. The map shows 650 MW of load and 500 MW of generation at each. |
+| Ten medium self-powered sites | 1,500 | 1,500 | 0 | $37.254B | Nine 150 MW self-powered bus additions and the 150 MW self-powered portion of the 300 MW award at 8043. |
+| Smaller mixed award | 852.1 | 300 | 0 | $27.617B | Fifteen 20 MW self-powered blocks, 34 × 5 MW blocks, and the 255, 118, and 9.1 MW additions. |
+| Lowest-score fit | 205.1 | 0 | 17.57 | $7.467B | One 150 MW grid-dependent block and additions of 48.4, 5, and 1.7 MW. |
+
+The rank-1 score is strongest evidence for a full award with a battery sized
+to 75% of load. That costs **$1.575B**, exactly **$525M less** than Team 07's
+battery, and scores **$53.214861B**. Other combinations also round to the
+reported score. For example, a 1,485 MW award with 25 MW of generation and
+525 MW of battery scores $53.214702B. The locations in the table are
+illustrative.
+
+The **$7.467B** score corresponds to approximately **204.43 MW** of award
+with no equipment, or **300.65 MW** for a battery-free, fully self-powered
+award. A full 1,500 MW award would require about **$47.32B** of equipment
+and fuel costs to reach that score. With zero generation that would mean
+about **33.8 GW of four-hour battery power**, so heavy curtailment is the
+more plausible explanation. The lowest Submission 2 scorer also needed
+at least about **$54.606B in Submission 1** to reach the reported Week 2
+minimum of $62.073B. That is within $184M of Team 07's Submission 1 score.
 
 ## Earlier four-bus grid-only bid and local generation
 
