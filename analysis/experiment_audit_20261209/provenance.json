@@ -1,0 +1,196 @@
+{
+  "audit": {
+    "created_for": "Evidence-based inventory and interpretation of Team 7 ERCOT experiments",
+    "output_directory": "analysis/experiment_audit_20261209",
+    "simulation_or_sweep_run_for_audit": false,
+    "source_or_prior_output_modified": false,
+    "coverage": {
+      "findings_markdown_files": 519,
+      "team_analysis_files_approx": 3029,
+      "team_run_files_approx": 29473,
+      "team_analysis_week2_files_approx": 2826,
+      "separate_workspace_run_files_approx": 7726,
+      "treatment": "Reviewed experiment indexes, reports, manifests, exact submitted/candidate CSVs, aggregate outputs, and decisive raw evaluator summaries. Repetitive per-period dispatch JSON/logs were grouped by run family, not narrated or hashed one by one."
+    },
+    "evidence_labels": {
+      "observed": "Submitted plan or instructor-provided outcome; user-reported feedback explicitly marked.",
+      "conditional_simulation": "Evaluator result under saved modeled rival/carryover inputs.",
+      "assumption_or_inference": "Reconstructed rival plan/carryover, recollection, or unverified causal explanation."
+    }
+  },
+  "repositories": {
+    "team_repository": {
+      "path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ece51032-ercot-team",
+      "branch": "main",
+      "revision": "4ba1f881d886488173a8506d065ac65798c29d25",
+      "worktree_at_inspection": "clean; one commit ahead and one behind origin/main",
+      "modified_by_audit": false
+    },
+    "week2_1500mw_workspace": {
+      "path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ercot-week2-1500mw",
+      "git_metadata": false,
+      "modified_by_audit": false
+    },
+    "instructor_checkout": {
+      "path": "C:/Users/RZ1M4L/Documents/ercot-connection-planning-instructor",
+      "branch": "main",
+      "revision": "7a402e772a10d018755f866f45c4112f04b0ce3a",
+      "preexisting_untracked_paths": [
+        "analysis/",
+        "notes/",
+        "test.py"
+      ],
+      "modified_by_audit": false
+    }
+  },
+  "release_contexts": [
+    {
+      "context": "Team repository Week 1",
+      "release": "team-finalized-500mw",
+      "max_team_connection_capacity_mw_per_submission": 500,
+      "week1_energy_purchase_cost_enabled": false,
+      "release_path": "configs/rounds/finalized_release_500mw.json",
+      "release_sha256": "ea221773a00663a012a116f7c58d672922505fbc64c611c2c0c47a754c91b2e7",
+      "rules_path": "configs/scoring/dispatch_scoring_rules_500mw.json",
+      "rules_sha256": "b9c266fef650fbb9e7de50d6ed87f385d07379213ad8643208a483a6ca2793f1"
+    },
+    {
+      "context": "Week 2/3 verified release",
+      "release": "connection-game-representative-v1",
+      "max_team_connection_capacity_mw_per_submission": 1500,
+      "week3_energy_price_cap_per_mwh": 5000,
+      "week2_energy_purchase_cost_enabled": false,
+      "week3_energy_purchase_cost_enabled": true,
+      "generators": "all available, PMIN=0",
+      "branch_limit_factor": 0.9,
+      "scenario_revision": 2,
+      "periods": 120,
+      "source_release_path": "C:/Users/RZ1M4L/Documents/ercot-connection-planning-instructor/data/teaching/game_release_representative_v1.json",
+      "snapshot_release_path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ercot-week2-1500mw/configs/game_release_representative_v1_1500mw.json",
+      "release_sha256": "bed17553af01fc7076a673e3a0737faa356c42444db41d26278c19b52ae10d88",
+      "source_rules_path": "C:/Users/RZ1M4L/Documents/ercot-connection-planning-instructor/data/teaching/dispatch_scoring_rules_representative_v1.json",
+      "snapshot_rules_path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ercot-week2-1500mw/configs/dispatch_scoring_rules_representative_v1_1500mw.json",
+      "rules_sha256": "28ced866a85be8c0b1cf16fb4c34d6d2cb6750da79ef03e598bec27dd28b0bfa",
+      "scenario_manifest_path": "C:/Users/RZ1M4L/Documents/ercot-connection-planning-instructor/data/processed/activsg2000_representative_v1/manifest.json",
+      "scenario_manifest_sha256": "82546de5ea971d3b65ff739712040c201e829ce6bd34a55a49c691202a908b05",
+      "python_executable": "C:/Users/RZ1M4L/Documents/ercot-connection-planning-instructor/.venv/Scripts/python.exe",
+      "python_version": "3.12.4",
+      "evaluator": "ercot-game 0.3.0",
+      "solver": "HiGHS/highspy 1.16.0"
+    }
+  ],
+  "key_sources": [
+    {
+      "path": "CLOUD_HANDOFF.md",
+      "sha256": "6ed346e6ff47248da7cbee593703c493ec1e9ad1e1dc2b00414fd21d843cbcba",
+      "evidence": "orientation; caveats checked against later artifacts"
+    },
+    {
+      "path": "submissions/week1/team07_week1_sub1.csv",
+      "sha256": "73fcd450797c56da88e52fdf7a061cccf034d9acd12c0327aee8d3349f0a2363",
+      "evidence": "observed submitted W1S1 plan"
+    },
+    {
+      "path": "analysis/week1_competition_sweep_report.md",
+      "sha256": "8d31edca1840f2970b97c792a9e9ea0b6e562cc319804418d0d5e3f0f9a22f3f",
+      "evidence": "conditional simulation summary"
+    },
+    {
+      "path": "analysis/week1_followup_sweep_report.md",
+      "sha256": "d1adac34ac4eb0e3c5a89043fac2d55a9846c297a165b2ebb60a25296e2af83b",
+      "evidence": "conditional simulation summary"
+    },
+    {
+      "path": "findings/Battery_S1_1MW_local_search.md",
+      "sha256": "4e01d2a5e02448e82fd048eecf311c1c2e4c039b2aa0e00529e870c7258faab9",
+      "evidence": "conditional equipment sizing"
+    },
+    {
+      "path": "findings/Part1_directional_tests.md",
+      "sha256": "57e98811e7fba93b927981e3f545ea671f87113cb01263c14864690bc5e26c01",
+      "evidence": "modeled hosting/interaction diagnostics"
+    },
+    {
+      "path": "notes/Saket Week 2 S1 Findings 1.5 gw.md",
+      "sha256": "b500697d17a3e62d1b26661f4e7d499202c94dba96c1e716866c6fdfd800d707",
+      "evidence": "conditional W2 S1 analyses and rationale"
+    },
+    {
+      "path": "analysis/week2/results/five_bus_search/final-5358/verified_bid.json",
+      "sha256": "337fb23674d714a00e7cc07151976a8c28749970df4e812553d9b7fa3f2ea762",
+      "evidence": "conditional five-bus verification; historical run-input hash caveat"
+    },
+    {
+      "path": "analysis/week2/results/five_bus_search/final-5358/verified_2011_5015_5179_5358_8155.csv",
+      "sha256": "db81a0d45205e404a1083d74a71e35d8933d79643b31c1d6151fe5022cdaba2a",
+      "evidence": "verified candidate CSV"
+    },
+    {
+      "path": "C:/Users/RZ1M4L/Downloads/team07_week2_sub1.csv",
+      "sha256": "7abeb4c591b5e1cd83faf8ed133388b29b0c705602712157cf3911b3c63bc7c2",
+      "evidence": "user-provided W2S1 submission"
+    },
+    {
+      "path": "analysis/week2/results/submission2/candidates/1x1500_bus_6161.csv",
+      "sha256": "bc054fe4f47c3b8e6392304ae35bcde1e34bfb1be1923dde96d7e506a9b8a6d3",
+      "evidence": "candidate only; not proof of uploaded S2 CSV"
+    },
+    {
+      "path": "analysis/week2/results/submission2/single_site_186/comparison_summary.json",
+      "sha256": "0aafc696bc31dc3e709222de412b28ecd218b76404f93f643f698a72c729b389",
+      "evidence": "conditional 186-scenario comparison"
+    },
+    {
+      "path": "runs/week1_s2_strategy/team7_only/base_load_artifact/manifest.json",
+      "sha256": "87df361d6ca8fd7e69516e560a0e2705a42113223a9d3d36ec45432107fa2754",
+      "evidence": "solo carried-load base provenance"
+    },
+    {
+      "path": "runs/week1_s2_strategy/cases/connection_only_6141/results/leaderboard.csv",
+      "sha256": "005f72e151dc83df9e6ca893a67421dec9bbf55cb3fa1d909aaaf2ece1a31617",
+      "evidence": "one-team candidate output"
+    },
+    {
+      "path": "runs/week1_s2_strategy/cases/diversified_2054_6062/results/leaderboard.csv",
+      "sha256": "a266ef8cddeb323508b3afd06c0fd72c1ba48d0a7fc4e5631d05caefaaf6ea96",
+      "evidence": "one-team candidate output"
+    },
+    {
+      "path": "runs/week1_s2_strategy/cases/hybrid_6062/results/leaderboard.csv",
+      "sha256": "ff53bb92162e53978b0a9ce9c17e81967721b0c7b2fbb022005ee3651cc46e7f",
+      "evidence": "one-team candidate output"
+    },
+    {
+      "path": "runs/week1_s2_strategy/cases/storage_6141/results/leaderboard.csv",
+      "sha256": "75135dcf760efc6b1522f5b18bacc639fff3219746370b97037602d8c9ad4158",
+      "evidence": "one-team candidate output"
+    },
+    {
+      "path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ercot-week2-1500mw/manifest.json",
+      "sha256": "8a3d543dbe532f8f398022314b2adf08cb6827770dd4ab9cbaacdf6579757635",
+      "evidence": "separate project provenance"
+    },
+    {
+      "path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ercot-week2-1500mw/runs/week2_s1_150_evaluation_2026-12-03_02/run_report.md",
+      "sha256": "0cd3f16c60fbbcb6040b5904b25b3f61026a685ffd94083f3ebb101718eb8a4d",
+      "evidence": "conditional S1 catalog evaluation"
+    },
+    {
+      "path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ercot-week2-1500mw/runs/week2_s1_synthetic_bus_reconstruction_2026-12-07/run_report.md",
+      "sha256": "26151d7798eaf3c2f22e8d882d5058dc4641f99c06d36790ea6be59a16298456",
+      "evidence": "synthetic carryover analysis"
+    },
+    {
+      "path": "C:/Users/RZ1M4L/OneDrive - General Motors/Documents/GitHub/ercot-week2-1500mw/runs/week2_s2_team7_resource_sweep_2026-12-07_1525/reports/run_report.md",
+      "sha256": "0f18cff852b3062944a8845867888ebf9b582446e8bedb776d971a08d88a8fcd",
+      "evidence": "partial conditional S2 resource sweep"
+    }
+  ],
+  "unresolved_items": [
+    "Exact uploaded W2S2 CSV and Team 7 private S2 score/rank were not located.",
+    "W2S1 score/rank and aggregate class allocation are user-reported; official Team 7 result file was not found.",
+    "A historical W2 five-bus run CSV referenced by verified_bid.json is missing; its recorded SHA-256 4b9e374e8231659878b48ba65608ab7ea012ed21067a46b4751dc00cf4e8afc4 cannot be rechecked. The tracked candidate and user-provided CSV match on site data but differ in team ID/serialization.",
+    "The archived runs/week2_strategy bundle has no explanatory report or run-specific base manifest.",
+    "Reconstructed private rival plans and synthetic carryover are assumptions, not official class data."
+  ]
+}
