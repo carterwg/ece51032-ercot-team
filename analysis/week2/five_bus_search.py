@@ -18,7 +18,8 @@ APPROVED = ("1041", "2096", "1061", "3059", "1047", "3041", "5015", "2048",
 RUNNERS_UP = ("1090", "3078", "1063", "1084", "1053", "3058", "5063", "2079",
               "5204", "3115", "6141", "3137", "3064", "3056", "6051")
 OUTPUT = joint.ROOT / "runs/week2-five-bus-search"
-PRESCREEN = joint.ROOT / "runs/week2-five-bus-prescreen"
+ARCHIVE = joint.ROOT / "analysis/week2/results/five_bus_search"
+PRESCREEN = ARCHIVE.parent / "five_bus_prescreen"
 SCREENED_HOURS = 4
 DESIRED_MW = 1490
 FULL_MW = 1499.99

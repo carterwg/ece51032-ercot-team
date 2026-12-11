@@ -61,8 +61,8 @@ at `5179` received **1,500 MW** across all five tested scenarios. Four sites
 were the first full-service layout in the staged split under its final rival
 scenario.
 
-[Split results](../runs/week2-site-split/main/matrix.csv) ·
-[Transmission checks](../runs/week2-site-split/main/transmission_check.json) ·
+[Split results](../analysis/week2/results/site_split/matrix.csv) ·
+[Transmission checks](../analysis/week2/results/site_split/transmission_check.json) ·
 [Reproduction script](../analysis/week2/site_split_stress.py)
 
 ## Four-site shortlist and transmission limits
@@ -83,9 +83,9 @@ each comparison, with class totals of **15,000 MW** in the regional mix,
 | `b01796` | `6076` → `6077` | Recurring constraint, including in the shifted mix. |
 | `b03134` | `8082` → `8087` | Local import constraint. With a rival at `8087`, our single-site bid there received 1,040.5 MW in the regional mix. |
 
-[Verified bids](../runs/week2-line-siting/verified_bids.csv) ·
-[Line screen](../runs/week2-line-siting/lines_by_field.csv) ·
-[Signed PTDFs](../runs/week2-line-siting/signed_ptdf.csv) ·
+[Verified bids](../analysis/week2/results/line_siting/verified_bids.csv) ·
+[Line screen](../analysis/week2/results/line_siting/lines_by_field.csv) ·
+[Signed PTDFs](../analysis/week2/results/line_siting/signed_ptdf.csv) ·
 [Reproduction script](../analysis/week2/line_siting.py)
 
 ## When the 198 MW line blocks service
@@ -121,8 +121,8 @@ mix needed about 40.5 MW of relocation at the peak. In the hub-heavy mix,
 even moving all 375 MW from `6254` to `2011` left the full class request
 infeasible at the peak.
 
-[Threshold calculations](../runs/week2-line-siting/b02389_thresholds.json) ·
-[Verified 50 MW adjustment](../runs/week2-line-siting/shifted_mix__b02389_50mw_shift__g0_p0/result.json) ·
+[Threshold calculations](../analysis/week2/results/line_siting/b02389_thresholds.json) ·
+[Verified 50 MW adjustment](../analysis/week2/results/line_siting/verified_50mw_shift.json) ·
 [Reproduction script](../analysis/week2/line_threshold.py)
 
 ## Approved shortlist for five 300 MW sites
@@ -208,12 +208,12 @@ as its target. Scenarios with all nine rivals concentrated on one bus or
 one corridor are diagnostic. The 15 approved buses are the initial search
 pool. Corridor runner-ups are available for targeted swaps.
 
-[Standalone and corridor mapping](../runs/week2-five-bus-prescreen/standalone_and_group_mapping.csv) ·
-[Representative and runner-up results](../runs/week2-five-bus-prescreen/corridor_shortlist.csv) ·
-[Six-probe results](../runs/week2-five-bus-prescreen/stress_probes.csv) ·
-[Additional hub-heavy checks](../runs/week2-five-bus-prescreen/additional_hub_probes.csv) ·
-[Run settings](../runs/week2-five-bus-prescreen/manifest.json) ·
-[Reproduction script](../runs/week2-five-bus-prescreen/prescreen.py)
+[Standalone and corridor mapping](../analysis/week2/results/five_bus_prescreen/standalone_and_group_mapping.csv) ·
+[Representative and runner-up results](../analysis/week2/results/five_bus_prescreen/corridor_shortlist.csv) ·
+[Six-probe results](../analysis/week2/results/five_bus_prescreen/stress_probes.csv) ·
+[Additional hub-heavy checks](../analysis/week2/results/five_bus_prescreen/additional_hub_probes.csv) ·
+[Run settings](../analysis/week2/results/five_bus_prescreen/manifest.json) ·
+[Reproduction script](../analysis/week2/five_bus_prescreen.py)
 
 ## Five-bus portfolio search
 
@@ -275,7 +275,7 @@ Together, those six cases bring the final evaluation to 55. The suite
 measures performance across the defined placements and stress tests
 without weighting them by their likelihood.
 
-[Frozen scenario library with all rival bids](../runs/week2-five-bus-search/final-5358/scenario_library.json)
+[Frozen scenario library with all rival bids](../analysis/week2/results/five_bus_search/final-5358/scenario_library.json)
 
 ### First joint results and the first stress-driven change
 
@@ -463,18 +463,17 @@ team with either solver. The two class awards differed by less than
 0.001 MW. The provenance file records which solver produced each
 qualifying result.
 
-[Verified five-site bid](../runs/week2-five-bus-search/final-5358/verified_2011_5015_5179_5358_8155.csv) ·
-[Acceptance and CSV audit](../runs/week2-five-bus-search/final-5358/verified_bid.json) ·
-[All 55 scenario results](../runs/week2-five-bus-search/final-5358/matrix.csv) ·
-[Frozen bid and scenario list](../runs/week2-five-bus-search/final-5358/frozen_2011_5015_5179_5358_8155.json) ·
-[Qualification provenance](../runs/week2-five-bus-search/final-5358/provenance.json)
+[Verified five-site bid](../analysis/week2/results/five_bus_search/final-5358/verified_2011_5015_5179_5358_8155.csv) ·
+[Acceptance and CSV audit](../analysis/week2/results/five_bus_search/final-5358/verified_bid.json) ·
+[All 55 scenario results](../analysis/week2/results/five_bus_search/final-5358/matrix.csv) ·
+[Frozen bid and scenario list](../analysis/week2/results/five_bus_search/final-5358/frozen_2011_5015_5179_5358_8155.json) ·
+[Qualification provenance](../analysis/week2/results/five_bus_search/final-5358/provenance.json)
 
 [Selection model](../analysis/week2/five_bus_selector.py) ·
 [Joint scenario runner](../analysis/week2/five_bus_search.py) ·
 [Result audit and exact CSV verification](../analysis/week2/five_bus_audit.py) ·
 [Peak-day swap screen](../analysis/week2/five_bus_triage.py) ·
-[Scenario library](../runs/week2-five-bus-search/scenario_library.json) ·
-[Physical selection results](../runs/week2-five-bus-search/selector.json)
+[Physical selection results](../analysis/week2/results/five_bus_search/selector.json)
 
 ### Follow-up stress tests after freezing the bid
 
@@ -522,9 +521,9 @@ class award in each matched pair, and our award stayed at 1,500 MW.
 The follow-up supports retaining the frozen bid across the modeled rival
 fields.
 
-[Exact rival bids](../runs/week2-five-bus-search/followup-15/scenario_library.json) ·
-[All 15 results](../runs/week2-five-bus-search/followup-15/matrix.csv) ·
-[Per-bus awards and bid audit](../runs/week2-five-bus-search/followup-15/followup_summary.json) ·
+[Exact rival bids](../analysis/week2/results/five_bus_search/followup-15/scenario_library.json) ·
+[All 15 results](../analysis/week2/results/five_bus_search/followup-15/matrix.csv) ·
+[Per-bus awards and bid audit](../analysis/week2/results/five_bus_search/followup-15/followup_summary.json) ·
 [Follow-up runner](../analysis/week2/five_bus_followup.py)
 
 ### Batteries installed by rivals on shared buses
@@ -568,9 +567,9 @@ The class award increased in all 14 comparisons. The largest increase was
 sites still received 300 MW each in that case. None of the modeled battery
 placements reduced our award.
 
-[Exact rival bids](../runs/week2-five-bus-search/rival-storage-14/scenario_library.json) ·
-[All 14 results](../runs/week2-five-bus-search/rival-storage-14/matrix.csv) ·
-[Per-bus awards and bid audit](../runs/week2-five-bus-search/rival-storage-14/followup_summary.json) ·
+[Exact rival bids](../analysis/week2/results/five_bus_search/rival-storage-14/scenario_library.json) ·
+[All 14 results](../analysis/week2/results/five_bus_search/rival-storage-14/matrix.csv) ·
+[Per-bus awards and bid audit](../analysis/week2/results/five_bus_search/rival-storage-14/followup_summary.json) ·
 [Rival storage runner](../analysis/week2/five_bus_rival_storage.py)
 
 ### Rivals with on-site generation and large batteries
@@ -598,7 +597,7 @@ at `5015`, the most constrained class-wide case in the earlier grid-only
 follow-up, and simultaneous overlap at multiple buses. The course allocator
 counts behind-the-meter generation against the site's grid request and models
 battery charging and discharging across the representative days. [Week 1 bid](../submissions/week1/team07_week1_sub1.csv) ·
-[Course allocation rules](../ercot-connection-game/docs/OFFICIAL_EVALUATION.md#site-allocation-and-failure-isolation)
+[Course allocation rules](https://github.com/MhaoMou/ercot-connection-game/blob/7a402e772a10d018755f866f45c4112f04b0ce3a/docs/OFFICIAL_EVALUATION.md#site-allocation-and-failure-isolation)
 
 **All 12 hybrid runs awarded us 1,500 MW.** Each bus received its full 300 MW.
 Every run produced a valid ten-team result across all 120 representative hours
@@ -622,8 +621,8 @@ entire 15,000 MW class request with either tested battery size. Across the
 14 battery-only runs and the 12 hybrid runs, **all 26 modeled cases** gave us
 the full 1,500 MW.
 
-[Battery-only results](../runs/week2-five-bus-search/rival-storage-14/matrix.csv) ·
-[Exact hybrid rival bids](../runs/week2-five-bus-search/rival-hybrid-12/scenario_library.json) ·
-[All 12 hybrid results](../runs/week2-five-bus-search/rival-hybrid-12/matrix.csv) ·
-[Per-bus awards and bid audit](../runs/week2-five-bus-search/rival-hybrid-12/followup_summary.json) ·
+[Battery-only results](../analysis/week2/results/five_bus_search/rival-storage-14/matrix.csv) ·
+[Exact hybrid rival bids](../analysis/week2/results/five_bus_search/rival-hybrid-12/scenario_library.json) ·
+[All 12 hybrid results](../analysis/week2/results/five_bus_search/rival-hybrid-12/matrix.csv) ·
+[Per-bus awards and bid audit](../analysis/week2/results/five_bus_search/rival-hybrid-12/followup_summary.json) ·
 [Hybrid scenario runner](../analysis/week2/five_bus_rival_hybrid.py)

@@ -1,0 +1,1 @@
+error: Submission 1 output has no site_net_withdrawal.csv: C:\Users\RZ1M4L\OneDrive - General Motors\Documents\GitHub\ece51032-ercot-team\analysis\week2\strategy_experiments\week2_9team_v1_2026-12-02\reduced\submission_2\base_load\dispersed\site_net_withdrawal.csv; rerun Submission 1 with this evaluator version

@@ -1,0 +1,31 @@
+family,plan,cases,full_awards,firsts,tied_with_first_at_cent,worst_rank,mean_rank,mean_award_mw,median_award_mw,minimum_award_mw,minimum_case,minimum_case_family,minimum_case_rank,minimum_case_winner,rank_counts,max_shed_mwh
+battery_peak_shaving,3x500,10,10,7,1,3,1.4,1500.0,1500.0,1500.0,exp_battery_peak_shaving_01,battery_peak_shaving,1,team07,"{1: 7, 2: 2, 3: 1}",3.6158923001919614e-10
+battery_peak_shaving,5x300,10,9,7,0,3,1.4,1491.5217299240226,1500.0,1415.2172992402268,exp_battery_peak_shaving_02,battery_peak_shaving,2,rival-01,"{1: 7, 2: 2, 3: 1}",1.0588377183078993e-09
+battery_peak_shaving,15x100,10,3,6,0,2,1.4,1485.2182094273305,1485.9199460260947,1457.0337908271495,exp_battery_peak_shaving_02,battery_peak_shaving,2,rival-01,"{1: 6, 2: 4}",1.2363255843519283e-09
+binding_branch_neighborhood,3x500,10,10,7,2,2,1.3,1500.0,1500.0,1500.0,exp_binding_branch_neighborhood_01,binding_branch_neighborhood,1,team07,"{1: 7, 2: 3}",6.694961281611546e-10
+binding_branch_neighborhood,5x300,10,10,8,1,2,1.2,1500.0,1500.0,1500.0,exp_binding_branch_neighborhood_01,binding_branch_neighborhood,1,team07,"{1: 8, 2: 2}",3.0887956773677576e-08
+binding_branch_neighborhood,15x100,10,8,7,0,2,1.3,1495.2046865129273,1500.0,1468.2915030105141,exp_binding_branch_neighborhood_03,binding_branch_neighborhood,2,rival-01,"{1: 7, 2: 3}",7.500930109648804e-10
+candidate_colocation,3x500,10,10,7,1,2,1.3,1500.0,1500.0,1500.0,exp_candidate_colocation_01,candidate_colocation,2,rival-01,"{1: 7, 2: 3}",2.03154010977812e-09
+candidate_colocation,5x300,10,10,7,1,2,1.3,1500.0,1500.0,1499.9999999999995,exp_candidate_colocation_01,candidate_colocation,2,rival-01,"{1: 7, 2: 3}",6.481503183292534e-10
+candidate_colocation,15x100,10,9,8,0,2,1.2,1496.8701171875,1500.0,1468.7011718750011,exp_candidate_colocation_09,candidate_colocation,1,team07,"{1: 8, 2: 2}",1.2747994226997906e-09
+corridor_diversification,3x500,10,10,7,0,3,1.4,1500.0,1500.0,1500.0,exp_corridor_diversification_01,corridor_diversification,1,team07,"{1: 7, 2: 2, 3: 1}",8.664374857986174e-10
+corridor_diversification,5x300,10,10,7,0,3,1.5,1499.9999999996999,1500.0,1499.999999997,exp_corridor_diversification_01,corridor_diversification,1,team07,"{1: 7, 2: 1, 3: 2}",9.846890316425713e-10
+corridor_diversification,15x100,10,10,7,0,3,1.4,1500.0,1500.0,1500.0,exp_corridor_diversification_01,corridor_diversification,1,team07,"{1: 7, 2: 2, 3: 1}",7.895496223912215e-10
+economic_hubs,3x500,10,10,5,0,2,1.5,1500.0,1500.0,1500.0,exp_economic_hubs_01,economic_hubs,2,rival-03,"{1: 5, 2: 5}",1.7372158605102928e-10
+economic_hubs,5x300,10,10,5,0,2,1.5,1500.0,1500.0,1500.0,exp_economic_hubs_01,economic_hubs,2,rival-03,"{1: 5, 2: 5}",0.0
+economic_hubs,15x100,10,10,5,0,2,1.5,1499.9999999981915,1500.0,1499.9999999819156,exp_economic_hubs_02,economic_hubs,1,team07,"{1: 5, 2: 5}",0.0
+firm_hybrid_adoption,3x500,10,10,7,0,2,1.3,1500.0,1500.0,1500.0,exp_firm_hybrid_adoption_01,firm_hybrid_adoption,1,team07,"{1: 7, 2: 3}",3.0607572966665913e-10
+firm_hybrid_adoption,5x300,10,10,7,0,2,1.3,1499.9999957428981,1500.0,1499.9999584179295,exp_firm_hybrid_adoption_02,firm_hybrid_adoption,1,team07,"{1: 7, 2: 3}",1.6429719724008777e-09
+firm_hybrid_adoption,15x100,10,10,7,0,2,1.3,1500.0,1500.0,1500.0,exp_firm_hybrid_adoption_01,firm_hybrid_adoption,1,team07,"{1: 7, 2: 3}",1.0390478750340484e-09
+incumbent_expansion,3x500,10,10,7,0,2,1.3,1500.0,1500.0,1500.0,exp_incumbent_expansion_01,incumbent_expansion,1,team07,"{1: 7, 2: 3}",6.862180909089913e-10
+incumbent_expansion,5x300,10,10,7,0,2,1.3,1499.9999962523389,1500.0,1499.9999625314465,exp_incumbent_expansion_01,incumbent_expansion,1,team07,"{1: 7, 2: 3}",2.612932748157951e-10
+incumbent_expansion,15x100,10,10,8,0,2,1.2,1499.9999999999995,1500.0,1499.9999999999966,exp_incumbent_expansion_03,incumbent_expansion,1,team07,"{1: 8, 2: 2}",2.1363118861620556e-10
+mixed_strategy_market,3x500,10,10,8,0,2,1.2,1500.0,1500.0,1500.0,exp_mixed_strategy_market_01,mixed_strategy_market,1,team07,"{1: 8, 2: 2}",1.876150293991919e-09
+mixed_strategy_market,5x300,10,10,8,0,2,1.2,1499.9999999361908,1500.0,1499.9999993619076,exp_mixed_strategy_market_03,mixed_strategy_market,1,team07,"{1: 8, 2: 2}",9.74677869185892e-10
+mixed_strategy_market,15x100,10,10,8,0,2,1.2,1500.0,1500.0,1500.0,exp_mixed_strategy_market_01,mixed_strategy_market,1,team07,"{1: 8, 2: 2}",2.942717029216282e-10
+modular_rollout,3x500,10,10,10,0,1,1,1500.0,1500.0,1500.0,exp_modular_rollout_01,modular_rollout,1,team07,{1: 10},2.218814361496588e-09
+modular_rollout,5x300,10,10,10,0,1,1,1500.0,1500.0,1500.0,exp_modular_rollout_01,modular_rollout,1,team07,{1: 10},6.67845952478054e-09
+modular_rollout,15x100,10,10,10,0,1,1,1500.0,1500.0,1500.0,exp_modular_rollout_01,modular_rollout,1,team07,{1: 10},2.5637758434059265e-10
+shared_corridor,3x500,10,10,10,0,1,1,1500.0,1500.0,1500.0,exp_shared_corridor_01,shared_corridor,1,team07,{1: 10},8.88359094096839e-10
+shared_corridor,5x300,10,10,10,0,1,1,1500.0,1500.0,1500.0,exp_shared_corridor_01,shared_corridor,1,team07,{1: 10},1.5269912143500303e-09
+shared_corridor,15x100,10,7,8,0,2,1.2,1469.4504148359792,1500.0,1370.6542968750007,exp_shared_corridor_01,shared_corridor,1,team07,"{1: 8, 2: 2}",1.165563784309393e-09

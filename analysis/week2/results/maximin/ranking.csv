@@ -1,0 +1,12 @@
+candidate,worst_score_usd,worst_score_field,worst_award_mw,worst_award_field,full_award_fields,fields
+Two-bus grid-only at 5262 and 5263,54789861447.83969,balanced,1500.0,balanced,10,10
+Two-bus grid-only at 5394 and 5263,50415724423.51837,crowd_portfolio_buses,1380.2478166014587,crowd_portfolio_buses,9,10
+Top standalone 10-site grid-only,49315353801.818214,all_at_5033_with_85mw_batteries,1350.1226093289126,all_at_5033_with_85mw_batteries,3,10
+Diversified 6-site grid-only,45658473516.204636,crowd_6003_8155,1250.006998822351,crowd_6003_8155,5,10
+Bus 3048 grid-only,44728125294.6246,crowd_3048_5045,1224.5365505406337,crowd_3048_5045,9,10
+Diversified 10-site grid-only,43832156059.02123,crowd_6003_8155,1200.007307029316,crowd_6003_8155,4,10
+Bus 5033 with full local generation,40090814237.85495,all_at_5033_with_85mw_batteries,1500.0,balanced,10,10
+Bus 8155 grid-only,38454704055.10007,crowd_6003_8155,1052.7870404922191,crowd_6003_8155,9,10
+Bus 6003 grid-only,30856029692.303505,crowd_6003_8155,844.7556411968222,crowd_6003_8155,9,10
+Bus 5033 with 85 MW battery,29464059816.03528,all_at_5033_with_85mw_batteries,808.4030240902505,all_at_5033_with_85mw_batteries,9,10
+Plan 1,28614571641.87901,all_at_5033_with_batteries,783.5006200638143,all_at_5033_with_batteries,6,10

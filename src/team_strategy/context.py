@@ -42,6 +42,7 @@ def load_context(
     scenario_dir: Path | None = None,
     rules_file: Path | None = None,
     connection_budget_mw: float | None = None,
+    max_team_connection_capacity_mw: float = FINALIZED_CAPACITY_MW,
     seed: int = 0,
     prior_site_ids: frozenset[str] = frozenset(),
 ) -> PlanningContext:
@@ -58,7 +59,7 @@ def load_context(
     if round.submission == 1 and "submission_2_base_load" in manifest:
         raise ValueError("Submission 1 must start from the weekly reset base package")
     cap = min(
-        capacity_limit_for_week(round.week),
+        max_team_connection_capacity_mw,
         float(release["max_team_connection_capacity_mw"]),
         float(rules["max_team_connection_capacity_mw"]),
     )

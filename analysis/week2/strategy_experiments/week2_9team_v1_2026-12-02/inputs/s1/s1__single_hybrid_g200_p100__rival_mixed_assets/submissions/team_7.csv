@@ -1,0 +1,2 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+7,w2s1_s1__single_hybrid_g200_p100__rival_mixed_assets_7_01,3048,1500.000000,200.000000,100.000000,400.000000

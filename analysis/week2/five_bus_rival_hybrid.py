@@ -5,11 +5,12 @@ from dataclasses import replace
 import json
 from pathlib import Path
 
-from five_bus_followup import DEFAULT_OUTPUT as FOLLOWUP_OUTPUT, check_bid, check_scenarios, report
-from five_bus_rival_storage import DEFAULT_OUTPUT as BATTERY_OUTPUT
-from five_bus_search import Field, OUTPUT, load_saved_field, run_batch, save_library, write_results
+from five_bus_followup import check_bid, check_scenarios, report
+from five_bus_search import ARCHIVE, Field, OUTPUT, load_saved_field, run_batch, save_library, write_results
 
 DEFAULT_OUTPUT = OUTPUT / "rival-hybrid-12"
+FOLLOWUP_ARCHIVE = ARCHIVE / "followup-15"
+BATTERY_ARCHIVE = ARCHIVE / "rival-storage-14"
 
 
 def add_generation(record, category, generation, battery, our_buses):
@@ -62,9 +63,9 @@ def main():
     parser.add_argument("--workers", type=int, default=5)
     args = parser.parse_args()
     buses, raw, context = check_bid()
-    prior = json.loads((BATTERY_OUTPUT / "scenario_library.json").read_text())
+    prior = json.loads((BATTERY_ARCHIVE / "scenario_library.json").read_text())
     fields = hybrid_fields(prior, buses)
-    check_scenarios(fields, prior_runs=(FOLLOWUP_OUTPUT, BATTERY_OUTPUT))
+    check_scenarios(fields, prior_runs=(FOLLOWUP_ARCHIVE, BATTERY_ARCHIVE))
     save_library(args.output, fields)
     run_batch(args.output, [(name, field, buses) for name, field in fields.items()],
               args.workers, use_gurobi=True)

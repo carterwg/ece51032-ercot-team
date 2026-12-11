@@ -1,0 +1,7496 @@
+{
+  "diagnostic_5033": {
+    "category": "diagnostic",
+    "description": "Nine rivals at bus 5033.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "diagnostic_5033_battery": {
+    "category": "diagnostic",
+    "description": "Archived 5.5 MW / 22 MWh co-location reference.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.5,
+          "battery_mwh": 22.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "diagnostic_composite_corridor": {
+    "category": "diagnostic",
+    "description": "All nine rivals placed in the same prescreen corridor group.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5063",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2113",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8126",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5322",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "five_overlap": {
+    "category": "qualifying",
+    "description": "five bids with overlap placement.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2074",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3059",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2074",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8147",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3059",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2074",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3059",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8147",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ]
+    }
+  },
+  "five_shared": {
+    "category": "qualifying",
+    "description": "five bids with shared placement.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5063",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5063",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6210",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6239",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6210",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6239",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6239",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5236",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5236",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5063",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ]
+    }
+  },
+  "five_spread": {
+    "category": "qualifying",
+    "description": "five bids with spread placement.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3059",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2074",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5262",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2127",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2074",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8147",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2127",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5263",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3059",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8147",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ]
+    }
+  },
+  "holdout_balanced": {
+    "category": "holdout",
+    "description": "Existing team-authored mixed-equipment field reserved from initial search.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3048",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5045",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5179",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5236",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6107",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5260",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5015",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5018",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5358",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5047",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5063",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6210",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6239",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5262",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5394",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6334",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2096",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 750
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 750
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5260",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6107",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6210",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6239",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5262",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5394",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6334",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2096",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3088",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5451",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3048",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5179",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5045",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8126",
+          "generator_mw": 75.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6062",
+          "generator_mw": 30.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6298",
+          "generator_mw": 150.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "7414",
+          "generator_mw": 225.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "7095",
+          "generator_mw": 0,
+          "request_mw": 300
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 150,
+          "battery_mwh": 600,
+          "bus": "6003",
+          "generator_mw": 337.5,
+          "request_mw": 750
+        },
+        {
+          "battery_mw": 150,
+          "battery_mwh": 600,
+          "bus": "8155",
+          "generator_mw": 337.5,
+          "request_mw": 750
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 975.0,
+          "request_mw": 1500
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8067",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3058",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2127",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6254",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        }
+      ]
+    }
+  },
+  "holdout_ptdf_adoption": {
+    "category": "holdout",
+    "description": "Existing team-authored mixed-equipment field reserved from initial search.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5262",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5263",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5394",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3046",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6334",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2096",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3088",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5451",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5236",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5479",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2017",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8112",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6107",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5388",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3048",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5045",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5260",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 750
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 0,
+          "request_mw": 750
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5262",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5394",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6334",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2127",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3058",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5358",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6062",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6197",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6254",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8043",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8057",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8126",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 75.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 30.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 150.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 225.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 150,
+          "battery_mwh": 600,
+          "bus": "2011",
+          "generator_mw": 337.5,
+          "request_mw": 750
+        },
+        {
+          "battery_mw": 150,
+          "battery_mwh": 600,
+          "bus": "5360",
+          "generator_mw": 337.5,
+          "request_mw": 750
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 975.0,
+          "request_mw": 1500
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5263",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5394",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        }
+      ]
+    }
+  },
+  "holdout_rank_crowd": {
+    "category": "holdout",
+    "description": "Existing team-authored mixed-equipment field reserved from initial search.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5047",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5358",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5179",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6239",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6210",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6107",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5260",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5063",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5236",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3048",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5045",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5015",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5018",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5262",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5394",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6334",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2096",
+          "generator_mw": 6.0,
+          "request_mw": 60
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 750
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 750
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5047",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5260",
+          "generator_mw": 60.0,
+          "request_mw": 300
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5262",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5394",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6107",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5358",
+          "generator_mw": 12.0,
+          "request_mw": 150
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 20.0,
+          "request_mw": 500
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 75.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 30.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5047",
+          "generator_mw": 150.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 225.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 150,
+          "battery_mwh": 600,
+          "bus": "5033",
+          "generator_mw": 337.5,
+          "request_mw": 750
+        },
+        {
+          "battery_mw": 150,
+          "battery_mwh": 600,
+          "bus": "6141",
+          "generator_mw": 337.5,
+          "request_mw": 750
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 975.0,
+          "request_mw": 1500
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6141",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2011",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5360",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 45.0,
+          "request_mw": 300
+        }
+      ]
+    }
+  },
+  "hub_mix": {
+    "category": "qualifying",
+    "description": "Archived line-siting field.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2002",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6197",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2002",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6197",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        }
+      ]
+    }
+  },
+  "mixed_overlap": {
+    "category": "qualifying",
+    "description": "mixed bids with overlap placement.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2074",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2074",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3059",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1061",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8147",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ]
+    }
+  },
+  "mixed_shared": {
+    "category": "qualifying",
+    "description": "mixed bids with shared placement.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6210",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6239",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5236",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5063",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ]
+    }
+  },
+  "mixed_spread": {
+    "category": "qualifying",
+    "description": "mixed bids with spread placement.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2127",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8147",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2127",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5263",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3059",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3042",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3077",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6045",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8147",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ]
+    }
+  },
+  "regional_mix": {
+    "category": "qualifying",
+    "description": "Archived line-siting field.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6062",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2002",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5204",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5204",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6197",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8057",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8057",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8112",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8112",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2002",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6197",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        }
+      ]
+    }
+  },
+  "shifted_mix": {
+    "category": "qualifying",
+    "description": "Archived line-siting field.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2002",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 0,
+          "request_mw": 500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6003",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6197",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8043",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8043",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8112",
+          "generator_mw": 0,
+          "request_mw": 750.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "8112",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "3053",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "2002",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        },
+        {
+          "battery_mw": 0,
+          "battery_mwh": 0,
+          "bus": "6197",
+          "generator_mw": 0,
+          "request_mw": 375.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_copy_three": {
+    "category": "qualifying",
+    "description": "Three rivals copy the five-site candidate, while six rivals use ranked single sites.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_1047": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 1047.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_1047_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 1047 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "1047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_2011": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 2011.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_2011_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 2011 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_2096": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 2096.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_2096_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 2096 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "2096",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_5015": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 5015.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_5015_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 5015 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_7209": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 7209.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_1047_2011_2096_5015_7209_single_7209_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 7209 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "7209",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3041_3048_6254_8155_copy_three": {
+    "category": "qualifying",
+    "description": "Three rivals copy the five-site candidate, while six rivals use ranked single sites.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3041_3048_6254_8155_corridor_3041": {
+    "category": "qualifying",
+    "description": "Three rivals choose distinct buses in 3041's corridor. Six use other ranked buses.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1079",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3041_3048_6254_8155_corridor_6254": {
+    "category": "qualifying",
+    "description": "Three rivals choose distinct buses in 6254's corridor. Six use other ranked buses.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6292",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3041_3048_6254_8155_single_3041": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 3041.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3041_3048_6254_8155_single_3041_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 3041 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3041",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3041_3048_6254_8155_single_6254": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 6254.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3041_3048_6254_8155_single_6254_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 6254 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6254",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_3058_5015_8155_copy_three": {
+    "category": "qualifying",
+    "description": "Three rivals copy the five-site candidate, while six rivals use ranked single sites.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3058",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3058",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3058",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_3058_5015_8155_corridor_3058": {
+    "category": "qualifying",
+    "description": "Three rivals choose distinct buses in 3058's corridor. Six use other ranked buses.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3058",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "1079",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_3058_5015_8155_single_3058": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 3058.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3058",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_3058_5015_8155_single_3058_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 3058 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3058",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_5262_8087_8155_copy_three": {
+    "category": "qualifying",
+    "description": "Three rivals copy the five-site candidate, while six rivals use ranked single sites.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5262",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5262",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5262",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_5262_8087_8155_corridor_5262": {
+    "category": "qualifying",
+    "description": "Three rivals choose distinct buses in 5262's corridor. Six use other ranked buses.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5262",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_5262_8087_8155_corridor_8087": {
+    "category": "qualifying",
+    "description": "Three rivals choose distinct buses in 8087's corridor. Six use other ranked buses.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6292",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_5262_8087_8155_single_5262": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 5262.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5262",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_5262_8087_8155_single_5262_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 5262 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5262",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_5262_8087_8155_single_8087": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 8087.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_3048_5262_8087_8155_single_8087_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 8087 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "8087",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_5015_5179_5358_8155_copy_three": {
+    "category": "qualifying",
+    "description": "Three rivals copy the five-site candidate, while six rivals use ranked single sites.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5358",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5358",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "2011",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5358",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        },
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 300.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_5015_5179_5358_8155_corridor_5179": {
+    "category": "qualifying",
+    "description": "Three rivals choose distinct buses in 5179's corridor. Six use other ranked buses.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8043",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_5015_5179_5358_8155_corridor_5358": {
+    "category": "qualifying",
+    "description": "Three rivals choose distinct buses in 5358's corridor. Six use other ranked buses.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5358",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "8155",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5239",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_5015_5179_5358_8155_single_5179": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 5179.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_5015_5179_5358_8155_single_5179_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 5179 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_5015_5179_5358_8155_single_5358": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival moves to selected bus 5358.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5358",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "stress_2011_5015_5179_5358_8155_single_5358_battery5": {
+    "category": "qualifying",
+    "description": "One 1,500 MW rival at 5358 and the same rival field with batteries.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5358",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "top9_composite": {
+    "category": "qualifying",
+    "description": "Nine distinct top-composite buses, with 0 MW storage per rival.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5063",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6210",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6239",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "top9_composite_battery5": {
+    "category": "qualifying",
+    "description": "Nine distinct top-composite buses, with 5 MW storage per rival.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5295",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5047",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6141",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5063",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6210",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6239",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "top9_hosting": {
+    "category": "qualifying",
+    "description": "Nine distinct top-hosting buses, with 0 MW storage per rival.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5236",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 0.0,
+          "battery_mwh": 0.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  },
+  "top9_hosting_battery5": {
+    "category": "qualifying",
+    "description": "Nine distinct top-hosting buses, with 5 MW storage per rival.",
+    "rivals": {
+      "rival-01": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "3048",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-02": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5045",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-03": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5179",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-04": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5033",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-05": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5049",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-06": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5236",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-07": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "6107",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-08": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5260",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ],
+      "rival-09": [
+        {
+          "battery_mw": 5.0,
+          "battery_mwh": 20.0,
+          "bus": "5015",
+          "generator_mw": 0,
+          "request_mw": 1500.0
+        }
+      ]
+    }
+  }
+}

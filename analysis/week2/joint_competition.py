@@ -6,17 +6,36 @@ from contextlib import contextmanager, nullcontext
 from dataclasses import asdict, replace
 import json
 from math import fsum
+from os import environ
 from pathlib import Path
 from time import perf_counter
 
 from ercot_game.batch_evaluation import ALLOCATION_SCREENED_HOURS, evaluate_csv_batch, load_scoring_rules
 from team_strategy.context import load_context
 from team_strategy.contracts import Plan, RoundKey, SiteProposal
-from team_strategy.evaluation.campaign import EVALUATOR_VERSION, save_json
+from team_strategy.evaluation.campaign import save_json
 from team_strategy.submissions.csv_export import export_plan, plan_csv
 
 ROOT = Path(__file__).resolve().parents[2]
 RELEASE = ROOT / "configs/rounds/week2_release_1500mw.json"
+EVALUATOR_VERSION = "instructor-ercot-game-0.3+7a402e7"
+
+
+def load_week2_context():
+    evaluator_dir = Path(environ.get("ERCOT_WEEK2_EVALUATOR", ROOT / "ercot-connection-game"))
+    context = load_context(
+        release_file=RELEASE,
+        round=RoundKey(2, 1),
+        team_id="our-team",
+        scenario_dir=evaluator_dir / "data/processed/activsg2000_representative_v1",
+        rules_file=evaluator_dir / "data/teaching/dispatch_scoring_rules_representative_v1.json",
+        max_team_connection_capacity_mw=1500,
+    )
+    if context.connection_budget_mw != 1500:
+        raise ValueError("Week 2 requires the instructor's 1,500 MW grid revision 2 release")
+    return context
+
+
 BUS_CHOICES = ("5033", "6141", "2011", "5360", "6003", "8155")
 PORTFOLIOS = {
     "ten_sites": ("5033", "6141", "2011", "5360", "6003", "8155", "3048", "5295", "5260", "5047"),
@@ -129,8 +148,7 @@ def evaluate(job, rivals=None, locations=None, *, screened_hours=ALLOCATION_SCRE
     start = perf_counter()
     result = dict(field=field, location=location, generator_mw=generation, battery_power_mw=power)
     try:
-        context = load_context(release_file=RELEASE, round=RoundKey(2, 1), team_id="our-team")
-        assert context.connection_budget_mw == 1500
+        context = load_week2_context()
         scenarios = rival_plans(field) if rivals is None else rivals
         if our_plan is None:
             if locations is None:

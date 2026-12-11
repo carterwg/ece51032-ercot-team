@@ -5,7 +5,7 @@
 Team 07 uploaded one 500 MW site at bus 5131 (Belton), with 500 MW of
 local generation and no battery. Its allocation factor was 1.0000.
 The archived file preserves the bytes of the supplied official upload.
-[Team 07 submission CSV](../submissions/week1/team07_week1_sub2.csv)
+[Team 07 submission CSV](../submission_archive/week_1_submission_2/team07_week1_sub2.csv)
 
 | Published measure | Result |
 | --- | ---: |
@@ -42,7 +42,7 @@ from the S1 CSV where it covers the bus. The CSV sums the reconstructed
 bus awards after rounding each difference. The raw subtraction of the
 rounded map total and more precise S1 total gives 4,395.414 MW because
 many unchanged buses were rounded down on the map.
-[W1S2 bus reconstruction](../analysis/w1s1_public_reconstruction/new_installations_by_bus_w1s2_from_svg.csv) ·
+[W1S2 bus reconstruction](../submission_archive/week_1_submission_2/new_installations_by_bus_w1s2_from_svg.csv) ·
 [Official W1S1 bus totals](../analysis/w1s1_public_reconstruction/new_installations_by_bus_w1s1.csv)
 
 ## One nine-rival interpretation

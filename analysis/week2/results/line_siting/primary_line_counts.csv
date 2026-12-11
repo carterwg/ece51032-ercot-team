@@ -1,0 +1,9 @@
+field,sites,branch,direction,layouts
+hub_mix,1,b02389,lower,32
+hub_mix,4,b02389,lower,121
+regional_mix,1,b02389,lower,31
+regional_mix,1,b03134,lower,1
+regional_mix,4,b02389,lower,121
+shifted_mix,1,b02389,lower,31
+shifted_mix,1,b03134,lower,1
+shifted_mix,4,b02389,lower,121

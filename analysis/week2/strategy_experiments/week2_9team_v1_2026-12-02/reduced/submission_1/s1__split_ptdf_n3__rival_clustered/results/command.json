@@ -1,0 +1,30 @@
+{
+  "command": [
+    "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ercot_game.batch_cli",
+    "run",
+    "--submissions-dir",
+    "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\strategy_experiments\\week2_9team_v1_2026-12-02\\inputs\\s1\\s1__split_ptdf_n3__rival_clustered\\submissions",
+    "--artifact-dir",
+    "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\data\\processed\\activsg2000_representative_v1",
+    "--rules",
+    "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\data\\teaching\\dispatch_scoring_rules_representative_v1.json",
+    "--week",
+    "2",
+    "--submission-number",
+    "1",
+    "--workers",
+    "1",
+    "--solver-threads",
+    "1",
+    "--solver-backend",
+    "highs",
+    "--output-mode",
+    "compact",
+    "--output-dir",
+    "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\strategy_experiments\\week2_9team_v1_2026-12-02\\reduced\\submission_1\\s1__split_ptdf_n3__rival_clustered\\results"
+  ],
+  "wall_time_s": 121.04257149994373,
+  "return_code": 0
+}

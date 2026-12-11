@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="42" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#263238">Week 2 S2: conditional scenario comparison</text>
+<text x="40" y="72" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#52616b">Matched modeled rival fields; 186 total scenarios</text>
+<text x="40" y="112" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#52616b">FULL 1,500 MW AWARD</text>
+<text x="40" y="292" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#52616b">FIRST-PLACE FINISH</text>
+<text x="40" y="207" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">1 x 1,500 MW at 6161</text>
+<rect x="300" y="190" width="490.00" height="22" rx="3" fill="#2463a5"/>
+<text x="804" y="207" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">186/186 (100.0%)</text>
+<text x="40" y="262" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">3 x 500 MW at 2011/5015/5179</text>
+<rect x="300" y="245" width="445.22" height="22" rx="3" fill="#d97706"/>
+<text x="804" y="262" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">169/186 (90.9%)</text>
+<line x1="40" y1="315" x2="1080" y2="315" stroke="#d7dee5" stroke-width="1"/>
+<text x="40" y="372" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">1 x 1,500 MW at 6161</text>
+<rect x="300" y="355" width="371.45" height="22" rx="3" fill="#2463a5"/>
+<text x="804" y="372" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">141/186 (75.8%)</text>
+<text x="40" y="427" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#263238">3 x 500 MW at 2011/5015/5179</text>
+<rect x="300" y="410" width="363.55" height="22" rx="3" fill="#d97706"/>
+<text x="804" y="427" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">138/186 (74.2%)</text>
+<text x="40" y="470" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#263238">Mean score rank: 6161 = 1.29; three-site = 1.48.</text>
+<text x="40" y="494" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#52616b">Both bids request 1,500 MW connection and 1,500 MW storage power / 6,000 MWh energy; no generator.</text>
+<text x="40" y="518" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#9b2c2c">Conditional simulations only: inferred S1 carryover and hypothetical rivals; not an observed class result.</text>
+</svg>

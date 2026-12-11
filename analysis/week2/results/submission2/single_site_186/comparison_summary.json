@@ -1,0 +1,84 @@
+{
+  "bus": "6161",
+  "all": {
+    "count": 186,
+    "full": 186,
+    "firsts": 141,
+    "minimum_mw": 1499.9999999999995,
+    "minimum_case": "expanded__exp_firm_hybrid_adoption_08",
+    "minimum_case_rank": 1,
+    "minimum_case_winner": "team07",
+    "median_mw": 1500.0,
+    "average_mw": 1500.0,
+    "average_rank": 1.2903225806451613,
+    "worst_rank": 4,
+    "ranks": {
+      "1": 141,
+      "2": 38,
+      "3": 5,
+      "4": 2
+    }
+  },
+  "groups": {
+    "original": {
+      "count": 54,
+      "full": 54,
+      "firsts": 48,
+      "minimum_mw": 1500.0,
+      "minimum_case": "original__battery750__corridor_crowd",
+      "minimum_case_rank": 1,
+      "minimum_case_winner": "team07",
+      "median_mw": 1500.0,
+      "average_mw": 1500.0,
+      "average_rank": 1.1481481481481481,
+      "worst_rank": 3,
+      "ranks": {
+        "1": 48,
+        "2": 4,
+        "3": 2
+      }
+    },
+    "expanded": {
+      "count": 100,
+      "full": 100,
+      "firsts": 74,
+      "minimum_mw": 1499.9999999999995,
+      "minimum_case": "expanded__exp_firm_hybrid_adoption_08",
+      "minimum_case_rank": 1,
+      "minimum_case_winner": "team07",
+      "median_mw": 1500.0,
+      "average_mw": 1500.0,
+      "average_rank": 1.27,
+      "worst_rank": 3,
+      "ranks": {
+        "1": 74,
+        "2": 25,
+        "3": 1
+      }
+    },
+    "stress": {
+      "count": 32,
+      "full": 32,
+      "firsts": 19,
+      "minimum_mw": 1500.0,
+      "minimum_case": "stress__battery_control",
+      "minimum_case_rank": 3,
+      "minimum_case_winner": "rival-02",
+      "median_mw": 1500.0,
+      "average_mw": 1500.0,
+      "average_rank": 1.59375,
+      "worst_rank": 4,
+      "ranks": {
+        "1": 19,
+        "2": 9,
+        "3": 2,
+        "4": 2
+      }
+    }
+  },
+  "missing": [],
+  "paired_award_wins": 17,
+  "paired_award_losses": 0,
+  "paired_rank_wins": 15,
+  "paired_rank_losses": 8
+}

@@ -1,0 +1,394 @@
+{
+  "week": 2,
+  "submission": 1,
+  "horizon": 120,
+  "request_mw": 1500,
+  "full_award_tolerance_mw": 1e-05,
+  "evaluator": "instructor-ercot-game-0.3+7a402e7",
+  "scenario_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "rules_sha256": "0373aa6fbc2ea23410c067442a834177aadc4d22cbb4e120f354dbaabdddc1f2",
+  "valid_cases": 110,
+  "fields": {
+    "balanced": "Mixed equipment and broadly distributed locations.",
+    "rank_crowd": "Mixed equipment and rivals clustered around top standalone buses.",
+    "ptdf_adoption": "Mixed equipment and rivals favoring less-correlated buses.",
+    "all_at_5033": "Nine grid-only teams at 5033.",
+    "all_at_5033_with_batteries": "Nine teams at 5033 with 5.5 MW / 22 MWh each.",
+    "all_at_5033_with_85mw_batteries": "Nine teams at 5033 with 85 MW / 340 MWh each.",
+    "all_at_5033_with_generators": "Nine teams at 5033 with 300 MW local generation each.",
+    "crowd_6003_8155": "Five grid-only rivals at 6003 and four at 8155.",
+    "crowd_portfolio_buses": "Three grid-only rivals each at 2127, 5049, and 8057.",
+    "crowd_3048_5045": "Six grid-only rivals at 3048 and three at 5045."
+  },
+  "rival_input_sha256": {
+    "balanced": {
+      "rival-01.csv": "07991dc6f630ff435fa1232dd8e1a64412c4536a6705f2773190dbac6de1f702",
+      "rival-02.csv": "b8c00445e02b752edd18718929988f06ef84638a67d7d9f6230aca9c543069a8",
+      "rival-03.csv": "70fdc2a4af598709219efe491e8e1c706af3fba42decee47f10adefcc4ee4d06",
+      "rival-04.csv": "ee44ef0a4f27e7ed57502ab6a7ffe7b4bc0d80f43386daf9becff00181571f2f",
+      "rival-05.csv": "3b9a073635a26bdbbb16498681b1c876e23e8e13fffa00a5ce23646344c67066",
+      "rival-06.csv": "36b7edbe9eaa8736890d5d82d32d3b05c26bb6b0ffca40bbc5c72843e2ffc926",
+      "rival-07.csv": "a762d6512cb19f3fa5c39863e488f509953ea730964649565cf76a7dbe7495d2",
+      "rival-08.csv": "f4b79226b3878b3c1790c61e71e691aa87c961a92628b902b370075351a7938f",
+      "rival-09.csv": "5786b67a0ef40f7c7b404809ab139dd0f161754999a33558c320f923e194b27e"
+    },
+    "rank_crowd": {
+      "rival-01.csv": "dbd6bc09048a7f640135b1096569487e0b4ea29343ddc90720170864f15b25a0",
+      "rival-02.csv": "b8c00445e02b752edd18718929988f06ef84638a67d7d9f6230aca9c543069a8",
+      "rival-03.csv": "143cdd79da48f2284e407d30c4282e15ecd4846ed8278e12d66ddc22a5e405cf",
+      "rival-04.csv": "304896232742e98b3a073cbad94bc8e1829549969b88fcfeb2c8f66ebcfd87a5",
+      "rival-05.csv": "ec9307663d619ea7d49cae884d9cbd29f70ecb83e0ffc993684338c257116926",
+      "rival-06.csv": "1a64b64ea549033d55e6ddb736ebc875faf7fb854bdb2e9805262c390f2d0904",
+      "rival-07.csv": "827cd4d1186788f87f0c280935a511779b3808db95ae12c725024bdfe87f3eba",
+      "rival-08.csv": "13741a09f09ca7c9e5f758548808b29633a09303ccc6e2b44727a53c4373e07a",
+      "rival-09.csv": "85cab09ddcafaf61a0fbb82b27f0b5d21b44052785d6aa2742184f51b09a4c72"
+    },
+    "ptdf_adoption": {
+      "rival-01.csv": "52d4fdf181c2e577bc9dcdb3ad0237e5d5ab2f35043fea46fb66b7eb0e94baab",
+      "rival-02.csv": "1ceb9f190024d8db12a31030f6db3d884f1d7a33658a4f2d0cc2ffccb3749fab",
+      "rival-03.csv": "143b8222aa81aa632f39677c6e6d1e7b8787264dd4d25b046698c7246fde60ed",
+      "rival-04.csv": "f17aa42415a86b800cefc2a57d1e676daf9ec3f4329b52c79b93db07626e9ab0",
+      "rival-05.csv": "2e79bf596afa3a52a378039ebe75a0add3e35f0eb4c85bed8eb1353eec78eb02",
+      "rival-06.csv": "5c06f1c2b2eaafa34e9fd39bfdad00c89b8995c914de067958f943d9dfd48245",
+      "rival-07.csv": "3275b042015b4c8d6d6785fd01604916be9acc73f9bd24eb407df85936e6e4dc",
+      "rival-08.csv": "5c508a80a6a0017e0fd02cb6a620951a1b4d4359746feedcc19685f7dd6692cd",
+      "rival-09.csv": "fb30bccda69c04971147cd0ae58ab441b36391ff3764d71b952e49a105e8dc77"
+    },
+    "all_at_5033": {
+      "rival-01.csv": "87f383af877b5793ac42f05cb8c18fe26cfeedde0949ab65ad8cdffad92c701e",
+      "rival-02.csv": "fb6bd433f032f05647205a6787921399751999c8a37c53fb47a0d062860f2dc5",
+      "rival-03.csv": "0dcad6f8475ad751905e8fae0f403bee1e73216e26f94a92843290af11ef34fd",
+      "rival-04.csv": "c97116c41145cd283ad3783417049813ed703cb67fc34ac20c35e70958428d2d",
+      "rival-05.csv": "9ab7d2ba3d4d5ac21f9a92424b02bbe51a9ae796f54e51243ac3684fcf44e870",
+      "rival-06.csv": "997b03fcadcbc155f96e3f4e635931860ba8e16580b1153a3afd0c702f656f75",
+      "rival-07.csv": "f73a07bf299382f065e02c09f4b6305cf23e11209ae650530196bf354088fc31",
+      "rival-08.csv": "17c4c81e25295c09e44b1d312d8fb4f84b6a5fd8ea05ff64bca55a840b3d3bbc",
+      "rival-09.csv": "06f511f210c4aea7b77b593755bf93d82cc1f7e7b1655d4d090df9c24dc349c7"
+    },
+    "all_at_5033_with_batteries": {
+      "rival-01.csv": "a54fdf8473ce4589ede0590a4a0c9837aa90453010ac507d94b40981e19c7b52",
+      "rival-02.csv": "4727ccfefbb972dfc0db34211402cb4c1111b979e97f293ccde0a1220adbc645",
+      "rival-03.csv": "b99e0cc8d3536f15ec0afc76d343760f0074d761320cc6ff1454e41040cbb29e",
+      "rival-04.csv": "dc3ea7e8cad10b90380dc3a62d2342fd88d931db94355c0b66b9add29642821b",
+      "rival-05.csv": "c019798ce979337fdca598d7a180a82ffb1e56b3a978a2be6fd49e533bed840e",
+      "rival-06.csv": "9b8b446b219d0ec83391026bc86447bd327c563915c17bafdc17872fcde6e674",
+      "rival-07.csv": "0f0eb108c99a6e172ae1ebbd764d8d60f55ec4d30178723db2f3ab16a859e3c7",
+      "rival-08.csv": "bc72d7dd4e6eebf7c2538496a2d657fb5334571e897f4bad532b87be845aa1d2",
+      "rival-09.csv": "b010e5b321ac59a3326dd841e68d1cbd7935db2cbe3e8814379bffdba744e7d6"
+    },
+    "all_at_5033_with_85mw_batteries": {
+      "rival-01.csv": "c9e4e5ee8dc8a0078c1ca59fa98546b3c6f857f462c674f013660d23498dbfd5",
+      "rival-02.csv": "8eba09ce52aa630fcec84a3190bfe38181c3586c867379334822c16da0e8e603",
+      "rival-03.csv": "5122e1592e510dd0c84528683d483d2d0b7fdcccc4be901483dcd09279e57653",
+      "rival-04.csv": "468f1c9da4a28251de85ad16bda1525d5ba0437c8fd2ae756ae337236fea05ab",
+      "rival-05.csv": "01a90ead48f84ddac5fd6b3c571a401f1119c55c5b224a8eae81a6c471d4b5f6",
+      "rival-06.csv": "f8b290eca0079d4a0699ce92fd683fa09624dfec068581f677101c1ac23c2cf7",
+      "rival-07.csv": "eafc530318ff85de7637073e48ffaad784921ac8e5cea63aaceb84b21ddce8ac",
+      "rival-08.csv": "3a38ab9fb81b19969f22818bfd4596e13a16863a027ff45141f888c6872eed40",
+      "rival-09.csv": "ce7b672f2f178367270af1a49ed1ecb4ad6d9d26b1b66318e89014dac24bff3f"
+    },
+    "all_at_5033_with_generators": {
+      "rival-01.csv": "27f55ba60b619cfe9b49631ad114a96e6e9249dfd4da52dd1ceec3ecf47da648",
+      "rival-02.csv": "819728e2fff56498fd9e5a7cefe06a7407225112669ee0f0ed8f110ae614ad95",
+      "rival-03.csv": "4ffd9dd4ff19519942c667040c2eaf9b3767d5267292b0e4fe377aace44d5001",
+      "rival-04.csv": "de6195cb5027cc622813341da03d395dce064a99ac855f4c9b14cd5f2645610f",
+      "rival-05.csv": "8e6c99efd35aea5028c349e5e9ff85076d027f1c2f089ad245e1f2ce3389a8b8",
+      "rival-06.csv": "3ecd17063f074a7a95cd998ec2baf75e02825d4e4b2030d4c18e733d99fc6138",
+      "rival-07.csv": "e5b1cc9a9f59181e853f40d216a8f7070b8bf3c46ae2ebb464c9a24bbe6e51ca",
+      "rival-08.csv": "e4ec70dcc81ce956b4e33f5345dd406e3bd19bf2c8d751604dbf1825000efffc",
+      "rival-09.csv": "735f05d3aba4e47d9507aeedcaddec83046eadd6f5cf5a08a07ba073a97b17da"
+    },
+    "crowd_6003_8155": {
+      "rival-01.csv": "86dc2175e2fd56b7d25e7e3025ebfac1d1e113131f1eb562f9a6d5dcfbdf9ffe",
+      "rival-02.csv": "346203ce95e0d37a45f4d8117c7953033881e679dde321013d6784af34cbcf1f",
+      "rival-03.csv": "e9c8eac9903d6720401bfa3857389295b887a85dd1264e68a5d97d54e230485f",
+      "rival-04.csv": "766519006cf7ee402926f68c43ee26d33a2e62897f10d7fb852b1008c0cbbce3",
+      "rival-05.csv": "91e0fa2076ede04b7c55f257541aba60fcea0f5235fc50c305a50b605588d50e",
+      "rival-06.csv": "e68787697fa653a66f5cb6cb0f4b079c2154f7c1dd1e0e08ee83e16522784128",
+      "rival-07.csv": "a658e796e82b7d58a2ce98769a73baf34f915372d81a20c8846d1bd77dc5b58d",
+      "rival-08.csv": "dab2211fed5a894beeb9d3b11b764ef50dc41e413bd03f234f396e8bfedf79f1",
+      "rival-09.csv": "0649da274f0d400d3137cfe7328902e2737bc3d0ef7b25ba70f13a63c8d40320"
+    },
+    "crowd_portfolio_buses": {
+      "rival-01.csv": "a5d8616511a19c84dd1f9ab051850634f640dd2393768b4c29c585eba5ad955c",
+      "rival-02.csv": "443f0e914a0c4fbbbfef1c8c3e62862a95d1ed351d40d117ff06131ad6344b4e",
+      "rival-03.csv": "cbc4e6413d02e072cae1e20d0ea17980d593c1232a7aaf69bc904b92635e96f4",
+      "rival-04.csv": "2373e36b07ed0a3bef057b47a07eebc6ab864d1c9cedc42a3873583fdd80ca7a",
+      "rival-05.csv": "f02145de0d840b1a6fc8c39db63bcefa0191bad475a941a33470b1f8636c7f47",
+      "rival-06.csv": "5bd4bf21af51123e01eeab448ddebada9c2defac13864a25a4599cce3df8bf53",
+      "rival-07.csv": "99cfc0c59e95436898dc1686ebf2470e3d8da2359575d73465536dd41a220199",
+      "rival-08.csv": "f8818a14c034e8d81201681c06b8b6b342936f1a1fdaae26794a3d9275e371a3",
+      "rival-09.csv": "b6d5cfe95fba8d1b30a5a833b7440c002806818bc0ae4c3d8de08f17021cae27"
+    },
+    "crowd_3048_5045": {
+      "rival-01.csv": "a5b6f1cfada8364d4ec3a6efe4433dca33ea646182ba8484bc43e5b448d5f0e8",
+      "rival-02.csv": "7a54ac75af770f95b0bcb7baaa8d02d86b975d267381a1a6ac4e75475982a01f",
+      "rival-03.csv": "cad35d1187c6361e8b9c131ef9645279e97cec06340fa9efb2643062ac1a1410",
+      "rival-04.csv": "c7931cd70c575b2ce710d52c4ec681257dd9963353ae7e1c75313d9c8ae58f3e",
+      "rival-05.csv": "0e1f8fad2a813abd4ce79840b9e34d517719b8eef7cf5cbac88345987414456a",
+      "rival-06.csv": "dc1d0a9ce18f1db9978fbe016294105fc029cec49f37abc58e37da049d81d292",
+      "rival-07.csv": "63dfa9eca7606e952c513dd642f5090b8960aa97ba97b25652e36ffb41a9d8cd",
+      "rival-08.csv": "17927308576d11b75172ebfbf12dda2f258b9651cfc9b97ffe803bf93b66d8f4",
+      "rival-09.csv": "cddb8f667b8d7b69c885a9283115d6c11ca0a212bcce9057a935fb552227b6a6"
+    }
+  },
+  "candidates": [
+    {
+      "name": "Diversified 10-site grid-only",
+      "location": "ten_sites_joint",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "2127",
+        "3058",
+        "5049",
+        "5358",
+        "6062",
+        "6197",
+        "6254",
+        "8043",
+        "8057",
+        "8126"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Top standalone 10-site grid-only",
+      "location": "ten_sites",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "5033",
+        "6141",
+        "2011",
+        "5360",
+        "6003",
+        "8155",
+        "3048",
+        "5295",
+        "5260",
+        "5047"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Bus 6003 grid-only",
+      "location": "6003",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "6003"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Bus 8155 grid-only",
+      "location": "8155",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "8155"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Plan 1",
+      "location": "5033",
+      "generator_mw": 0,
+      "battery_mw": 5.5,
+      "buses": [
+        "5033"
+      ],
+      "battery_mwh": 22.0
+    },
+    {
+      "name": "Bus 5033 with 85 MW battery",
+      "location": "5033",
+      "generator_mw": 0,
+      "battery_mw": 85,
+      "buses": [
+        "5033"
+      ],
+      "battery_mwh": 340
+    },
+    {
+      "name": "Bus 5033 with full local generation",
+      "location": "5033",
+      "generator_mw": 1500,
+      "battery_mw": 0,
+      "buses": [
+        "5033"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Diversified 6-site grid-only",
+      "location": "six_sites",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "3058",
+        "5358",
+        "6197",
+        "6254",
+        "8043",
+        "8126"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Bus 3048 grid-only",
+      "location": "3048",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "3048"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Two-bus grid-only at 5394 and 5263",
+      "location": "5394_5263",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "5394",
+        "5263"
+      ],
+      "battery_mwh": 0
+    },
+    {
+      "name": "Two-bus grid-only at 5262 and 5263",
+      "location": "5262_5263",
+      "generator_mw": 0,
+      "battery_mw": 0,
+      "buses": [
+        "5262",
+        "5263"
+      ],
+      "battery_mwh": 0
+    }
+  ],
+  "unconstrained_maximin": {
+    "candidate": "Two-bus grid-only at 5262 and 5263",
+    "worst_score_usd": 54789861447.83969,
+    "worst_score_field": "balanced",
+    "worst_award_mw": 1500.0,
+    "worst_award_field": "balanced",
+    "full_award_fields": 10,
+    "fields": 10
+  },
+  "full_service_maximin_ties": [
+    "Two-bus grid-only at 5262 and 5263"
+  ],
+  "winner": {
+    "candidate": "Two-bus grid-only at 5262 and 5263",
+    "worst_score_usd": 54789861447.83969,
+    "worst_score_field": "balanced",
+    "worst_award_mw": 1500.0,
+    "worst_award_field": "balanced",
+    "full_award_fields": 10,
+    "fields": 10
+  },
+  "ranking": [
+    {
+      "candidate": "Two-bus grid-only at 5262 and 5263",
+      "worst_score_usd": 54789861447.83969,
+      "worst_score_field": "balanced",
+      "worst_award_mw": 1500.0,
+      "worst_award_field": "balanced",
+      "full_award_fields": 10,
+      "fields": 10
+    },
+    {
+      "candidate": "Two-bus grid-only at 5394 and 5263",
+      "worst_score_usd": 50415724423.51837,
+      "worst_score_field": "crowd_portfolio_buses",
+      "worst_award_mw": 1380.2478166014587,
+      "worst_award_field": "crowd_portfolio_buses",
+      "full_award_fields": 9,
+      "fields": 10
+    },
+    {
+      "candidate": "Top standalone 10-site grid-only",
+      "worst_score_usd": 49315353801.818214,
+      "worst_score_field": "all_at_5033_with_85mw_batteries",
+      "worst_award_mw": 1350.1226093289126,
+      "worst_award_field": "all_at_5033_with_85mw_batteries",
+      "full_award_fields": 3,
+      "fields": 10
+    },
+    {
+      "candidate": "Diversified 6-site grid-only",
+      "worst_score_usd": 45658473516.204636,
+      "worst_score_field": "crowd_6003_8155",
+      "worst_award_mw": 1250.006998822351,
+      "worst_award_field": "crowd_6003_8155",
+      "full_award_fields": 5,
+      "fields": 10
+    },
+    {
+      "candidate": "Bus 3048 grid-only",
+      "worst_score_usd": 44728125294.6246,
+      "worst_score_field": "crowd_3048_5045",
+      "worst_award_mw": 1224.5365505406337,
+      "worst_award_field": "crowd_3048_5045",
+      "full_award_fields": 9,
+      "fields": 10
+    },
+    {
+      "candidate": "Diversified 10-site grid-only",
+      "worst_score_usd": 43832156059.02123,
+      "worst_score_field": "crowd_6003_8155",
+      "worst_award_mw": 1200.007307029316,
+      "worst_award_field": "crowd_6003_8155",
+      "full_award_fields": 4,
+      "fields": 10
+    },
+    {
+      "candidate": "Bus 5033 with full local generation",
+      "worst_score_usd": 40090814237.85495,
+      "worst_score_field": "all_at_5033_with_85mw_batteries",
+      "worst_award_mw": 1500.0,
+      "worst_award_field": "balanced",
+      "full_award_fields": 10,
+      "fields": 10
+    },
+    {
+      "candidate": "Bus 8155 grid-only",
+      "worst_score_usd": 38454704055.10007,
+      "worst_score_field": "crowd_6003_8155",
+      "worst_award_mw": 1052.7870404922191,
+      "worst_award_field": "crowd_6003_8155",
+      "full_award_fields": 9,
+      "fields": 10
+    },
+    {
+      "candidate": "Bus 6003 grid-only",
+      "worst_score_usd": 30856029692.303505,
+      "worst_score_field": "crowd_6003_8155",
+      "worst_award_mw": 844.7556411968222,
+      "worst_award_field": "crowd_6003_8155",
+      "full_award_fields": 9,
+      "fields": 10
+    },
+    {
+      "candidate": "Bus 5033 with 85 MW battery",
+      "worst_score_usd": 29464059816.03528,
+      "worst_score_field": "all_at_5033_with_85mw_batteries",
+      "worst_award_mw": 808.4030240902505,
+      "worst_award_field": "all_at_5033_with_85mw_batteries",
+      "full_award_fields": 9,
+      "fields": 10
+    },
+    {
+      "candidate": "Plan 1",
+      "worst_score_usd": 28614571641.87901,
+      "worst_score_field": "all_at_5033_with_batteries",
+      "worst_award_mw": 783.5006200638143,
+      "worst_award_field": "all_at_5033_with_batteries",
+      "full_award_fields": 6,
+      "fields": 10
+    }
+  ]
+}

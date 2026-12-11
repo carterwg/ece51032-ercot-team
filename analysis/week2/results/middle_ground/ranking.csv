@@ -1,0 +1,11 @@
+candidate,valid_fields,expected_fields,sites,generator_mw,battery_mw,observed_minimum_mw,minimum_load_field,observed_minimum_usd,minimum_score_field,full_service_verified,full_service_disproved
+pair_partial_generation,1,13,2,600.0,0.0,1095.5424975536655,direct_5262_5263,34901219241.44476,direct_5262_5263,False,True
+pair_battery,1,13,2,0.0,300.0,1007.8991596840356,direct_5262_5263,36532891776.943436,direct_5262_5263,False,True
+four_grid_only,6,16,4,0.0,0.0,1273.482568294754,broad_four,46515955648.73917,broad_four,False,True
+four_hybrid,4,16,4,400.0,100.0,1499.9414704909345,direct_5394_3046,53846988748.36951,direct_5394_3046,False,True
+six_grid_only,4,16,6,0.0,0.0,1241.6425993476144,broad_six,45352950657.32762,broad_six,False,True
+six_selective_generation,4,16,6,500.0,0.0,1295.9970674120514,broad_six,46337670010.7702,broad_six,False,True
+four_targeted_450,16,16,4,450.0,0.0,838.3680264304913,crowd_6003_8155,29722218243.338066,crowd_6003_8155,False,True
+four_targeted_750,5,16,4,750.0,0.0,1318.2708297730155,direct_8082_heavy,46651093533.42343,direct_8082_heavy,False,True
+alternate_four_900,17,17,4,900.0,0.0,1500.0,direct_5179_heavy,52549402112.590454,crowd_3048_5045,True,False
+alternate_five_750,19,19,5,750.0,0.0,1497.4382006010542,direct_5350_heavy,53013536751.61568,crowd_3048_5045,False,True

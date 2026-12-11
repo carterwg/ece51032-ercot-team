@@ -1,0 +1,9 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_01,5033,187.500000,12.500000,0.000000,0.000000
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_02,2011,187.500000,12.500000,0.000000,0.000000
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_03,5360,187.500000,12.500000,0.000000,0.000000
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_04,6003,187.500000,12.500000,0.000000,0.000000
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_05,8155,187.500000,12.500000,0.000000,0.000000
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_06,5262,187.500000,12.500000,0.000000,0.000000
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_07,5263,187.500000,12.500000,0.000000,0.000000
+1,w2s2_s2__single_battery_p100__rival_mixed_assets_1_08,5394,187.500000,12.500000,0.000000,0.000000

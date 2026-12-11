@@ -7,12 +7,12 @@ from pathlib import Path
 
 from ercot_game.csv_submission import STORAGE_DURATION_HOURS
 from five_bus_followup import (
-    DEFAULT_OUTPUT as PRIOR_OUTPUT,
     check_bid,
     check_scenarios,
     report,
 )
 from five_bus_search import (
+    ARCHIVE,
     Field,
     OUTPUT,
     load_saved_field,
@@ -22,6 +22,7 @@ from five_bus_search import (
 )
 
 DEFAULT_OUTPUT = OUTPUT / "rival-storage-14"
+PRIOR_ARCHIVE = ARCHIVE / "followup-15"
 
 
 def add_storage(record, category, targets, power, our_buses):
@@ -77,9 +78,9 @@ def main():
     parser.add_argument("--workers", type=int, default=5)
     args = parser.parse_args()
     buses, raw, context = check_bid()
-    prior = json.loads((PRIOR_OUTPUT / "scenario_library.json").read_text())
+    prior = json.loads((PRIOR_ARCHIVE / "scenario_library.json").read_text())
     fields = storage_fields(prior, buses)
-    check_scenarios(fields, prior_runs=(PRIOR_OUTPUT,))
+    check_scenarios(fields, prior_runs=(PRIOR_ARCHIVE,))
     save_library(args.output, fields)
     run_batch(args.output, [(name, field, buses) for name, field in fields.items()],
               args.workers, use_gurobi=True)

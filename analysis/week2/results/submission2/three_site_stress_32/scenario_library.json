@@ -1,0 +1,3162 @@
+{
+  "hybrid_control": {
+    "category": "targeted_stress",
+    "description": "Original hotspot equipment with the rival at 5179 moved to neighboring 8043.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "8155",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "control",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 0,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_direct_2011_1_full": {
+    "category": "targeted_stress",
+    "description": "1 rival single-site bids at 2011, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 1,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_direct_2011_3_full": {
+    "category": "targeted_stress",
+    "description": "3 rival single-site bids at 2011, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 3,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_direct_5015_1_full": {
+    "category": "targeted_stress",
+    "description": "1 rival single-site bids at 5015, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 1,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_direct_5015_3_full": {
+    "category": "targeted_stress",
+    "description": "3 rival single-site bids at 5015, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 3,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_direct_5179_1_full": {
+    "category": "targeted_stress",
+    "description": "1 rival single-site bids at 5179, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 1
+      }
+    }
+  },
+  "hybrid_direct_5179_3_full": {
+    "category": "targeted_stress",
+    "description": "3 rival single-site bids at 5179, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 3
+      }
+    }
+  },
+  "battery_control": {
+    "category": "targeted_stress",
+    "description": "Original hotspot equipment with the rival at 5179 moved to neighboring 8043.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "8155",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "control",
+      "base_field": "battery750__w2s1_hotspots",
+      "edited_rivals": 0,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "battery_direct_2011_1_full": {
+    "category": "targeted_stress",
+    "description": "1 rival single-site bids at 2011, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 1,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "battery_direct_2011_3_full": {
+    "category": "targeted_stress",
+    "description": "3 rival single-site bids at 2011, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 3,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "battery_direct_5015_1_full": {
+    "category": "targeted_stress",
+    "description": "1 rival single-site bids at 5015, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 1,
+        "5179": 0
+      }
+    }
+  },
+  "battery_direct_5015_3_full": {
+    "category": "targeted_stress",
+    "description": "3 rival single-site bids at 5015, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 3,
+        "5179": 0
+      }
+    }
+  },
+  "battery_direct_5179_1_full": {
+    "category": "targeted_stress",
+    "description": "1 rival single-site bids at 5179, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 1
+      }
+    }
+  },
+  "battery_direct_5179_3_full": {
+    "category": "targeted_stress",
+    "description": "3 rival single-site bids at 5179, each with load-matched storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 0.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 3
+      }
+    }
+  },
+  "hybrid_direct_2011_3_grid": {
+    "category": "targeted_stress",
+    "description": "Three 1,500 MW grid-only rivals at 2011.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 3,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_adjacent_2011_3_full": {
+    "category": "targeted_stress",
+    "description": "Three battery-backed rivals at 2127, an adjacent bus to 2011.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2127",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "2127",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "2127",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "adjacent",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_direct_5015_3_grid": {
+    "category": "targeted_stress",
+    "description": "Three 1,500 MW grid-only rivals at 5015.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 3,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_adjacent_5015_3_full": {
+    "category": "targeted_stress",
+    "description": "Three battery-backed rivals at 5063, an adjacent bus to 5015.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5063",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5063",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5063",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "adjacent",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_direct_5179_3_grid": {
+    "category": "targeted_stress",
+    "description": "Three 1,500 MW grid-only rivals at 5179.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "direct",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 3
+      }
+    }
+  },
+  "hybrid_adjacent_5179_3_full": {
+    "category": "targeted_stress",
+    "description": "Three battery-backed rivals at 5358, an adjacent bus to 5179.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5358",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5358",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5358",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "adjacent",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "hybrid_split_one_full": {
+    "category": "targeted_stress",
+    "description": "One rival copies our full three-site battery bid.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5015",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5179",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "copy",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 1,
+        "5015": 1,
+        "5179": 1
+      }
+    }
+  },
+  "hybrid_split_three_full": {
+    "category": "targeted_stress",
+    "description": "Three rivals copy our full three-site battery bid.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5015",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5179",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "2011",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5015",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5179",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "2011",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5015",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        },
+        {
+          "bus": "5179",
+          "request_mw": 500,
+          "generator_mw": 0,
+          "battery_mw": 500,
+          "battery_mwh": 2000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "copy",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 3,
+        "5015": 3,
+        "5179": 3
+      }
+    }
+  },
+  "hybrid_all_targets_full": {
+    "category": "targeted_stress",
+    "description": "One fully battery-backed 1,500 MW rival at each of our three sites.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "one_per_bus",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 1,
+        "5015": 1,
+        "5179": 1
+      }
+    }
+  },
+  "hybrid_adjacent_split_full": {
+    "category": "targeted_stress",
+    "description": "Three fully battery-backed rivals at adjacent buses and no direct overlap.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2127",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "5063",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5358",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "adjacent",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 3,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "one_2011_grid": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 2011 with 0 MW generation and 0 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 0,
+          "battery_mwh": 0
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 1,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "one_2011_b750": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 2011 with 0 MW generation and 750 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 750,
+          "battery_mwh": 3000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 1,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "one_2011_g750_b750": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 2011 with 750 MW generation and 750 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2011",
+          "request_mw": 1500,
+          "generator_mw": 750,
+          "battery_mw": 750,
+          "battery_mwh": 3000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 1,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "one_2127_full": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 2127 with 0 MW generation and 1500 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "2127",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "one_8155_full": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 8155 with 0 MW generation and 1500 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "8155",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "one_6197_full": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 6197 with 0 MW generation and 1500 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "6197",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 1500,
+          "battery_mwh": 6000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 0
+      }
+    }
+  },
+  "one_5015_b750": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 5015 with 0 MW generation and 750 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5015",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 750,
+          "battery_mwh": 3000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 1,
+        "5179": 0
+      }
+    }
+  },
+  "one_5179_b750": {
+    "category": "targeted_stress",
+    "description": "Change only Rival 01 to one 1,500 MW site at 5179 with 0 MW generation and 750 MW of storage.",
+    "rivals": {
+      "rival-01": [
+        {
+          "bus": "5179",
+          "request_mw": 1500,
+          "generator_mw": 0,
+          "battery_mw": 750,
+          "battery_mwh": 3000
+        }
+      ],
+      "rival-02": [
+        {
+          "bus": "8043",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-03": [
+        {
+          "bus": "5236",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-04": [
+        {
+          "bus": "6107",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-05": [
+        {
+          "bus": "5045",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-06": [
+        {
+          "bus": "1079",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-07": [
+        {
+          "bus": "5358",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-08": [
+        {
+          "bus": "2002",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ],
+      "rival-09": [
+        {
+          "bus": "8082",
+          "request_mw": 1500.0,
+          "generator_mw": 750.0,
+          "battery_mw": 750.0,
+          "battery_mwh": 3000.0
+        }
+      ]
+    },
+    "scenario_metadata": {
+      "family": "matched_rival",
+      "base_field": "generation750_battery750__w2s1_hotspots",
+      "edited_rivals": 1,
+      "direct_overlap": {
+        "2011": 0,
+        "5015": 0,
+        "5179": 1
+      }
+    }
+  }
+}

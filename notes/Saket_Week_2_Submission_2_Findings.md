@@ -12,7 +12,7 @@ raised the same question for Submission 2. If rivals put load where the grid
 can serve more of it, can our own bid give the evaluator enough feasible load
 on several corridors to keep our full allocation?
 [Single-site equipment runs](../analysis/week2/joint_competition_results.csv) ·
-[Two-site and four-site comparisons](../runs/week2-s2-grid-only-comparison/comparison.json)
+[Two-site and four-site comparisons](../analysis/week2/results/submission2/historical/early_grid_only_comparison.json)
 
 The **1 MW / 4 MWh battery** test showed how storage could change the allocation
 near a binding constraint. In the matched Submission 1 test at `5033`, our
@@ -22,8 +22,8 @@ one 1 MW battery per site. Some rival storage and hybrid fields still cut the
 bid sharply under the earlier carryover model. The later comparisons used the
 instructor’s revised **12,750 MW** carryover and dispatched batteries from both
 submissions together. [Matched 1 MW test](#matched-checks-on-the-2000-bus-model) ·
-[Early 15-site trial](../runs/week2-s2-15site-battery1/scenario_awards.csv) ·
-[Revised rules](../README.md#current-submission-2-rules)
+[Early 15-site trial](../analysis/week2/results/submission2/historical/early_15site_1mw_battery_awards.csv) ·
+[Revised rules](../analysis/week2/results/submission2/README.md#carryover-and-allocation)
 
 We spread the 15 sites across screened corridors, then tested a **100 MW /
 400 MWh battery** at each. Spreading reduced our reliance on any one site, but
@@ -34,7 +34,7 @@ of our sites could contribute at most 100 MW toward the evaluator’s objective
 of maximizing the class-wide grid request served. That led us to try fewer,
 larger sites on different corridors, so each selected location could contribute
 a larger block when the network could support it.
-[Top-ranked hybrid field and awards](../runs/week2-s2-15site-battery100/cases/generation750_battery750__top_ranked.json)
+[Top-ranked hybrid field and awards](../analysis/week2/results/submission2/historical/15site_top_ranked_hybrid_case.json)
 
 We moved to **five 300 MW sites**, each with a **300 MW / 1,200 MWh battery**,
 at `2011`, `5015`, `5179`, `5358`, and `8155`. It received the full 1,500 MW
@@ -48,8 +48,8 @@ of load and a 500 MW / 2,000 MWh battery per site**. It recovered the full
 sets. The three larger-battery plans all requested 1,500 MW of load and
 1,500 MW / 6,000 MWh of storage. The comparisons changed the bus locations
 and the amount placed at each bus.
-[Five-site comparison](../runs/week2-s2-5site-battery300/comparison_5site_vs_15site.csv) ·
-[Selected three-site bid](../runs/week2-s2-3site-battery500/plan-2011-5015-5179/candidate.csv)
+[Five-site comparison](../analysis/week2/results/submission2/historical/five_site_vs_fifteen_site.csv) ·
+[Selected three-site bid](../analysis/week2/results/submission2/candidates/3x500.csv)
 
 | Bid | Full awards in original 54 | Full awards in 100 new cases | Lowest award in 100 new cases | First place in 100 new cases |
 | --- | ---: | ---: | ---: | ---: |
@@ -61,8 +61,8 @@ At that stage, we selected the **three-site bid** for its full-award record.
 The five-site bid placed first one more time in the expanded set. The 100 new cases included
 70 modeled rival strategies and 30 targeted stress cases. All 300 final
 plan evaluations passed the class allocation and 120-hour feasibility checks.
-[Original 54-case comparison](../runs/week2-s2-3site-battery500/scenario_comparison.csv) ·
-[Expanded 100-case comparison](../runs/week2-s2-expanded/scenario_comparison.csv)
+[Original 54-case comparison](../analysis/week2/results/submission2/original_54/scenario_comparison.csv) ·
+[Expanded 100-case comparison](../analysis/week2/results/submission2/expanded_100/scenario_comparison.csv)
 
 ## What cut the three-site award
 
@@ -97,8 +97,8 @@ In the three-rival case at `5015`, the maximum class-wide total stayed the
 same within solver tolerance. The allocation tie-break still awarded our
 `5015` site only **200.38 MW**, alongside roughly 601 MW for each of the
 three 1,500 MW rivals at that bus.
-[All 32 stress results](../runs/week2-s2-3site-stress/scenario_stress_results.csv) ·
-[Forced-full replays](../runs/week2-s2-3site-stress/force_full_comparison.json)
+[All 32 stress results](../analysis/week2/results/submission2/three_site_stress_32/scenario_stress_results.csv) ·
+[Forced-full replays](../analysis/week2/results/submission2/three_site_stress_32/force_full_comparison.json)
 
 ## Single-site rerun with a 1,500 MW battery
 
@@ -112,8 +112,8 @@ full 1,500 MW in all six. The next highest minimum was **1,437.58 MW** at
 We compared `6161` and `6197` across 12 common cases. Both held the full
 award throughout and averaged rank **1.50**. We carried `6161` into the full
 run because it finished first **seven times**, compared with **six** for
-`6197`. [Ten-bus screen](../runs/week2-s2-single-battery1500/screen_summary.json) ·
-[Finalist comparison](../runs/week2-s2-single-battery1500/selection.json)
+`6197`. [Ten-bus screen](../analysis/week2/results/submission2/single_site_186/screen_summary.json) ·
+[Finalist comparison](../analysis/week2/results/submission2/single_site_186/selection.json)
 
 On the saved 186 scenarios, the **3 × 500 MW** bid had **169 full awards
 and 138 first-place finishes**. The 6161 single-site bid received more
@@ -154,8 +154,7 @@ either 0 or 750 MW of battery power. Both bids received the full award and
 ranked second in both cases. The randomized fields use the supplied
 fixtures for both bids. Rounding put some rival bids up to 0.006 MW above
 the 1,500 MW team cap. An award within 0.01 MW of 1,500 MW counts as full.
-[Original 186 paired results](../runs/week2-s2-single-battery1500/comparison_6197_vs_6161_saved_186.csv) ·
-[All 348 paired results](../runs/week2-s2-single-battery1500/comparison_6197_vs_6161_all_sets.csv)
+[Comparison with the official results](post_week_two_submission_two_analysis.md)
 
 ### Rival bids in the 13 distinct cases with a shortfall
 
@@ -189,7 +188,7 @@ selected CSV uses **6161**, with a single 1,500 MW site, 1,500 MW /
 candidate byte for byte and passed the course checker with the Week 2 cap
 and the Submission 1 site-ID check. SHA-256:
 `352aa2c52188d286ee58be86d7c9802a71b20b697981ba497bd33ebd66c45bd2`.
-[Selected Week 2 Submission 2 CSV](../submissions/week2/team07_week2_sub2.csv)
+[Selected Week 2 Submission 2 CSV](../submission_archive/week_2_submission_2/team07_week2_sub2.csv)
 
 The matched runs passed the class allocation and 120-hour feasibility checks.
 
@@ -216,8 +215,7 @@ site-level allocation factors, battery locations, and team identities remain
 unknown. The reconstruction matches the load and generation totals and the
 reported Submission 2 score range, ties, and median by construction. It has
 yet to be replayed through the joint grid allocation.
-[SVG reconstruction](../analysis/week2/public_results/new_installations_by_bus_w2s2_from_svg.csv) ·
-[Scoring implementation](../src/team_strategy/evaluation/revised_week2.py)
+[Official bus results and updated battery evidence](../submission_archive/week_2_submission_2/result.md)
 
 | Hypothetical rival | Awarded load | Local generation | Four-hour battery power | Modeled score | One allocation of the observed bus blocks |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -269,8 +267,8 @@ The 265.3 MW case is an extreme crowding benchmark. The 14 realistic cases
 were checked over all 120 hours and added to the scenario dictionary, bringing
 it to 54 cases. The 369.9 MW result is the minimum observed under the overlap
 assumption. [Saved rival cases](../analysis/week2/w2s2_realistic_grid_only_fields.json) ·
-[Original grid-only run](../runs/week2-s2-grid-only-comparison/all_grid/west_heavier_four/result.json) ·
-[Extreme crowding run](../runs/week2-s2-grid-only-stress/optimized_same_four_buses.json)
+[Original grid-only run](../analysis/week2/results/submission2/historical/four_bus_grid_only_case.json) ·
+[Extreme crowding run](../analysis/week2/results/submission2/historical/four_bus_extreme_crowding.json)
 
 Adding **1,130 MW of local generation** proportionally across the four sites
 gave **435.8–1,379.2 MW** of awarded load across those 14 realistic scenarios.
@@ -280,8 +278,8 @@ The remaining 107.5 MW of awarded load would come from the grid if that
 generation ran at full output. Actual grid draw is scheduled hour by hour.
 Using separately awarded fully backed and grid-only rows at the same buses
 gave **1,237.5 MW** in that same case, including 1,130 MW on the fully backed
-rows. [Proportional run](../runs/week2-s2-generation1130/proportional/grid_only__realistic_flexible_sizing_overlap_3_19.json) ·
-[Separate-site run](../runs/week2-s2-generation1130/separate_proportional/grid_only__realistic_flexible_sizing_overlap_3_19.json)
+rows. [Proportional run](../analysis/week2/results/submission2/historical/four_bus_proportional_generation.json) ·
+[Separate-site run](../analysis/week2/results/submission2/historical/four_bus_separate_generation.json)
 
 ## Allocation rules and the two-site example
 
@@ -375,5 +373,5 @@ depends on whether its dispatch can relieve the constraints that limit the
 award. These paired runs are from Submission 1. A matched battery test on the
 specific four-bus Submission 2 bid against generator-equipped rivals remains
 open. [Bus 5033 equipment sweep](../analysis/week2/5033_equipment_sweep.csv) ·
-[Bus 5360 control](../runs/week2-joint-competition/ptdf_adoption__5360__g0_p0/result.json) ·
-[Bus 5360 battery run](../runs/week2-joint-competition/ptdf_adoption__5360__g0_p300/result.json)
+[Bus 5360 control](../analysis/week2/results/submission2/historical/5360_grid_only.json) ·
+[Bus 5360 battery run](../analysis/week2/results/submission2/historical/5360_300mw_battery.json)

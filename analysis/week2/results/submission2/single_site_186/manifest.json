@@ -1,0 +1,17 @@
+{
+  "baseline_mw": 12750.0,
+  "retained_storage_mw": 506.0,
+  "retained_storage_mwh": 2024.0,
+  "carried_csv": "new_installations_by_bus_w2s1.csv",
+  "carried_csv_sha256": "afb2795e93456850851125c8109b3de554662a93a5ea46022aec8d4ddc68028a",
+  "carried_csv_provenance": "instructor revised net totals",
+  "retained_battery_layout": "inferred per-site assets matching published per-bus totals",
+  "new_csv_validation": "VALID",
+  "candidate_sha256": "352aa2c52188d286ee58be86d7c9802a71b20b697981ba497bd33ebd66c45bd2",
+  "scenario_library_sha256": "a8ac430c100984fe0ec2462a899c381760dc3874effd5c1349277bfc63ce3ac2",
+  "base_grid_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "scoring_rules_sha256": "0373aa6fbc2ea23410c067442a834177aadc4d22cbb4e120f354dbaabdddc1f2",
+  "site_discharge_limit": "site load remaining after must-run generation",
+  "horizon": 120,
+  "scenarios": 54
+}

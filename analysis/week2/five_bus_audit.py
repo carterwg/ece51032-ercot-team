@@ -11,8 +11,7 @@ import sys
 from tempfile import NamedTemporaryFile
 
 from five_bus_search import DESIRED_MW, FULL_MW, OUTPUT, benchmarks, layout_key, read_results, write_results
-from joint_competition import EVALUATOR_VERSION, RELEASE, load_context
-from team_strategy.contracts import RoundKey
+from joint_competition import EVALUATOR_VERSION, load_week2_context
 
 
 def read_campaign(output):
@@ -103,7 +102,7 @@ def validate_bid(output, layout, holdouts):
     expected_buses = set(layout.split("_"))
     request_hashes = set()
     request = None
-    context = load_context(release_file=RELEASE, round=RoundKey(2, 1), team_id="our-team")
+    context = load_week2_context()
     for name in names:
         result = cases.get(name, {})
         if (result.get("status") != "valid" or result.get("competition_scope") not in {"joint", "joint_projection"}

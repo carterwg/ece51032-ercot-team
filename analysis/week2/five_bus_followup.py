@@ -8,13 +8,13 @@ from math import fsum, isclose
 from pathlib import Path
 
 from five_bus_search import (
-    Field, OUTPUT, field_payload, layout_key, read_results, run_batch, save_library, write_results,
+    ARCHIVE, Field, OUTPUT, field_payload, layout_key, read_results, run_batch, save_library, write_results,
 )
-from joint_competition import RELEASE, load_context
-from team_strategy.contracts import Plan, RoundKey, SiteProposal
+from joint_competition import load_week2_context
+from team_strategy.contracts import Plan, SiteProposal
 from team_strategy.submissions.csv_export import plan_csv
 
-FROZEN = OUTPUT / "final-5358"
+FROZEN = ARCHIVE / "final-5358"
 DEFAULT_OUTPUT = OUTPUT / "followup-15"
 FULL_TOLERANCE_MW = 1e-6
 
@@ -113,7 +113,7 @@ def check_bid():
     if sha256(raw).hexdigest() != manifest["sha256"]:
         raise ValueError("Frozen bid hash changed")
     rows = tuple(csv.DictReader(raw.decode().splitlines()))
-    context = load_context(release_file=RELEASE, round=RoundKey(2, 1), team_id="our-team")
+    context = load_week2_context()
     buses = tuple(row["bus_id"] for row in rows)
     expected = Plan(tuple(SiteProposal(bus, 300.0) for bus in buses))
     if len(buses) != 5 or len(set(buses)) != 5 or plan_csv(expected, context).encode() != raw:

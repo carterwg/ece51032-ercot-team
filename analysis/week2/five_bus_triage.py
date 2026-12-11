@@ -6,8 +6,8 @@ import json
 from pathlib import Path
 
 from five_bus_search import OUTPUT, adaptive_fields, layout_key, load_saved_field, sort_buses
-from joint_competition import RELEASE, load_context
-from team_strategy.contracts import RoundKey, SiteProposal
+from joint_competition import load_week2_context
+from team_strategy.contracts import SiteProposal
 from tools.activsg2000.allocation import AllocationSite, _allocate, _Day, allocate_sites
 
 PERIODS = tuple(range(96, 120))
@@ -36,7 +36,7 @@ def preview(sites, allocation):
 
 def triage(layout, field):
     """Return a peak-day preview, which never certifies the 120-hour target."""
-    context = load_context(release_file=RELEASE, round=RoundKey(2, 1), team_id="our-team")
+    context = load_week2_context()
     sites = allocation_sites(layout, field)
     allocation = allocate_sites(context.scenario_dir, sites, period_indices=PERIODS, solver_backend="gurobi",
                                 screened_hours=4)
@@ -73,7 +73,7 @@ class CandidateDay:
 
 def triage_fixed_field(name, field, layouts, destination):
     """Reuse the peak-day LP for a fixed rival field across multiple layouts."""
-    context = load_context(release_file=RELEASE, round=RoundKey(2, 1), team_id="our-team")
+    context = load_week2_context()
     buses = sort_buses({bus for layout in layouts for bus in layout})
     sites = allocation_sites(buses, field)
     day = _Day(str(context.scenario_dir), sites, PERIODS, range(len(PERIODS)), 1.0, "gurobi", 1, 4)

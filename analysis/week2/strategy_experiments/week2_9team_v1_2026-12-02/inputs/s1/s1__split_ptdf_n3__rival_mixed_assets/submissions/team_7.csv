@@ -1,0 +1,4 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+7,w2s1_s1__split_ptdf_n3__rival_mixed_assets_7_01,5033,500.000000,0.000000,0.000000,0.000000
+7,w2s1_s1__split_ptdf_n3__rival_mixed_assets_7_02,2011,500.000000,0.000000,0.000000,0.000000
+7,w2s1_s1__split_ptdf_n3__rival_mixed_assets_7_03,5360,500.000000,0.000000,0.000000,0.000000

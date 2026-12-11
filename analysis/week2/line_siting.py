@@ -13,8 +13,7 @@ from types import SimpleNamespace
 
 import joint_competition as joint
 from team_strategy.clustering.groups import ptdf_features
-from team_strategy.context import load_context
-from team_strategy.contracts import Plan, RoundKey, SiteProposal
+from team_strategy.contracts import Plan, SiteProposal
 from tools.activsg2000 import dcopf
 
 ROOT = joint.ROOT
@@ -123,7 +122,7 @@ class Ramp:
 
 
 def setup():
-    context = load_context(release_file=joint.RELEASE, round=RoundKey(2, 1), team_id="our-team")
+    context = joint.load_week2_context()
     artifact = dcopf.load_prepared_artifact(context.scenario_dir)
     inputs = [
         dcopf.prepared_period_inputs(context.scenario_dir, artifact, period_index=i)

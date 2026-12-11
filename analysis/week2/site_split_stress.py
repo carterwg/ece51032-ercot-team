@@ -16,8 +16,6 @@ from pathlib import Path
 
 import joint_competition as joint
 from maximin import make_field
-from team_strategy.context import load_context
-from team_strategy.contracts import RoundKey
 from tools.activsg2000 import dcopf
 
 
@@ -95,7 +93,7 @@ def report(output, results):
 
 def transmission_check(output):
     """Change only branch ratings at the full 15 GW request."""
-    context = load_context(release_file=joint.RELEASE, round=RoundKey(2, 1), team_id="our-team")
+    context = joint.load_week2_context()
     artifact = dcopf.load_prepared_artifact(context.scenario_dir)
     periods = [
         dcopf.prepared_period_inputs(context.scenario_dir, artifact, period_index=index)

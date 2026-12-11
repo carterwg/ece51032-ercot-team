@@ -1,0 +1,30 @@
+{
+  "command": [
+    "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ercot_game.batch_cli",
+    "run",
+    "--submissions-dir",
+    "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\strategy_experiments\\week2_9team_v1_2026-12-02\\inputs\\s1\\s1__single_grid_b3048__rival_mixed_assets\\submissions",
+    "--artifact-dir",
+    "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\data\\processed\\activsg2000_representative_v1",
+    "--rules",
+    "C:\\Users\\RZ1M4L\\Documents\\ercot-connection-planning-instructor\\data\\teaching\\dispatch_scoring_rules_representative_v1.json",
+    "--week",
+    "2",
+    "--submission-number",
+    "1",
+    "--workers",
+    "1",
+    "--solver-threads",
+    "1",
+    "--solver-backend",
+    "highs",
+    "--output-mode",
+    "full",
+    "--output-dir",
+    "C:\\Users\\RZ1M4L\\OneDrive - General Motors\\Documents\\GitHub\\ece51032-ercot-team\\analysis\\week2\\strategy_experiments\\week2_9team_v1_2026-12-02\\pilot\\submission_1\\s1__single_grid_b3048__rival_mixed_assets\\results"
+  ],
+  "wall_time_s": 331.0603094000835,
+  "return_code": 0
+}

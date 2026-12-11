@@ -1,0 +1,309 @@
+{
+  "field": "generation750_battery750__top_ranked",
+  "our_award_mw": 1427.2707018969759,
+  "our_rank": 1,
+  "first_place": "team07",
+  "our_score_usd": 50135130354.341995,
+  "first_place_score_usd": 50135130354.341995,
+  "class_new_award_mw": 11334.788982008859,
+  "class_new_grid_request_served_mw": 6381.030480055901,
+  "horizon": 120,
+  "max_shed_mwh": 6.546077581468917e-05,
+  "full_checks": 3,
+  "days_iterations": 17,
+  "seconds": 482.13,
+  "all_teams": [
+    {
+      "team_id": "team07",
+      "site_awards": [
+        {
+          "bus": "6239",
+          "load_mw": 27.270701900274496,
+          "generation_mw": 0.0,
+          "battery_mw": 27.270701900274496,
+          "battery_mwh": 109.08280760109798,
+          "fraction": 0.27270701900274497
+        },
+        {
+          "bus": "6161",
+          "load_mw": 99.99999999933685,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999933685,
+          "battery_mwh": 399.9999999973474,
+          "fraction": 0.9999999999933685
+        },
+        {
+          "bus": "4195",
+          "load_mw": 99.99999999875432,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999875432,
+          "battery_mwh": 399.9999999950173,
+          "fraction": 0.9999999999875432
+        },
+        {
+          "bus": "1047",
+          "load_mw": 99.99999999993186,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999993186,
+          "battery_mwh": 399.99999999972744,
+          "fraction": 0.9999999999993187
+        },
+        {
+          "bus": "6038",
+          "load_mw": 99.99999999991518,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999991518,
+          "battery_mwh": 399.9999999996607,
+          "fraction": 0.9999999999991518
+        },
+        {
+          "bus": "6107",
+          "load_mw": 99.99999999992056,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999992056,
+          "battery_mwh": 399.99999999968225,
+          "fraction": 0.9999999999992056
+        },
+        {
+          "bus": "5359",
+          "load_mw": 99.99999999991728,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999991728,
+          "battery_mwh": 399.9999999996691,
+          "fraction": 0.9999999999991728
+        },
+        {
+          "bus": "5236",
+          "load_mw": 99.99999999991604,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999991604,
+          "battery_mwh": 399.99999999966417,
+          "fraction": 0.9999999999991604
+        },
+        {
+          "bus": "3018",
+          "load_mw": 99.99999999990278,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999990278,
+          "battery_mwh": 399.99999999961113,
+          "fraction": 0.9999999999990279
+        },
+        {
+          "bus": "4140",
+          "load_mw": 99.99999999955908,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999955908,
+          "battery_mwh": 399.9999999982363,
+          "fraction": 0.9999999999955909
+        },
+        {
+          "bus": "1061",
+          "load_mw": 99.99999999990098,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999990098,
+          "battery_mwh": 399.9999999996039,
+          "fraction": 0.9999999999990098
+        },
+        {
+          "bus": "3141",
+          "load_mw": 99.9999999999107,
+          "generation_mw": 0.0,
+          "battery_mw": 99.9999999999107,
+          "battery_mwh": 399.9999999996428,
+          "fraction": 0.999999999999107
+        },
+        {
+          "bus": "1056",
+          "load_mw": 99.99999999991282,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999991282,
+          "battery_mwh": 399.99999999965127,
+          "fraction": 0.9999999999991281
+        },
+        {
+          "bus": "3083",
+          "load_mw": 99.99999999991122,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999991122,
+          "battery_mwh": 399.9999999996449,
+          "fraction": 0.9999999999991123
+        },
+        {
+          "bus": "1032",
+          "load_mw": 99.99999999991161,
+          "generation_mw": 0.0,
+          "battery_mw": 99.99999999991161,
+          "battery_mwh": 399.99999999964643,
+          "fraction": 0.9999999999991162
+        }
+      ],
+      "awarded_mw": 1427.2707018969759,
+      "score_usd": 50135130354.341995,
+      "generator_fuel_usd": 0.0,
+      "battery_capital_usd": 1998178982.6557665,
+      "rank": 1
+    },
+    {
+      "team_id": "rival-03",
+      "site_awards": [
+        {
+          "bus": "6333",
+          "load_mw": 1499.9999999972922,
+          "generation_mw": 749.9999999986461,
+          "battery_mw": 749.9999999986461,
+          "battery_mwh": 2999.9999999945844,
+          "fraction": 0.9999999999981948
+        }
+      ],
+      "awarded_mw": 1499.9999999972922,
+      "score_usd": 44972034858.74142,
+      "generator_fuel_usd": 7267826589.004281,
+      "battery_capital_usd": 1049999999.9981046,
+      "rank": 2
+    },
+    {
+      "team_id": "rival-02",
+      "site_awards": [
+        {
+          "bus": "6197",
+          "load_mw": 1499.9999999972654,
+          "generation_mw": 749.9999999986327,
+          "battery_mw": 749.9999999986327,
+          "battery_mwh": 2999.9999999945308,
+          "fraction": 0.9999999999981769
+        }
+      ],
+      "awarded_mw": 1499.9999999972654,
+      "score_usd": 44972034858.740616,
+      "generator_fuel_usd": 7267826589.00415,
+      "battery_capital_usd": 1049999999.9980857,
+      "rank": 3
+    },
+    {
+      "team_id": "rival-04",
+      "site_awards": [
+        {
+          "bus": "6141",
+          "load_mw": 1083.0762919693445,
+          "generation_mw": 541.5381459846723,
+          "battery_mw": 541.5381459846723,
+          "battery_mwh": 2166.152583938689,
+          "fraction": 0.7220508613128964
+        }
+      ],
+      "awarded_mw": 1083.0762919693445,
+      "score_usd": 32472096504.806458,
+      "generator_fuel_usd": 5247740448.472784,
+      "battery_capital_usd": 758153404.3785412,
+      "rank": 4
+    },
+    {
+      "team_id": "rival-05",
+      "site_awards": [
+        {
+          "bus": "6147",
+          "load_mw": 1083.0762919693445,
+          "generation_mw": 541.5381459846723,
+          "battery_mw": 541.5381459846723,
+          "battery_mwh": 2166.152583938689,
+          "fraction": 0.7220508613128964
+        }
+      ],
+      "awarded_mw": 1083.0762919693445,
+      "score_usd": 32472096504.806458,
+      "generator_fuel_usd": 5247740448.472784,
+      "battery_capital_usd": 758153404.3785412,
+      "rank": 5
+    },
+    {
+      "team_id": "rival-06",
+      "site_awards": [
+        {
+          "bus": "6148",
+          "load_mw": 1083.0762919693445,
+          "generation_mw": 541.5381459846723,
+          "battery_mw": 541.5381459846723,
+          "battery_mwh": 2166.152583938689,
+          "fraction": 0.7220508613128964
+        }
+      ],
+      "awarded_mw": 1083.0762919693445,
+      "score_usd": 32472096504.806458,
+      "generator_fuel_usd": 5247740448.472784,
+      "battery_capital_usd": 758153404.3785412,
+      "rank": 6
+    },
+    {
+      "team_id": "rival-07",
+      "site_awards": [
+        {
+          "bus": "6149",
+          "load_mw": 1083.0762919693445,
+          "generation_mw": 541.5381459846723,
+          "battery_mw": 541.5381459846723,
+          "battery_mwh": 2166.152583938689,
+          "fraction": 0.7220508613128964
+        }
+      ],
+      "awarded_mw": 1083.0762919693445,
+      "score_usd": 32472096504.806458,
+      "generator_fuel_usd": 5247740448.472784,
+      "battery_capital_usd": 758153404.3785412,
+      "rank": 7
+    },
+    {
+      "team_id": "rival-08",
+      "site_awards": [
+        {
+          "bus": "6145",
+          "load_mw": 1083.0762919693445,
+          "generation_mw": 541.5381459846723,
+          "battery_mw": 541.5381459846723,
+          "battery_mwh": 2166.152583938689,
+          "fraction": 0.7220508613128964
+        }
+      ],
+      "awarded_mw": 1083.0762919693445,
+      "score_usd": 32472096504.806458,
+      "generator_fuel_usd": 5247740448.472784,
+      "battery_capital_usd": 758153404.3785412,
+      "rank": 8
+    },
+    {
+      "team_id": "rival-09",
+      "site_awards": [
+        {
+          "bus": "6146",
+          "load_mw": 1083.0762919693445,
+          "generation_mw": 541.5381459846723,
+          "battery_mw": 541.5381459846723,
+          "battery_mwh": 2166.152583938689,
+          "fraction": 0.7220508613128964
+        }
+      ],
+      "awarded_mw": 1083.0762919693445,
+      "score_usd": 32472096504.806458,
+      "generator_fuel_usd": 5247740448.472784,
+      "battery_capital_usd": 758153404.3785412,
+      "rank": 9
+    },
+    {
+      "team_id": "rival-01",
+      "site_awards": [
+        {
+          "bus": "6239",
+          "load_mw": 409.06052830125765,
+          "generation_mw": 204.53026415062882,
+          "battery_mw": 204.53026415062882,
+          "battery_mwh": 818.1210566025153,
+          "fraction": 0.2727070188675051
+        }
+      ],
+      "awarded_mw": 409.06052830125765,
+      "score_usd": 12264189558.755033,
+      "generator_fuel_usd": 1981987322.7369235,
+      "battery_capital_usd": 286342369.81088036,
+      "rank": 10
+    }
+  ]
+}

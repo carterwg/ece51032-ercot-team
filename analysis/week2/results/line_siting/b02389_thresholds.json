@@ -1,0 +1,375 @@
+{
+  "branch": "b02389",
+  "from_bus_in_congested_direction": "7077",
+  "to_bus": "7078",
+  "rating_mw": 198,
+  "peak_period": 109,
+  "our_sites_mw": {
+    "2011": 375,
+    "6254": 375,
+    "6141": 375,
+    "1081": 375
+  },
+  "fields": {
+    "native_only": {
+      "rival_load_mw": 0.0,
+      "economic_flow_rival_only_at_peak_mw": 198.0,
+      "economic_dispatch_hours_at_forward_rating": 22,
+      "min_flow_peak_rival_only_mw": 191.26358634269096,
+      "min_flow_peak_full_our_bid_mw": 191.29427849681431,
+      "hours_full_bid_requires_flow_above_rating": 0,
+      "hours_full_bid_infeasible_with_branch_relaxed": 0,
+      "our_peak_threshold_mw": 3000.0,
+      "single_bus_addition_at_peak": {
+        "7077": {
+          "added_mw_at_feasibility_limit": 327.3637518286705,
+          "minimum_forward_flow_with_one_extra_mw": null
+        },
+        "7078": {
+          "added_mw_at_feasibility_limit": 15.134117566049099,
+          "minimum_forward_flow_with_one_extra_mw": 198.44511454728348
+        }
+      },
+      "rival_load_by_bus_mw": {}
+    },
+    "regional_mix": {
+      "rival_load_mw": 13500.0,
+      "economic_flow_rival_only_at_peak_mw": 198.0,
+      "economic_dispatch_hours_at_forward_rating": 22,
+      "min_flow_peak_rival_only_mw": 193.20273127837908,
+      "min_flow_peak_full_our_bid_mw": 195.73054902529014,
+      "hours_full_bid_requires_flow_above_rating": 0,
+      "hours_full_bid_infeasible_with_branch_relaxed": 0,
+      "our_peak_threshold_mw": 1932.7520783990622,
+      "single_bus_addition_at_peak": {
+        "7077": {
+          "added_mw_at_feasibility_limit": 293.9039459452033,
+          "minimum_forward_flow_with_one_extra_mw": null
+        },
+        "7078": {
+          "added_mw_at_feasibility_limit": 10.763603262603283,
+          "minimum_forward_flow_with_one_extra_mw": 198.44569330270852
+        }
+      },
+      "rival_load_by_bus_mw": {
+        "2002": 1875.0,
+        "3053": 1125.0,
+        "5049": 1250.0,
+        "5204": 1250.0,
+        "6003": 2000.0,
+        "6062": 750.0,
+        "6197": 1125.0,
+        "8057": 1500.0,
+        "8087": 1500.0,
+        "8112": 1125.0
+      }
+    },
+    "shifted_mix": {
+      "rival_load_mw": 13500.0,
+      "economic_flow_rival_only_at_peak_mw": 198.0,
+      "economic_dispatch_hours_at_forward_rating": 18,
+      "min_flow_peak_rival_only_mw": 192.47346676300907,
+      "min_flow_peak_full_our_bid_mw": 198.40684333991211,
+      "hours_full_bid_requires_flow_above_rating": 1,
+      "hours_full_bid_infeasible_with_branch_relaxed": 0,
+      "our_peak_threshold_mw": 1429.6340751461685,
+      "single_bus_addition_at_peak": {
+        "7077": {
+          "added_mw_at_feasibility_limit": 292.6296181976795,
+          "minimum_forward_flow_with_one_extra_mw": null
+        },
+        "7078": {
+          "added_mw_at_feasibility_limit": 12.403122149407864,
+          "minimum_forward_flow_with_one_extra_mw": 198.44557600058957
+        }
+      },
+      "rival_load_by_bus_mw": {
+        "2002": 1875.0,
+        "3053": 1125.0,
+        "5049": 1250.0,
+        "5295": 1250.0,
+        "6003": 2000.0,
+        "6197": 1125.0,
+        "7209": 750.0,
+        "8043": 1500.0,
+        "8087": 1500.0,
+        "8112": 1125.0
+      }
+    },
+    "hub_mix": {
+      "rival_load_mw": 13500.0,
+      "economic_flow_rival_only_at_peak_mw": 198.0,
+      "economic_dispatch_hours_at_forward_rating": 26,
+      "min_flow_peak_rival_only_mw": 196.76325451020088,
+      "min_flow_peak_full_our_bid_mw": 203.74568283695112,
+      "hours_full_bid_requires_flow_above_rating": 3,
+      "hours_full_bid_infeasible_with_branch_relaxed": 0,
+      "our_peak_threshold_mw": 323.4125431627035,
+      "single_bus_addition_at_peak": {
+        "7077": {
+          "added_mw_at_feasibility_limit": 231.94694239646196,
+          "minimum_forward_flow_with_one_extra_mw": null
+        },
+        "7078": {
+          "added_mw_at_feasibility_limit": 2.786504104733467,
+          "minimum_forward_flow_with_one_extra_mw": 198.44383386468067
+        }
+      },
+      "rival_load_by_bus_mw": {
+        "2002": 1875.0,
+        "3053": 1125.0,
+        "5033": 750.0,
+        "5049": 1250.0,
+        "5179": 1250.0,
+        "5260": 1500.0,
+        "6003": 2000.0,
+        "6197": 1125.0,
+        "8087": 1500.0,
+        "8155": 1125.0
+      }
+    }
+  },
+  "rival_transitions_at_full_class": [
+    {
+      "toward_field": "shifted_mix",
+      "share_at_limit": 0.965177581878379,
+      "total_reallocation_at_limit_mw": 3378.1215365743265,
+      "total_endpoint_reallocation_mw": 3500.0,
+      "rival_changes_mw_at_limit": {
+        "5204": -1206.472,
+        "5295": 1206.472,
+        "6062": -723.8832,
+        "7209": 723.8832,
+        "8043": 1447.7664,
+        "8057": -1447.7664
+      }
+    },
+    {
+      "toward_field": "hub_mix",
+      "share_at_limit": 0.7043017339892685,
+      "total_reallocation_at_limit_mw": 3257.395519700367,
+      "total_endpoint_reallocation_mw": 4625.0,
+      "rival_changes_mw_at_limit": {
+        "5033": 528.2263,
+        "5179": 880.3772,
+        "5204": -880.3772,
+        "5260": 1056.4526,
+        "6062": -528.2263,
+        "8057": -1056.4526,
+        "8112": -792.3395,
+        "8155": 792.3395
+      }
+    }
+  ],
+  "single_rival_load_transfers_at_full_class": [
+    {
+      "field": "hub_mix",
+      "from_bus": "2002",
+      "to_bus": "2011",
+      "rival_mw_to_move": 313.77172
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "2002",
+      "to_bus": "5204",
+      "rival_mw_to_move": 372.414974
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5033",
+      "to_bus": "7209",
+      "rival_mw_to_move": 375.65133
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5049",
+      "to_bus": "2011",
+      "rival_mw_to_move": 435.426965
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5033",
+      "to_bus": "2011",
+      "rival_mw_to_move": 446.298825
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5260",
+      "to_bus": "2011",
+      "rival_mw_to_move": 550.004538
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5049",
+      "to_bus": "5204",
+      "rival_mw_to_move": 555.707373
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5033",
+      "to_bus": "5204",
+      "rival_mw_to_move": 573.355638
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5179",
+      "to_bus": "2011",
+      "rival_mw_to_move": 593.190209
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "8155",
+      "to_bus": "2011",
+      "rival_mw_to_move": 649.091983
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "2002",
+      "to_bus": "8057",
+      "rival_mw_to_move": 684.843034
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "2002",
+      "to_bus": "8112",
+      "rival_mw_to_move": 736.857623
+    },
+    {
+      "field": "hub_mix",
+      "from_bus": "5260",
+      "to_bus": "5204",
+      "rival_mw_to_move": 754.45761
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "2002",
+      "to_bus": "2011",
+      "rival_mw_to_move": 22.306393
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "2002",
+      "to_bus": "5204",
+      "rival_mw_to_move": 25.68822
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "5049",
+      "to_bus": "2011",
+      "rival_mw_to_move": 31.55975
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "8112",
+      "to_bus": "2011",
+      "rival_mw_to_move": 31.774022
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "5295",
+      "to_bus": "2011",
+      "rival_mw_to_move": 34.168428
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "8043",
+      "to_bus": "2011",
+      "rival_mw_to_move": 34.183999
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "8087",
+      "to_bus": "2011",
+      "rival_mw_to_move": 37.207054
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "5049",
+      "to_bus": "5204",
+      "rival_mw_to_move": 38.783622
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "8112",
+      "to_bus": "5204",
+      "rival_mw_to_move": 39.107715
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "5295",
+      "to_bus": "5204",
+      "rival_mw_to_move": 42.799178
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "8043",
+      "to_bus": "5204",
+      "rival_mw_to_move": 42.823611
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "6003",
+      "to_bus": "2011",
+      "rival_mw_to_move": 44.2079
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "7209",
+      "to_bus": "2011",
+      "rival_mw_to_move": 56.153093
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "3053",
+      "to_bus": "2011",
+      "rival_mw_to_move": 56.802743
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "6003",
+      "to_bus": "5204",
+      "rival_mw_to_move": 59.813827
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "2002",
+      "to_bus": "8057",
+      "rival_mw_to_move": 68.657405
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "3053",
+      "to_bus": "5204",
+      "rival_mw_to_move": 85.753719
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "5049",
+      "to_bus": "8057",
+      "rival_mw_to_move": 703.827995
+    },
+    {
+      "field": "shifted_mix",
+      "from_bus": "8112",
+      "to_bus": "8057",
+      "rival_mw_to_move": 828.414947
+    }
+  ],
+  "own_mitigations": {
+    "shifted_mix": {
+      "minimum_mw_to_shift_from_6254_to_2011_at_peak": 40.4737711942289,
+      "tested_mw_shift": 50,
+      "tested_bids_mw": {
+        "2011": 425,
+        "6254": 325,
+        "6141": 375,
+        "1081": 375
+      },
+      "feasible_hours_at_full_class_request": 120,
+      "maximum_hourly_minimum_forward_flow_mw": 197.90424241008702
+    },
+    "hub_mix": {
+      "moving_all_375_mw_from_6254_to_2011_restores_feasibility": false
+    }
+  }
+}

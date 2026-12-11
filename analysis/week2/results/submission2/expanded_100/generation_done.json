@@ -1,0 +1,218 @@
+{
+  "scenario_count": 100,
+  "rival_bids": 900,
+  "seed": 20261207,
+  "batches": [
+    {
+      "file": "batch_001.json",
+      "scenarios": [
+        "exp_economic_hubs_01",
+        "exp_corridor_diversification_01",
+        "exp_incumbent_expansion_01",
+        "exp_battery_peak_shaving_01",
+        "exp_firm_hybrid_adoption_01",
+        "exp_mixed_strategy_market_01",
+        "exp_modular_rollout_01",
+        "exp_shared_corridor_01",
+        "exp_binding_branch_neighborhood_01",
+        "exp_candidate_colocation_01"
+      ]
+    },
+    {
+      "file": "batch_002.json",
+      "scenarios": [
+        "exp_economic_hubs_02",
+        "exp_corridor_diversification_02",
+        "exp_incumbent_expansion_02",
+        "exp_battery_peak_shaving_02",
+        "exp_firm_hybrid_adoption_02",
+        "exp_mixed_strategy_market_02",
+        "exp_modular_rollout_02",
+        "exp_shared_corridor_02",
+        "exp_binding_branch_neighborhood_02",
+        "exp_candidate_colocation_02"
+      ]
+    },
+    {
+      "file": "batch_003.json",
+      "scenarios": [
+        "exp_economic_hubs_03",
+        "exp_corridor_diversification_03",
+        "exp_incumbent_expansion_03",
+        "exp_battery_peak_shaving_03",
+        "exp_firm_hybrid_adoption_03",
+        "exp_mixed_strategy_market_03",
+        "exp_modular_rollout_03",
+        "exp_shared_corridor_03",
+        "exp_binding_branch_neighborhood_03",
+        "exp_candidate_colocation_03"
+      ]
+    },
+    {
+      "file": "batch_004.json",
+      "scenarios": [
+        "exp_economic_hubs_04",
+        "exp_corridor_diversification_04",
+        "exp_incumbent_expansion_04",
+        "exp_battery_peak_shaving_04",
+        "exp_firm_hybrid_adoption_04",
+        "exp_mixed_strategy_market_04",
+        "exp_modular_rollout_04",
+        "exp_shared_corridor_04",
+        "exp_binding_branch_neighborhood_04",
+        "exp_candidate_colocation_04"
+      ]
+    },
+    {
+      "file": "batch_005.json",
+      "scenarios": [
+        "exp_economic_hubs_05",
+        "exp_corridor_diversification_05",
+        "exp_incumbent_expansion_05",
+        "exp_battery_peak_shaving_05",
+        "exp_firm_hybrid_adoption_05",
+        "exp_mixed_strategy_market_05",
+        "exp_modular_rollout_05",
+        "exp_shared_corridor_05",
+        "exp_binding_branch_neighborhood_05",
+        "exp_candidate_colocation_05"
+      ]
+    },
+    {
+      "file": "batch_006.json",
+      "scenarios": [
+        "exp_economic_hubs_06",
+        "exp_corridor_diversification_06",
+        "exp_incumbent_expansion_06",
+        "exp_battery_peak_shaving_06",
+        "exp_firm_hybrid_adoption_06",
+        "exp_mixed_strategy_market_06",
+        "exp_modular_rollout_06",
+        "exp_shared_corridor_06",
+        "exp_binding_branch_neighborhood_06",
+        "exp_candidate_colocation_06"
+      ]
+    },
+    {
+      "file": "batch_007.json",
+      "scenarios": [
+        "exp_economic_hubs_07",
+        "exp_corridor_diversification_07",
+        "exp_incumbent_expansion_07",
+        "exp_battery_peak_shaving_07",
+        "exp_firm_hybrid_adoption_07",
+        "exp_mixed_strategy_market_07",
+        "exp_modular_rollout_07",
+        "exp_shared_corridor_07",
+        "exp_binding_branch_neighborhood_07",
+        "exp_candidate_colocation_07"
+      ]
+    },
+    {
+      "file": "batch_008.json",
+      "scenarios": [
+        "exp_economic_hubs_08",
+        "exp_corridor_diversification_08",
+        "exp_incumbent_expansion_08",
+        "exp_battery_peak_shaving_08",
+        "exp_firm_hybrid_adoption_08",
+        "exp_mixed_strategy_market_08",
+        "exp_modular_rollout_08",
+        "exp_shared_corridor_08",
+        "exp_binding_branch_neighborhood_08",
+        "exp_candidate_colocation_08"
+      ]
+    },
+    {
+      "file": "batch_009.json",
+      "scenarios": [
+        "exp_economic_hubs_09",
+        "exp_corridor_diversification_09",
+        "exp_incumbent_expansion_09",
+        "exp_battery_peak_shaving_09",
+        "exp_firm_hybrid_adoption_09",
+        "exp_mixed_strategy_market_09",
+        "exp_modular_rollout_09",
+        "exp_shared_corridor_09",
+        "exp_binding_branch_neighborhood_09",
+        "exp_candidate_colocation_09"
+      ]
+    },
+    {
+      "file": "batch_010.json",
+      "scenarios": [
+        "exp_economic_hubs_10",
+        "exp_corridor_diversification_10",
+        "exp_incumbent_expansion_10",
+        "exp_battery_peak_shaving_10",
+        "exp_firm_hybrid_adoption_10",
+        "exp_mixed_strategy_market_10",
+        "exp_modular_rollout_10",
+        "exp_shared_corridor_10",
+        "exp_binding_branch_neighborhood_10",
+        "exp_candidate_colocation_10"
+      ]
+    }
+  ],
+  "pinned_grid_inputs": {
+    "runs/week2-s2-initial/bus_ranking.json": "99b14c1d5a091303a12ee9d3ae7eceba06e6e29630567ae85659832d03c73be8",
+    "runs/week2-s2-initial/scenario_library.json": "a8ac430c100984fe0ec2462a899c381760dc3874effd5c1349277bfc63ce3ac2",
+    "analysis/week2/public_results/new_installations_by_bus_w2s1.csv": "afb2795e93456850851125c8109b3de554662a93a5ea46022aec8d4ddc68028a",
+    "analysis/week2/bus_ptdf_diversified_top20.csv": "93f4a45d974706620f6dcbe032bde8e8c460e342abfdff0db2cb92069b1f3a9e",
+    "runs/week2-line-siting/limiting_lines.csv": "c6c056143ff4241105bc4ec60725155afef6c2ef1ddde6697786cc33ea4e2917",
+    "runs/week2-s2-initial/rival_siting_analysis.json": "0d64e82f5da543589835c58a4ef87ea342fa9609d1f123368d1dcf81b98b49e7",
+    "ercot-connection-game/data/processed/activsg2000_representative_v1/bus.csv": "067b6d8532413226346b94913c33bb1c623d0c47aeac1d20b22cfeb8326ae487",
+    "runs/week2-s2-3site-battery500/plan-2011-5015-5179/candidate.csv": "72f4907432231f16124877a79b164e7c9988acc7e85d52ea5b37fa12aeb01400",
+    "runs/week2-s2-5site-battery300/candidate.csv": "6befdac16155bd5fb3e935a81bf7495f43fbf0167b85a6fa860aca4850ea51a0",
+    "runs/week2-s2-15site-battery100/candidate.csv": "38e03e85a63533ec397ebc5d23d53cd6aa1e81734cb8a606250ad093152b52e7"
+  },
+  "categories": {
+    "behavioral": 70,
+    "stress": 30
+  },
+  "family_counts": {
+    "economic_hubs": 10,
+    "corridor_diversification": 10,
+    "incumbent_expansion": 10,
+    "battery_peak_shaving": 10,
+    "firm_hybrid_adoption": 10,
+    "mixed_strategy_market": 10,
+    "modular_rollout": 10,
+    "shared_corridor": 10,
+    "binding_branch_neighborhood": 10,
+    "candidate_colocation": 10
+  },
+  "direct_colocation_counts": {
+    "3x500": {
+      "0": 42,
+      "1": 32,
+      "2": 12,
+      "3": 9,
+      "4": 5
+    },
+    "5x300": {
+      "0": 25,
+      "1": 31,
+      "2": 22,
+      "3": 11,
+      "4": 8,
+      "5": 2,
+      "6": 1
+    },
+    "15x100": {
+      "0": 6,
+      "1": 9,
+      "2": 17,
+      "3": 15,
+      "4": 13,
+      "5": 12,
+      "6": 5,
+      "7": 7,
+      "8": 9,
+      "9": 7
+    }
+  },
+  "library_sha256": "85dc74c1ab93a4e602dc0f17bc3003a83e1169101859fcc552e90a42cb827fe6",
+  "legacy_cases_checked_for_duplicates": 54,
+  "validation": "Unique scenario and individual rival-bid signatures, exact 1500 MW per rival, course CSV validator on each bid, battery no larger than residual site load."
+}
