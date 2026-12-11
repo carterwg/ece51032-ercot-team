@@ -1,0 +1,22 @@
+{
+  "signature": "053b1602cdb6b7f169de950cf56c02be6baf42f92cd14df28a3b89c458ab7393",
+  "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+  "layout": [
+    [
+      "5358",
+      750
+    ],
+    [
+      "7209",
+      400
+    ],
+    [
+      "6197",
+      350
+    ]
+  ],
+  "column_count": 0,
+  "status": "full",
+  "bill_usd": 1735381129.1067648,
+  "runtime_s": 31.333739958005026
+}

@@ -1,0 +1,65 @@
+{
+  "reference": {
+    "layout": [
+      [
+        "5358",
+        650
+      ],
+      [
+        "6102",
+        100
+      ],
+      [
+        "6197",
+        225
+      ],
+      [
+        "6254",
+        125
+      ],
+      [
+        "6292",
+        325
+      ],
+      [
+        "7080",
+        75
+      ]
+    ],
+    "key": "26b3bb74031bab",
+    "missing": [],
+    "infeasible": [],
+    "unresolved": [],
+    "a1": true,
+    "bill_usd": 1734057920.998443,
+    "points": 4.983050847457627,
+    "rank": 1.2118644067796611,
+    "first": 0.8050847457627118,
+    "worst": 3,
+    "gap_usd": 3281699.8740864126,
+    "worst_gap_usd": 30159268.3442688,
+    "coverage": 1.0
+  },
+  "gate": {
+    "C2-L0-0-two-5358": {
+      "award_mw": 1499.9999999996817,
+      "alpha": 1.0,
+      "rank": 1,
+      "scope": "joint"
+    },
+    "C2-L1-301-two-5358": {
+      "award_mw": 1499.9999999996817,
+      "alpha": 1.0,
+      "rank": 1,
+      "scope": "joint_projection"
+    },
+    "C2-L1-313-two-5358": {
+      "award_mw": 1499.9999999996817,
+      "alpha": 1.0,
+      "rank": 1,
+      "scope": "joint_projection"
+    }
+  },
+  "valid": true,
+  "sha256": "85d916bcced8f11bdbcb3206002b45a80c373d9963f22aa440ceaaab46abdc0d"
+}

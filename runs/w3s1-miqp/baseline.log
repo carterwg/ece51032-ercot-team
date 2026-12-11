@@ -1,0 +1,32 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+L3-1015-crowding-diversified-full-bid-copies (('5358', 850), ('6292', 450), ('6197', 200)) joint 1778271163.87761 4 10.45635570900049
+L3-1014-crowding-replay-full-bid-copies (('5358', 850), ('6292', 450), ('6197', 200)) joint 1781413944.3050277 3 13.691941041965038
+L3-1107-crowding-heavy-storage-full-bid-copies (('5358', 850), ('6292', 450), ('6197', 200)) joint 1778072040.4019141 3 20.304507708991878
+L0-0 (('5358', 850), ('6292', 450), ('6197', 200)) joint 1767753759.3729692 2 23.210496083949693
+L3-1014-crowding-replay-full-bid-copies (('5358', 750), ('7209', 400), ('6197', 350)) joint 1742209066.9895132 1 14.47725283401087
+L0-0 (('5358', 750), ('7209', 400), ('6197', 350)) joint 1731582099.7221894 1 21.23680545797106
+L3-1015-crowding-diversified-full-bid-copies (('5358', 750), ('7209', 400), ('6197', 350)) joint 1739911210.8676112 1 12.666513375006616
+L3-1015-crowding-diversified-full-bid-copies (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1757407231.4528654 2 10.42217866703868
+L3-1107-crowding-heavy-storage-full-bid-copies (('5358', 750), ('7209', 400), ('6197', 350)) joint 1735104391.1282427 1 21.8589336250443
+L3-1014-crowding-replay-full-bid-copies (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1760346132.117823 2 13.704485249938443
+L0-0 (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1751866880.3447044 2 27.105130042065866
+L3-1107-crowding-heavy-storage-full-bid-copies (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1749973916.3689706 2 31.271199584007263

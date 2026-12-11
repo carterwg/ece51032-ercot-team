@@ -1,0 +1,17 @@
+{
+  "field": "C1-301-nbr-6056",
+  "signature": "cd423aee837813b935a5c077d1a43749cdea9bdfc68776a1cee9c18d047c56fe",
+  "source": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/rival_awards/fields_awarded/C1-301-nbr-6056/awards.json",
+  "control": "B",
+  "expected_usd": 1724427079.8573842,
+  "replay_usd": 1724427079.8582127,
+  "relative_error": 4.804520713316852e-13,
+  "control_status": "full",
+  "b_status": "full",
+  "b_replay_usd": 1724427079.8582127,
+  "b_cut": null,
+  "b_day": null,
+  "status": "validated",
+  "rival_award_mw": 8822.796901859396,
+  "runtime_s": 51.8484909159597
+}

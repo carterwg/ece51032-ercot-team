@@ -1,0 +1,17 @@
+{
+  "field": "C1-313-spread-r5",
+  "signature": "1b2a2d1da3b51472973dd3f2e16777bf71d8c6cf9525ebc313d48fdacd5c3ae4",
+  "source": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/rival_awards/fields_awarded/C1-313-spread-r5/awards.json",
+  "control": "B",
+  "expected_usd": 1725400534.5019364,
+  "replay_usd": 1725400534.5020778,
+  "relative_error": 8.194167938405023e-14,
+  "control_status": "full",
+  "b_status": "full",
+  "b_replay_usd": 1725400534.5020778,
+  "b_cut": null,
+  "b_day": null,
+  "status": "validated",
+  "rival_award_mw": 10605.412817064931,
+  "runtime_s": 29.458341124933213
+}

@@ -1,0 +1,54 @@
+{
+  "status": "verified-full",
+  "bill_usd": 1723666032.2962158,
+  "score_usd": 53066195415.54347,
+  "rank": 1,
+  "award_mw": 1499.9999999996817,
+  "award_by_bus": {
+    "5358": 400.0,
+    "6102": 300.0,
+    "1048": 250.0,
+    "6067": 225.0,
+    "7080": 225.0,
+    "6292": 100.0
+  },
+  "raw": {
+    "status": "ok",
+    "our_award_mw": 1499.9999999996817,
+    "our_alpha_min": 1.0,
+    "our_energy_cost": 1723666032.2962158,
+    "our_capex": 37500000000.0,
+    "our_score": 53066195415.54347,
+    "our_rank": 1,
+    "top_score": 53066195415.54347,
+    "top_team": "team07",
+    "score_gap_to_top": 0.0,
+    "class_award_mw": 13679.092551942456,
+    "our_lmp_purchase_weighted": 18.67665640900751,
+    "our_lmp_by_site": "{\"5358\": 18.854824, \"6102\": 18.798054, \"1048\": 18.556244, \"6067\": 18.694753, \"7080\": 18.268371, \"6292\": 18.77875}",
+    "region_load_added_mw": "{\"1\": 1757.1429, \"2\": 1207.1429, \"3\": 971.4286, \"4\": 322.857, \"5\": 3887.1429, \"6\": 2540.7143, \"7\": 2169.8069, \"8\": 822.8572}",
+    "detail": "",
+    "scope": "joint_projection",
+    "fractions": {
+      "w3-s1-0001": 1.0,
+      "w3-s1-0002": 1.0,
+      "w3-s1-0003": 1.0,
+      "w3-s1-0004": 1.0,
+      "w3-s1-0005": 1.0,
+      "w3-s1-0006": 1.0
+    },
+    "award_by_bus": {
+      "5358": 400.0,
+      "6102": 300.0,
+      "1048": 250.0,
+      "6067": 225.0,
+      "7080": 225.0,
+      "6292": 100.0
+    }
+  },
+  "field": "C1-305-nbr-5279",
+  "field_sha256": "add2848845282eae07b07c9e55bab740b8eb0f8502358ae0fa3cf56315394ec4",
+  "layout_id": "4430de1df9ca17",
+  "original_field": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C1-305-nbr-5279",
+  "runtime_s": 134.2562323330203
+}

@@ -1,0 +1,22 @@
+{
+  "signature": "7b9f235537d1ab791238735d160f11177038dd99b0bb74823128114055786d94",
+  "field": "L3-1015-crowding-diversified-full-bid-copies",
+  "layout": [
+    [
+      "5358",
+      750
+    ],
+    [
+      "7209",
+      400
+    ],
+    [
+      "6197",
+      350
+    ]
+  ],
+  "column_count": 0,
+  "status": "full",
+  "bill_usd": 1740107705.1400511,
+  "runtime_s": 28.91521212493535
+}

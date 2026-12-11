@@ -1,0 +1,18 @@
+{
+  "field": "C1-305-nbr-5279",
+  "signature": "c93f0709ef4da4e11e86062f29737ec9debf6a53db0c01b9843fa54aed4efa0f",
+  "source": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/rival_awards/fields_awarded/C1-305-nbr-5279/awards.json",
+  "control": "A",
+  "expected_usd": 1739744516.0996966,
+  "replay_usd": 1739744516.097954,
+  "relative_error": -1.0016421253392012e-12,
+  "control_status": "full",
+  "b_status": "unresolved",
+  "b_replay_usd": null,
+  "b_cut": null,
+  "b_day": null,
+  "b_detail": "day 5: Gurobi status 9",
+  "status": "validated",
+  "rival_award_mw": 12177.8054477895,
+  "runtime_s": 78.30702666693833
+}

@@ -1,0 +1,9 @@
+17:19:21 EST | P1 cross started | 23 layouts × 24 fields = 552 cases
+17:29:38 EST | P1 matrix ready | 552/552 checked, 207 unverified-cut
+17:29:44 EST | P2 full allocation started | 5 layouts, 4 unverified cases
+17:30:56 EST | P2 award truth ready | 4 full, 0 cuts, 0 unresolved, 0 constrained buses
+17:30:56 EST | P3 robust started | 4 tracks, 0 verified bus caps
+17:38:07 EST | P3 robust exact checks ready | 8 solves, 2 exact incumbents
+17:38:07 EST | P4 gates started | 2 layouts, 12 full-course cases
+17:41:48 EST | P4 gates ready | 9 full, 3 cuts, 0 unresolved
+17:41:49 EST | Final report ready | 720 cells, recommendation validated

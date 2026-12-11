@@ -1,0 +1,42 @@
+17:19:21 EST | P1 cross started | 23 layouts × 24 fields = 552 cases
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Cross L1-310, 23/552 new, 15/23 frozen-full
+Cross L1-313, 46/552 new, 14/23 frozen-full
+Cross L1-302, 69/552 new, 13/23 frozen-full
+Cross L1-301, 92/552 new, 6/23 frozen-full
+Cross C1-301-nbr-5279, 115/552 new, 17/23 frozen-full
+Cross C1-302-nbr-5279, 138/552 new, 13/23 frozen-full
+Cross C1-302-nbr-6292, 161/552 new, 13/23 frozen-full
+Cross C1-301-nbr-6292, 184/552 new, 17/23 frozen-full
+Cross L1-311, 207/552 new, 13/23 frozen-full
+Cross L0-0, 230/552 new, 23/23 frozen-full
+Cross C1-310-spread-r5, 253/552 new, 10/23 frozen-full
+Cross L1-305, 276/552 new, 5/23 frozen-full
+Cross C1-301-nbr-6056, 299/552 new, 17/23 frozen-full
+Cross C1-305-nbr-5279, 322/552 new, 5/23 frozen-full
+Cross C1-302-nbr-6056, 345/552 new, 13/23 frozen-full
+Cross C1-310-spread-r6, 368/552 new, 10/23 frozen-full
+Cross C1-313-spread-r5, 391/552 new, 16/23 frozen-full
+Cross L3-1014-crowding-replay-full-bid-copies, 414/552 new, 23/23 frozen-full
+Cross L3-1015-crowding-diversified-full-bid-copies, 437/552 new, 23/23 frozen-full
+Cross C1-305-nbr-6292, 460/552 new, 17/23 frozen-full
+Cross C1-311-spread-r5, 483/552 new, 13/23 frozen-full
+Cross C1-311-spread-r6, 506/552 new, 13/23 frozen-full
+Cross L3-1107-crowding-heavy-storage-full-bid-copies, 529/552 new, 23/23 frozen-full
+Cross C1-305-nbr-6056, 552/552 new, 13/23 frozen-full
+17:29:38 EST | P1 matrix ready | 552/552 checked, 207 unverified-cut

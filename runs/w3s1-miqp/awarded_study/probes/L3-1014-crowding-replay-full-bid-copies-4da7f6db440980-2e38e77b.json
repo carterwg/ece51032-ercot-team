@@ -1,0 +1,22 @@
+{
+  "signature": "347327b8b0435e401c9c1ebeb049d476c67280d29db89d72be5e987f272ca7a5",
+  "field": "L3-1014-crowding-replay-full-bid-copies",
+  "layout": [
+    [
+      "5358",
+      575
+    ],
+    [
+      "6197",
+      125
+    ],
+    [
+      "7076",
+      800
+    ]
+  ],
+  "column_count": 0,
+  "status": "full",
+  "bill_usd": 1726673548.6586773,
+  "runtime_s": 24.906996959005482
+}

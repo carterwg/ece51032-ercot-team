@@ -1,0 +1,13 @@
+{
+  "path": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/bids/610d7e82a3f317/team07_week3_sub1.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "team07",
+  "submission_id": null,
+  "row_count": 3,
+  "bus_count": 3,
+  "generator_count": 0,
+  "storage_count": 0,
+  "site_count": 3,
+  "horizon": 120
+}

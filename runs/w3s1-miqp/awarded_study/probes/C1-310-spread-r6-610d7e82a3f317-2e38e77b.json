@@ -1,0 +1,22 @@
+{
+  "signature": "7c8e09b632d879fa2eb13aac42699bf556df6ea7459db9df9a73cbaed2037efc",
+  "field": "C1-310-spread-r6",
+  "layout": [
+    [
+      "5358",
+      750
+    ],
+    [
+      "7209",
+      400
+    ],
+    [
+      "6197",
+      350
+    ]
+  ],
+  "column_count": 0,
+  "status": "full",
+  "bill_usd": 1721846312.6323345,
+  "runtime_s": 21.81348233402241
+}

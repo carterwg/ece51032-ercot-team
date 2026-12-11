@@ -1,0 +1,34 @@
+{
+  "status": "infeasible",
+  "proof": "representative day 5 is infeasible at full award",
+  "day": 5,
+  "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+  "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+  "layout": [
+    [
+      "1047",
+      200
+    ],
+    [
+      "1048",
+      500
+    ],
+    [
+      "1058",
+      350
+    ],
+    [
+      "1069",
+      325
+    ],
+    [
+      "3082",
+      50
+    ],
+    [
+      "3116",
+      75
+    ]
+  ],
+  "runtime_s": 9.464777624933049
+}

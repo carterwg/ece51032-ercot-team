@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 247, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 239, in main
+    c.full_run()
+    ~~~~~~~~~~^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 192, in full_run
+    raise RuntimeError(f"resolve validation or data issues before optimizing: {list(investigations)}")
+RuntimeError: resolve validation or data issues before optimizing: []

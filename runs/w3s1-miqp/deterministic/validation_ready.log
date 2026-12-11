@@ -1,0 +1,22 @@
+L1-301 A match +0.00000%
+L1-302 B match +0.00000%
+L1-305 A match +0.00000%
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+L1-310 B match -0.00000%
+L1-311 B match +0.00000%
+L1-313 B match +0.00000%
+C1-301-nbr-5279 B match -0.00000%
+C1-302-nbr-5279 B match +0.00000%
+C1-305-nbr-5279 A match -0.00000%
+C1-301-nbr-6292 B match -0.00000%
+C1-302-nbr-6292 B match -0.00000%
+C1-305-nbr-6292 B match +0.00000%
+C1-301-nbr-6056 B match +0.00000%
+C1-302-nbr-6056 B match -0.00000%
+C1-305-nbr-6056 B match -0.00000%
+C1-310-spread-r5 B match -0.00000%
+C1-311-spread-r5 B match +0.00000%
+C1-313-spread-r5 B match +0.00000%
+C1-310-spread-r6 B match +0.00000%
+C1-311-spread-r6 B match +0.00000%

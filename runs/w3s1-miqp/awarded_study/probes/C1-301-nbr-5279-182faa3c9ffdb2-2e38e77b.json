@@ -1,0 +1,22 @@
+{
+  "signature": "74c09e7dae611dbada3a51f9727d2d0c8ea3b2ae8a3c85f5afcd9fb1b7577d14",
+  "field": "C1-301-nbr-5279",
+  "layout": [
+    [
+      "1047",
+      800
+    ],
+    [
+      "5358",
+      575
+    ],
+    [
+      "6197",
+      125
+    ]
+  ],
+  "column_count": 0,
+  "status": "full",
+  "bill_usd": 1725392989.1445065,
+  "runtime_s": 32.11468870798126
+}

@@ -1,0 +1,1205 @@
+{
+  "L1-301": {
+    "our_bid": "A",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1719703708.4969497,
+    "course_rank": 1,
+    "class_award_mw": 10730.730363336055,
+    "equipment_reconciled_sites": 13,
+    "equipment_details": [
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0005",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0009",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0024",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0039",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/L1-301/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1719703708.4969497,
+    "replay_rank": 1,
+    "error_fraction": 0.0,
+    "numerical": "reference"
+  },
+  "L1-302": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1756095870.389362,
+    "course_rank": 2,
+    "class_award_mw": 11889.107215270587,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/L1-302/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1756095870.389362,
+    "replay_rank": 2,
+    "error_fraction": 0.0,
+    "numerical": "reference"
+  },
+  "L1-305": {
+    "our_bid": "A",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1737637113.5346355,
+    "course_rank": 1,
+    "class_award_mw": 13653.936860835705,
+    "equipment_reconciled_sites": 3,
+    "equipment_details": [
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/L1-305/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1737637113.5346355,
+    "replay_rank": 1,
+    "error_fraction": 0.0,
+    "numerical": "reference"
+  },
+  "L1-310": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1725747554.4766462,
+    "course_rank": 1,
+    "class_award_mw": 13934.673388973733,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/L1-310/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1725747554.4753654,
+    "replay_rank": 1,
+    "error_fraction": -7.421622030471353e-13,
+    "numerical": "warm"
+  },
+  "L1-311": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1719624332.5732155,
+    "course_rank": 1,
+    "class_award_mw": 13107.42883693946,
+    "equipment_reconciled_sites": 17,
+    "equipment_details": [
+      {
+        "team": "rival-05",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-05",
+        "site": "w3-s1-0015",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0006",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0007",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0015",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0031",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0036",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0041",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0042",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0048",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0050",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0055",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0058",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0061",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0066",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/L1-311/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1719624332.5751474,
+    "replay_rank": 1,
+    "error_fraction": 1.1234463887639293e-12,
+    "numerical": "warm"
+  },
+  "L1-313": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1728831614.6626692,
+    "course_rank": 1,
+    "class_award_mw": 11766.363390905062,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/L1-313/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1728831614.662897,
+    "replay_rank": 1,
+    "error_fraction": 1.3183942246773829e-13,
+    "numerical": "warm"
+  },
+  "C1-301-nbr-5279": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1728807880.4090502,
+    "course_rank": 2,
+    "class_award_mw": 11631.581552490201,
+    "equipment_reconciled_sites": 16,
+    "equipment_details": [
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0005",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0009",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0011",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0024",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0039",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0043",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-301-nbr-5279/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1728807880.4041562,
+    "replay_rank": 2,
+    "error_fraction": -2.8308629482067193e-12,
+    "numerical": "warm"
+  },
+  "C1-302-nbr-5279": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1749826869.913639,
+    "course_rank": 3,
+    "class_award_mw": 11879.384008598536,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/C1-302-nbr-5279/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1749826869.913681,
+    "replay_rank": 3,
+    "error_fraction": 2.3980469521505276e-14,
+    "numerical": "warm"
+  },
+  "C1-305-nbr-5279": {
+    "our_bid": "A",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1739744516.0996966,
+    "course_rank": 1,
+    "class_award_mw": 13677.805447786594,
+    "equipment_reconciled_sites": 3,
+    "equipment_details": [
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-305-nbr-5279/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1739744516.0976675,
+    "replay_rank": 1,
+    "error_fraction": -1.166366962479401e-12,
+    "numerical": "warm"
+  },
+  "C1-301-nbr-6292": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1729169383.7118921,
+    "course_rank": 2,
+    "class_award_mw": 11951.533388191245,
+    "equipment_reconciled_sites": 12,
+    "equipment_details": [
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0005",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0009",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0024",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0039",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-301-nbr-6292/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1729169383.7109258,
+    "replay_rank": 2,
+    "error_fraction": -5.58829291219764e-13,
+    "numerical": "warm"
+  },
+  "C1-302-nbr-6292": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1750085272.838397,
+    "course_rank": 3,
+    "class_award_mw": 11901.34915276253,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/C1-302-nbr-6292/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1750085272.8383875,
+    "replay_rank": 3,
+    "error_fraction": -5.449301992351045e-15,
+    "numerical": "warm"
+  },
+  "C1-305-nbr-6292": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1725640995.8871999,
+    "course_rank": 1,
+    "class_award_mw": 13477.96436987004,
+    "equipment_reconciled_sites": 3,
+    "equipment_details": [
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-305-nbr-6292/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1725640995.892516,
+    "replay_rank": 1,
+    "error_fraction": 3.080605450900537e-12,
+    "numerical": "warm"
+  },
+  "C1-301-nbr-6056": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1724427079.8573842,
+    "course_rank": 1,
+    "class_award_mw": 10322.796901857198,
+    "equipment_reconciled_sites": 22,
+    "equipment_details": [
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0005",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0007",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0009",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0006",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0011",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0017",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0024",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0027",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0039",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0043",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0053",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0054",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-301-nbr-6056/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1724427079.858557,
+    "replay_rank": 1,
+    "error_fraction": 6.800989176634705e-13,
+    "numerical": "warm"
+  },
+  "C1-302-nbr-6056": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1772709090.561291,
+    "course_rank": 2,
+    "class_award_mw": 11713.226547848913,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/C1-302-nbr-6056/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1772709090.5592182,
+    "replay_rank": 2,
+    "error_fraction": -1.1692900644248812e-12,
+    "numerical": "warm"
+  },
+  "C1-305-nbr-6056": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1725892149.7067068,
+    "course_rank": 1,
+    "class_award_mw": 12955.710337645043,
+    "equipment_reconciled_sites": 3,
+    "equipment_details": [
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-04",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-305-nbr-6056/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1725892149.7050345,
+    "replay_rank": 1,
+    "error_fraction": -9.689295557098048e-13,
+    "numerical": "warm"
+  },
+  "C1-310-spread-r5": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1726266217.667175,
+    "course_rank": 1,
+    "class_award_mw": 13777.15737624075,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/C1-310-spread-r5/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1726266217.6667147,
+    "replay_rank": 1,
+    "error_fraction": -2.6669483045741896e-13,
+    "numerical": "warm"
+  },
+  "C1-311-spread-r5": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1722138292.3160868,
+    "course_rank": 1,
+    "class_award_mw": 13087.973144148029,
+    "equipment_reconciled_sites": 17,
+    "equipment_details": [
+      {
+        "team": "rival-05",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-05",
+        "site": "w3-s1-0015",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0006",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0007",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0015",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0031",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0036",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0041",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0042",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0048",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0050",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0055",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0058",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0061",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0066",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-311-spread-r5/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1722138292.3161118,
+    "replay_rank": 1,
+    "error_fraction": 1.4536550820199317e-14,
+    "numerical": "warm"
+  },
+  "C1-313-spread-r5": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1725400534.5019364,
+    "course_rank": 1,
+    "class_award_mw": 12105.41281706236,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/C1-313-spread-r5/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1725400534.5019727,
+    "replay_rank": 1,
+    "error_fraction": 2.1003600786468187e-14,
+    "numerical": "warm"
+  },
+  "C1-310-spread-r6": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1721846312.6320453,
+    "course_rank": 1,
+    "class_award_mw": 13440.652055638113,
+    "equipment_reconciled_sites": 0,
+    "equipment_details": [],
+    "source": "rival_awards/fields_awarded/C1-310-spread-r6/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1721846312.6326714,
+    "replay_rank": 1,
+    "error_fraction": 3.6361386270511854e-13,
+    "numerical": "warm"
+  },
+  "C1-311-spread-r6": {
+    "our_bid": "B",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1722746927.213238,
+    "course_rank": 1,
+    "class_award_mw": 12463.871749662452,
+    "equipment_reconciled_sites": 16,
+    "equipment_details": [
+      {
+        "team": "rival-05",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-05",
+        "site": "w3-s1-0015",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0006",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0007",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0015",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0031",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0036",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0041",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0042",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0048",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0050",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0055",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0061",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0066",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/C1-311-spread-r6/awards.json",
+    "status": "match",
+    "replay_bill_usd": 1722746927.230377,
+    "replay_rank": 1,
+    "error_fraction": 9.94862199813606e-12,
+    "numerical": "warm"
+  }
+}

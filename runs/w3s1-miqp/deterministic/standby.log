@@ -1,0 +1,373 @@
+exact 610d7e82a3f317 L0-0 1731.582M rank=1
+exact 610d7e82a3f317 L3-1014-crowding-replay-full-bid-copies 1742.209M rank=1
+exact 610d7e82a3f317 L3-1015-crowding-diversified-full-bid-copies 1739.911M rank=1
+exact 610d7e82a3f317 L3-1107-crowding-heavy-storage-full-bid-copies 1735.104M rank=1
+exact 31935b99657475 L0-0 1751.867M rank=2
+exact 31935b99657475 L3-1014-crowding-replay-full-bid-copies 1760.346M rank=2
+exact 31935b99657475 L3-1015-crowding-diversified-full-bid-copies 1757.407M rank=2
+exact 31935b99657475 L3-1107-crowding-heavy-storage-full-bid-copies 1749.974M rank=2
+exact 1a5ec2d45ae45b L0-0 1682.206M rank=1
+exact 1f8525e0a20f40 L0-0 1710.310M rank=1
+exact b8a8208dd0b6e1 L0-0 1708.063M rank=1
+exact d8e778059bfdf4 L0-0 1914.847M rank=6
+exact 98455a1747d7bb L3-1014-crowding-replay-full-bid-copies 1666.201M rank=1
+exact c43a4a70548f0f L3-1014-crowding-replay-full-bid-copies 1699.040M rank=1
+exact 31654c7854025a L3-1014-crowding-replay-full-bid-copies 1763.321M rank=5
+exact d8e778059bfdf4 L3-1014-crowding-replay-full-bid-copies 1908.317M rank=8
+exact 62e79319332272 L3-1015-crowding-diversified-full-bid-copies 1695.213M rank=1
+exact f28409482eedff L3-1015-crowding-diversified-full-bid-copies 1695.670M rank=1
+exact f889bc49246a86 L3-1015-crowding-diversified-full-bid-copies 1686.761M rank=1
+exact 3a6ae9a5c6f1f5 L3-1015-crowding-diversified-full-bid-copies 1700.247M rank=1
+exact 4a9706c574c908 L3-1107-crowding-heavy-storage-full-bid-copies 1695.445M rank=1
+exact 1f8525e0a20f40 L3-1107-crowding-heavy-storage-full-bid-copies 1709.178M rank=1
+exact db221de64506ae L3-1107-crowding-heavy-storage-full-bid-copies 1698.712M rank=1
+exact a6dd0ed56be54d L3-1107-crowding-heavy-storage-full-bid-copies 1694.919M rank=1
+L0-0-K3-B i1 optimal d8e778059bfdf4 exact=1914846951.143453 improvement=-183264851.42126346 accepted=False
+L0-0-K3-rival09 i1 optimal 1f8525e0a20f40 exact=1710309558.1044075 improvement=41557322.24029684 accepted=True
+L0-0-K6-B i1 optimal b8a8208dd0b6e1 exact=1708063403.2905703 improvement=23518696.431619167 accepted=True
+L0-0-K6-rival09 i1 optimal 1a5ec2d45ae45b exact=1682205749.9898183 improvement=69661130.35488605 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K3-B i1 optimal d8e778059bfdf4 exact=1908317072.065333 improvement=-166108005.07581973 accepted=False
+L3-1014-crowding-replay-full-bid-copies-K3-rival09 i1 optimal 31654c7854025a exact=1763321250.2312799 improvement=-2975118.1134569645 accepted=False
+L3-1014-crowding-replay-full-bid-copies-K6-B i1 optimal c43a4a70548f0f exact=1699039790.6208746 improvement=43169276.368638515 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K6-rival09 i1 optimal 98455a1747d7bb exact=1666201438.953817 improvement=94144693.164006 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K3-B i1 optimal 3a6ae9a5c6f1f5 exact=1700247420.9877496 improvement=39663789.87986159 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K3-rival09 i1 optimal f889bc49246a86 exact=1686760702.586658 improvement=70646528.86620736 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-B i1 optimal f28409482eedff exact=1695670483.2490566 improvement=44240727.61855459 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-rival09 i1 optimal 62e79319332272 exact=1695213028.9794896 improvement=62194202.4733758 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-B i1 optimal a6dd0ed56be54d exact=1694919114.94229 improvement=40185276.18595266 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-rival09 i1 optimal 1f8525e0a20f40 exact=1709178499.5203989 improvement=40795416.84857178 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-B i1 optimal db221de64506ae exact=1698711649.9721026 improvement=36392741.15614009 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09 i1 optimal 4a9706c574c908 exact=1695444887.8307717 improvement=54529028.53819895 accepted=True
+exact cb86cd7ecd008c L0-0 1679.733M rank=1
+exact fa918d1a848d03 L0-0 not A1 rank=-
+exact c934f431448389 L0-0 1708.354M rank=1
+exact 1e0e486eba43bb L0-0 1719.684M rank=1
+exact 2ce968e0baa8d7 L3-1014-crowding-replay-full-bid-copies 1683.330M rank=1
+exact d3e03a50b75dcf L3-1014-crowding-replay-full-bid-copies not A1 rank=-
+exact 1e0e486eba43bb L3-1014-crowding-replay-full-bid-copies 1723.717M rank=1
+exact d0f2055a33dd48 L3-1015-crowding-diversified-full-bid-copies not A1 rank=-
+exact ae05376dd8677a L3-1015-crowding-diversified-full-bid-copies 1667.944M rank=1
+exact a10fa61692441f L3-1015-crowding-diversified-full-bid-copies 1702.106M rank=1
+exact 646c4d7fea27c2 L3-1015-crowding-diversified-full-bid-copies 1693.548M rank=1
+exact 302d674f2c6d25 L3-1107-crowding-heavy-storage-full-bid-copies 1698.410M rank=1
+exact c4bb2182398763 L3-1107-crowding-heavy-storage-full-bid-copies 1684.061M rank=1
+exact c98db6d004f7e2 L3-1107-crowding-heavy-storage-full-bid-copies not A1 rank=-
+exact 8d5cb8a5632c42 L3-1107-crowding-heavy-storage-full-bid-copies 1763.576M rank=2
+L0-0-K3-B i2 optimal 1e0e486eba43bb exact=1719683538.573824 improvement=11898561.148365498 accepted=True
+L0-0-K3-rival09 i2 optimal c934f431448389 exact=1708354184.7342823 improvement=1955373.3701252937 accepted=False
+L0-0-K6-B i2 optimal cb86cd7ecd008c exact=1679733217.4948485 improvement=28330185.79572177 accepted=True
+L0-0-K6-rival09 i2 optimal fa918d1a848d03 exact=None improvement=None accepted=False
+L3-1014-crowding-replay-full-bid-copies-K3-B i2 optimal 1e0e486eba43bb exact=1723716753.4043593 improvement=18492313.585153818 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K3-rival09 i2 infeasible_bounds None exact=None improvement=None accepted=False
+L3-1014-crowding-replay-full-bid-copies-K6-B i2 optimal 2ce968e0baa8d7 exact=1683330303.8538847 improvement=15709486.766989946 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K6-rival09 i2 optimal d3e03a50b75dcf exact=None improvement=None accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K3-B i2 optimal a10fa61692441f exact=1702105853.4695482 improvement=-1858432.4817986488 accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K3-rival09 i2 optimal 646c4d7fea27c2 exact=1693547797.6867058 improvement=-6787095.100047827 accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K6-B i2 optimal ae05376dd8677a exact=1667943881.731397 improvement=27726601.517659664 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-rival09 i2 optimal d0f2055a33dd48 exact=None improvement=None accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-B i2 optimal 302d674f2c6d25 exact=1698410441.5322225 improvement=-3491326.5899324417 accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-rival09 i2 optimal 8d5cb8a5632c42 exact=1763575982.4357123 improvement=-54397482.91531348 accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-B i2 optimal c4bb2182398763 exact=1684061194.8601136 improvement=14650455.111989021 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09 i2 optimal c98db6d004f7e2 exact=None improvement=None accepted=False
+exact bc24c8065e0724 L1-301 1719.704M rank=1
+exact 610d7e82a3f317 L1-302 1756.096M rank=2
+coef_job ((('5358', 850), ('6197', 200), ('6292', 450)), 'L1-301'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-302'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact bc24c8065e0724 L1-305 1737.637M rank=1
+exact 610d7e82a3f317 L1-310 1725.748M rank=1
+coef_job ((('5358', 850), ('6197', 200), ('6292', 450)), 'L1-305'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-310'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 L1-311 1719.624M rank=1
+exact 610d7e82a3f317 L1-313 1728.832M rank=1
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-311'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-313'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 C1-301-nbr-5279 1728.808M rank=2
+exact 610d7e82a3f317 C1-302-nbr-5279 1749.827M rank=3
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-301-nbr-5279'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-302-nbr-5279'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 C1-301-nbr-6292 1729.169M rank=2
+exact bc24c8065e0724 C1-305-nbr-5279 1739.745M rank=1
+coef_job ((('5358', 850), ('6197', 200), ('6292', 450)), 'C1-305-nbr-5279'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-301-nbr-6292'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 C1-302-nbr-6292 1750.085M rank=3
+exact 610d7e82a3f317 C1-305-nbr-6292 1725.641M rank=1
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-302-nbr-6292'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-305-nbr-6292'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 C1-301-nbr-6056 1724.427M rank=1
+exact 610d7e82a3f317 C1-302-nbr-6056 1772.709M rank=2
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-301-nbr-6056'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-302-nbr-6056'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 C1-305-nbr-6056 1725.892M rank=1
+exact 610d7e82a3f317 C1-310-spread-r5 1726.266M rank=1
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-305-nbr-6056'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-310-spread-r5'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 C1-311-spread-r5 1722.138M rank=1
+exact 610d7e82a3f317 C1-313-spread-r5 1725.401M rank=1
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-311-spread-r5'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-313-spread-r5'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 C1-310-spread-r6 1721.846M rank=1
+exact 610d7e82a3f317 C1-311-spread-r6 1722.747M rank=1
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-310-spread-r6'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-311-spread-r6'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+exact 610d7e82a3f317 C1-305-nbr-5279 not A1 rank=-
+exact 610d7e82a3f317 L1-301 not A1 rank=-
+exact_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-305'): DCOPFUnresolved: frozen Gurobi representative day status 9
+coef_job ((('5358', 850), ('6197', 200), ('6292', 450)), 'L1-301'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-302'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 850), ('6197', 200), ('6292', 450)), 'L1-305'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-310'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-311'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'L1-313'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-301-nbr-5279'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-302-nbr-5279'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 850), ('6197', 200), ('6292', 450)), 'C1-305-nbr-5279'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-301-nbr-6292'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-302-nbr-6292'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-305-nbr-6292'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-301-nbr-6056'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-302-nbr-6056'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-305-nbr-6056'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-310-spread-r5'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+coef_job ((('5358', 750), ('6197', 350), ('7209', 400)), 'C1-311-spread-r5'): AttributeError: 'AwardedDispatch' object has no attribute 'certificates'
+exact 610d7e82a3f317 L0-0 1731.582M rank=1
+exact 610d7e82a3f317 L3-1014-crowding-replay-full-bid-copies 1742.209M rank=1
+exact 610d7e82a3f317 L3-1015-crowding-diversified-full-bid-copies 1739.911M rank=1
+exact 610d7e82a3f317 L3-1107-crowding-heavy-storage-full-bid-copies 1735.104M rank=1
+exact 31935b99657475 L0-0 1751.867M rank=2
+exact 31935b99657475 L3-1014-crowding-replay-full-bid-copies 1760.346M rank=2
+exact 31935b99657475 L3-1015-crowding-diversified-full-bid-copies 1757.407M rank=2
+exact 31935b99657475 L3-1107-crowding-heavy-storage-full-bid-copies 1749.974M rank=2
+exact 1a5ec2d45ae45b L0-0 1682.206M rank=1
+exact 1f8525e0a20f40 L0-0 1710.310M rank=1
+exact b8a8208dd0b6e1 L0-0 1708.063M rank=1
+exact d8e778059bfdf4 L0-0 1914.847M rank=6
+exact 98455a1747d7bb L3-1014-crowding-replay-full-bid-copies 1666.201M rank=1
+exact c43a4a70548f0f L3-1014-crowding-replay-full-bid-copies 1699.040M rank=1
+exact 31654c7854025a L3-1014-crowding-replay-full-bid-copies 1763.321M rank=5
+exact d8e778059bfdf4 L3-1014-crowding-replay-full-bid-copies 1908.317M rank=8
+exact 62e79319332272 L3-1015-crowding-diversified-full-bid-copies 1695.213M rank=1
+exact f28409482eedff L3-1015-crowding-diversified-full-bid-copies 1695.670M rank=1
+exact f889bc49246a86 L3-1015-crowding-diversified-full-bid-copies 1686.761M rank=1
+exact 3a6ae9a5c6f1f5 L3-1015-crowding-diversified-full-bid-copies 1700.247M rank=1
+exact 4a9706c574c908 L3-1107-crowding-heavy-storage-full-bid-copies 1695.445M rank=1
+exact 1f8525e0a20f40 L3-1107-crowding-heavy-storage-full-bid-copies 1709.178M rank=1
+exact db221de64506ae L3-1107-crowding-heavy-storage-full-bid-copies 1698.712M rank=1
+exact a6dd0ed56be54d L3-1107-crowding-heavy-storage-full-bid-copies 1694.919M rank=1
+L0-0-K3-B i1 optimal d8e778059bfdf4 exact=1914846951.143453 improvement=-183264851.42126346 accepted=False
+L0-0-K3-rival09 i1 optimal 1f8525e0a20f40 exact=1710309558.1044075 improvement=41557322.24029684 accepted=True
+L0-0-K6-B i1 optimal b8a8208dd0b6e1 exact=1708063403.2905703 improvement=23518696.431619167 accepted=True
+L0-0-K6-rival09 i1 optimal 1a5ec2d45ae45b exact=1682205749.9898183 improvement=69661130.35488605 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K3-B i1 optimal d8e778059bfdf4 exact=1908317072.065333 improvement=-166108005.07581973 accepted=False
+L3-1014-crowding-replay-full-bid-copies-K3-rival09 i1 optimal 31654c7854025a exact=1763321250.2312799 improvement=-2975118.1134569645 accepted=False
+L3-1014-crowding-replay-full-bid-copies-K6-B i1 optimal c43a4a70548f0f exact=1699039790.6208746 improvement=43169276.368638515 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K6-rival09 i1 optimal 98455a1747d7bb exact=1666201438.953817 improvement=94144693.164006 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K3-B i1 optimal 3a6ae9a5c6f1f5 exact=1700247420.9877496 improvement=39663789.87986159 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K3-rival09 i1 optimal f889bc49246a86 exact=1686760702.586658 improvement=70646528.86620736 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-B i1 optimal f28409482eedff exact=1695670483.2490566 improvement=44240727.61855459 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-rival09 i1 optimal 62e79319332272 exact=1695213028.9794896 improvement=62194202.4733758 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-B i1 optimal a6dd0ed56be54d exact=1694919114.94229 improvement=40185276.18595266 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-rival09 i1 optimal 1f8525e0a20f40 exact=1709178499.5203989 improvement=40795416.84857178 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-B i1 optimal db221de64506ae exact=1698711649.9721026 improvement=36392741.15614009 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09 i1 optimal 4a9706c574c908 exact=1695444887.8307717 improvement=54529028.53819895 accepted=True
+exact cb86cd7ecd008c L0-0 1679.733M rank=1
+exact fa918d1a848d03 L0-0 not A1 rank=-
+exact c934f431448389 L0-0 1708.354M rank=1
+exact 1e0e486eba43bb L0-0 1719.684M rank=1
+exact 2ce968e0baa8d7 L3-1014-crowding-replay-full-bid-copies 1683.330M rank=1
+exact d3e03a50b75dcf L3-1014-crowding-replay-full-bid-copies not A1 rank=-
+exact 1e0e486eba43bb L3-1014-crowding-replay-full-bid-copies 1723.717M rank=1
+exact d0f2055a33dd48 L3-1015-crowding-diversified-full-bid-copies not A1 rank=-
+exact ae05376dd8677a L3-1015-crowding-diversified-full-bid-copies 1667.944M rank=1
+exact a10fa61692441f L3-1015-crowding-diversified-full-bid-copies 1702.106M rank=1
+exact 646c4d7fea27c2 L3-1015-crowding-diversified-full-bid-copies 1693.548M rank=1
+exact 302d674f2c6d25 L3-1107-crowding-heavy-storage-full-bid-copies 1698.410M rank=1
+exact c4bb2182398763 L3-1107-crowding-heavy-storage-full-bid-copies 1684.061M rank=1
+exact c98db6d004f7e2 L3-1107-crowding-heavy-storage-full-bid-copies not A1 rank=-
+exact 8d5cb8a5632c42 L3-1107-crowding-heavy-storage-full-bid-copies 1763.576M rank=2
+L0-0-K3-B i2 optimal 1e0e486eba43bb exact=1719683538.573824 improvement=11898561.148365498 accepted=True
+L0-0-K3-rival09 i2 optimal c934f431448389 exact=1708354184.7342823 improvement=1955373.3701252937 accepted=False
+L0-0-K6-B i2 optimal cb86cd7ecd008c exact=1679733217.4948485 improvement=28330185.79572177 accepted=True
+L0-0-K6-rival09 i2 optimal fa918d1a848d03 exact=None improvement=None accepted=False
+L3-1014-crowding-replay-full-bid-copies-K3-B i2 optimal 1e0e486eba43bb exact=1723716753.4043593 improvement=18492313.585153818 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K3-rival09 i2 infeasible_bounds None exact=None improvement=None accepted=False
+L3-1014-crowding-replay-full-bid-copies-K6-B i2 optimal 2ce968e0baa8d7 exact=1683330303.8538847 improvement=15709486.766989946 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K6-rival09 i2 optimal d3e03a50b75dcf exact=None improvement=None accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K3-B i2 optimal a10fa61692441f exact=1702105853.4695482 improvement=-1858432.4817986488 accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K3-rival09 i2 optimal 646c4d7fea27c2 exact=1693547797.6867058 improvement=-6787095.100047827 accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K6-B i2 optimal ae05376dd8677a exact=1667943881.731397 improvement=27726601.517659664 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-rival09 i2 optimal d0f2055a33dd48 exact=None improvement=None accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-B i2 optimal 302d674f2c6d25 exact=1698410441.5322225 improvement=-3491326.5899324417 accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-rival09 i2 optimal 8d5cb8a5632c42 exact=1763575982.4357123 improvement=-54397482.91531348 accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-B i2 optimal c4bb2182398763 exact=1684061194.8601136 improvement=14650455.111989021 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09 i2 optimal c98db6d004f7e2 exact=None improvement=None accepted=False
+exact bc24c8065e0724 L1-301 1719.704M rank=1
+exact 610d7e82a3f317 L1-302 1756.096M rank=2
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+exact 27f31bb5f31ce7 L1-301 not A1 rank=-
+exact 3b3b7a68f8fff1 L1-301 not A1 rank=-
+exact c6faeb56a91228 L1-302 not A1 rank=-
+exact 144aad98abfe1c L1-302 not A1 rank=-
+L1-301-K3-A i1 optimal 3b3b7a68f8fff1 exact=None improvement=None accepted=False
+L1-301-K6-A i1 optimal 27f31bb5f31ce7 exact=None improvement=None accepted=False
+L1-302-K3-B i1 optimal 144aad98abfe1c exact=None improvement=None accepted=False
+L1-302-K6-B i1 optimal c6faeb56a91228 exact=None improvement=None accepted=False
+exact bc24c8065e0724 L1-305 1737.637M rank=1
+exact 610d7e82a3f317 L1-310 1725.748M rank=1
+exact 927d69954a7b49 L1-305 not A1 rank=-
+exact a0af98d1dd9a43 L1-305 not A1 rank=-
+exact b49cd6ee542ca8 L1-310 not A1 rank=-
+exact 2d8a8eac9a03a4 L1-310 not A1 rank=-
+L1-305-K3-A i1 optimal a0af98d1dd9a43 exact=None improvement=None accepted=False
+L1-305-K6-A i1 optimal 927d69954a7b49 exact=None improvement=None accepted=False
+L1-310-K3-B i1 optimal 2d8a8eac9a03a4 exact=None improvement=None accepted=False
+L1-310-K6-B i1 optimal b49cd6ee542ca8 exact=None improvement=None accepted=False
+exact 610d7e82a3f317 L1-311 1719.624M rank=1
+exact 610d7e82a3f317 L1-313 1728.832M rank=1
+exact 610d7e82a3f317 L0-0 1731.582M rank=1
+exact 610d7e82a3f317 L3-1014-crowding-replay-full-bid-copies 1742.209M rank=1
+exact 610d7e82a3f317 L3-1015-crowding-diversified-full-bid-copies 1739.911M rank=1
+exact 610d7e82a3f317 L3-1107-crowding-heavy-storage-full-bid-copies 1735.104M rank=1
+exact 31935b99657475 L0-0 1751.867M rank=2
+exact 31935b99657475 L3-1014-crowding-replay-full-bid-copies 1760.346M rank=2
+exact 31935b99657475 L3-1015-crowding-diversified-full-bid-copies 1757.407M rank=2
+exact 31935b99657475 L3-1107-crowding-heavy-storage-full-bid-copies 1749.974M rank=2
+exact 1a5ec2d45ae45b L0-0 1682.206M rank=1
+exact 1f8525e0a20f40 L0-0 1710.310M rank=1
+exact b8a8208dd0b6e1 L0-0 1708.063M rank=1
+exact d8e778059bfdf4 L0-0 1914.847M rank=6
+exact 98455a1747d7bb L3-1014-crowding-replay-full-bid-copies 1666.201M rank=1
+exact c43a4a70548f0f L3-1014-crowding-replay-full-bid-copies 1699.040M rank=1
+exact 31654c7854025a L3-1014-crowding-replay-full-bid-copies 1763.321M rank=5
+exact d8e778059bfdf4 L3-1014-crowding-replay-full-bid-copies 1908.317M rank=8
+exact 62e79319332272 L3-1015-crowding-diversified-full-bid-copies 1695.213M rank=1
+exact f28409482eedff L3-1015-crowding-diversified-full-bid-copies 1695.670M rank=1
+exact f889bc49246a86 L3-1015-crowding-diversified-full-bid-copies 1686.761M rank=1
+exact 3a6ae9a5c6f1f5 L3-1015-crowding-diversified-full-bid-copies 1700.247M rank=1
+exact 4a9706c574c908 L3-1107-crowding-heavy-storage-full-bid-copies 1695.445M rank=1
+exact 1f8525e0a20f40 L3-1107-crowding-heavy-storage-full-bid-copies 1709.178M rank=1
+exact db221de64506ae L3-1107-crowding-heavy-storage-full-bid-copies 1698.712M rank=1
+exact a6dd0ed56be54d L3-1107-crowding-heavy-storage-full-bid-copies 1694.919M rank=1
+L0-0-K3-B i1 optimal d8e778059bfdf4 exact=1914846951.143453 improvement=-183264851.42126346 accepted=False
+L0-0-K3-rival09 i1 optimal 1f8525e0a20f40 exact=1710309558.1044075 improvement=41557322.24029684 accepted=True
+L0-0-K6-B i1 optimal b8a8208dd0b6e1 exact=1708063403.2905703 improvement=23518696.431619167 accepted=True
+L0-0-K6-rival09 i1 optimal 1a5ec2d45ae45b exact=1682205749.9898183 improvement=69661130.35488605 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K3-B i1 optimal d8e778059bfdf4 exact=1908317072.065333 improvement=-166108005.07581973 accepted=False
+L3-1014-crowding-replay-full-bid-copies-K3-rival09 i1 optimal 31654c7854025a exact=1763321250.2312799 improvement=-2975118.1134569645 accepted=False
+L3-1014-crowding-replay-full-bid-copies-K6-B i1 optimal c43a4a70548f0f exact=1699039790.6208746 improvement=43169276.368638515 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K6-rival09 i1 optimal 98455a1747d7bb exact=1666201438.953817 improvement=94144693.164006 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K3-B i1 optimal 3a6ae9a5c6f1f5 exact=1700247420.9877496 improvement=39663789.87986159 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K3-rival09 i1 optimal f889bc49246a86 exact=1686760702.586658 improvement=70646528.86620736 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-B i1 optimal f28409482eedff exact=1695670483.2490566 improvement=44240727.61855459 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-rival09 i1 optimal 62e79319332272 exact=1695213028.9794896 improvement=62194202.4733758 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-B i1 optimal a6dd0ed56be54d exact=1694919114.94229 improvement=40185276.18595266 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-rival09 i1 optimal 1f8525e0a20f40 exact=1709178499.5203989 improvement=40795416.84857178 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-B i1 optimal db221de64506ae exact=1698711649.9721026 improvement=36392741.15614009 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09 i1 optimal 4a9706c574c908 exact=1695444887.8307717 improvement=54529028.53819895 accepted=True
+exact cb86cd7ecd008c L0-0 1679.733M rank=1
+exact fa918d1a848d03 L0-0 not A1 rank=-
+exact c934f431448389 L0-0 1708.354M rank=1
+exact 1e0e486eba43bb L0-0 1719.684M rank=1
+exact 2ce968e0baa8d7 L3-1014-crowding-replay-full-bid-copies 1683.330M rank=1
+exact d3e03a50b75dcf L3-1014-crowding-replay-full-bid-copies not A1 rank=-
+exact 1e0e486eba43bb L3-1014-crowding-replay-full-bid-copies 1723.717M rank=1
+exact d0f2055a33dd48 L3-1015-crowding-diversified-full-bid-copies not A1 rank=-
+exact ae05376dd8677a L3-1015-crowding-diversified-full-bid-copies 1667.944M rank=1
+exact a10fa61692441f L3-1015-crowding-diversified-full-bid-copies 1702.106M rank=1
+exact 646c4d7fea27c2 L3-1015-crowding-diversified-full-bid-copies 1693.548M rank=1
+exact 302d674f2c6d25 L3-1107-crowding-heavy-storage-full-bid-copies 1698.410M rank=1
+exact c4bb2182398763 L3-1107-crowding-heavy-storage-full-bid-copies 1684.061M rank=1
+exact c98db6d004f7e2 L3-1107-crowding-heavy-storage-full-bid-copies not A1 rank=-
+exact 8d5cb8a5632c42 L3-1107-crowding-heavy-storage-full-bid-copies 1763.576M rank=2
+L0-0-K3-B i2 optimal 1e0e486eba43bb exact=1719683538.573824 improvement=11898561.148365498 accepted=True
+L0-0-K3-rival09 i2 optimal c934f431448389 exact=1708354184.7342823 improvement=1955373.3701252937 accepted=False
+L0-0-K6-B i2 optimal cb86cd7ecd008c exact=1679733217.4948485 improvement=28330185.79572177 accepted=True
+L0-0-K6-rival09 i2 optimal fa918d1a848d03 exact=None improvement=None accepted=False
+L3-1014-crowding-replay-full-bid-copies-K3-B i2 optimal 1e0e486eba43bb exact=1723716753.4043593 improvement=18492313.585153818 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K3-rival09 i2 infeasible_bounds None exact=None improvement=None accepted=False
+L3-1014-crowding-replay-full-bid-copies-K6-B i2 optimal 2ce968e0baa8d7 exact=1683330303.8538847 improvement=15709486.766989946 accepted=True
+L3-1014-crowding-replay-full-bid-copies-K6-rival09 i2 optimal d3e03a50b75dcf exact=None improvement=None accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K3-B i2 optimal a10fa61692441f exact=1702105853.4695482 improvement=-1858432.4817986488 accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K3-rival09 i2 optimal 646c4d7fea27c2 exact=1693547797.6867058 improvement=-6787095.100047827 accepted=False
+L3-1015-crowding-diversified-full-bid-copies-K6-B i2 optimal ae05376dd8677a exact=1667943881.731397 improvement=27726601.517659664 accepted=True
+L3-1015-crowding-diversified-full-bid-copies-K6-rival09 i2 optimal d0f2055a33dd48 exact=None improvement=None accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-B i2 optimal 302d674f2c6d25 exact=1698410441.5322225 improvement=-3491326.5899324417 accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K3-rival09 i2 optimal 8d5cb8a5632c42 exact=1763575982.4357123 improvement=-54397482.91531348 accepted=False
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-B i2 optimal c4bb2182398763 exact=1684061194.8601136 improvement=14650455.111989021 accepted=True
+L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09 i2 optimal c98db6d004f7e2 exact=None improvement=None accepted=False
+exact bc24c8065e0724 L1-301 1719.704M rank=1
+exact 610d7e82a3f317 L1-302 1756.096M rank=2
+exact 26b3bb74031bab L1-301 1716.695M rank=1
+exact 26b3bb74031bab L1-302 1723.345M rank=2
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+exact 0e73fe671f8525 L1-301 not A1 rank=-
+exact 80206d0b260000 L1-301 1694.983M rank=1
+exact 461f6a5ef0d9c5 L1-302 1652.681M rank=1
+exact 4033898b05d237 L1-302 1742.683M rank=2
+L1-301-K3-shared-26b3bb74031bab i1 optimal 80206d0b260000 exact=1694983073.1858895 improvement=21712218.14419651 accepted=True
+L1-301-K6-shared-26b3bb74031bab i1 optimal 0e73fe671f8525 exact=None improvement=None accepted=False
+L1-302-K3-shared-26b3bb74031bab i1 optimal 4033898b05d237 exact=1742683205.2698686 improvement=-19337733.65948534 accepted=False
+L1-302-K6-shared-26b3bb74031bab i1 optimal 461f6a5ef0d9c5 exact=1652681427.6871595 improvement=70664043.92322373 accepted=True
+exact db48e128d4d5fe L1-301 1714.087M rank=1
+exact 2a65db78d169bd L1-301 1697.712M rank=1
+exact dbc859093fb3c3 L1-302 1653.403M rank=1
+exact c32de1c32d0b02 L1-302 1707.696M rank=2
+L1-301-K3-shared-26b3bb74031bab i2 optimal 2a65db78d169bd exact=1697711779.6559186 improvement=-2728706.4700291157 accepted=False
+L1-301-K6-shared-26b3bb74031bab i2 optimal db48e128d4d5fe exact=1714087228.2950258 improvement=2608063.0350601673 accepted=True
+L1-302-K3-shared-26b3bb74031bab i2 optimal c32de1c32d0b02 exact=1707696351.3562284 improvement=15649120.25415492 accepted=True
+L1-302-K6-shared-26b3bb74031bab i2 optimal dbc859093fb3c3 exact=1653402964.7976992 improvement=-721537.1105396748 accepted=False
+exact bc24c8065e0724 L1-305 1737.637M rank=1
+exact 610d7e82a3f317 L1-310 1725.748M rank=1
+exact 26b3bb74031bab L1-305 1731.096M rank=1
+exact 26b3bb74031bab L1-310 1731.934M rank=1
+exact 7f208e4db3e6bd L1-305 not A1 rank=-
+exact 4e376b0c38b414 L1-305 not A1 rank=-
+exact 9ef09fc869ec9a L1-310 not A1 rank=-
+exact 1630e19e453863 L1-310 1677.531M rank=1
+L1-305-K3-shared-26b3bb74031bab i1 optimal 4e376b0c38b414 exact=None improvement=None accepted=False
+L1-305-K6-shared-26b3bb74031bab i1 optimal 7f208e4db3e6bd exact=None improvement=None accepted=False
+L1-310-K3-shared-26b3bb74031bab i1 optimal 1630e19e453863 exact=1677531426.0705683 improvement=54403055.452827215 accepted=True
+L1-310-K6-shared-26b3bb74031bab i1 optimal 9ef09fc869ec9a exact=None improvement=None accepted=False
+exact 4430de1df9ca17 L1-305 1727.347M rank=1
+exact f039ecc71c7fdd L1-305 1734.673M rank=1
+exact 22a1b029c70559 L1-310 1666.035M rank=1
+exact 00d6817276a48b L1-310 1671.093M rank=1
+L1-305-K3-shared-26b3bb74031bab i2 optimal f039ecc71c7fdd exact=1734672564.0089915 improvement=-3576271.171071768 accepted=False
+L1-305-K6-shared-26b3bb74031bab i2 optimal 4430de1df9ca17 exact=1727347019.8640275 improvement=3749272.973892212 accepted=True
+L1-310-K3-shared-26b3bb74031bab i2 optimal 00d6817276a48b exact=1671092612.7510202 improvement=6438813.31954813 accepted=True
+L1-310-K6-shared-26b3bb74031bab i2 optimal 22a1b029c70559 exact=1666035374.7196493 improvement=65899106.80374622 accepted=True
+exact 610d7e82a3f317 L1-311 1719.624M rank=1
+exact 610d7e82a3f317 L1-313 1728.832M rank=1
+exact 26b3bb74031bab L1-311 1726.984M rank=1
+exact 26b3bb74031bab L1-313 1720.965M rank=1
+exact 6a6b21f5225be7 L1-311 not A1 rank=-
+exact 7a140a57a41c81 L1-311 1725.910M rank=2
+exact 46b81a0b3908c0 L1-313 1795.353M rank=4
+exact e451e16a265618 L1-313 1912.287M rank=5
+L1-311-K3-shared-26b3bb74031bab i1 optimal 7a140a57a41c81 exact=1725910063.730906 improvement=1073759.09536314 accepted=False
+L1-311-K6-shared-26b3bb74031bab i1 optimal 6a6b21f5225be7 exact=None improvement=None accepted=False
+L1-313-K3-shared-26b3bb74031bab i1 optimal e451e16a265618 exact=1912287104.0827904 improvement=-191322382.54473424 accepted=False
+L1-313-K6-shared-26b3bb74031bab i1 optimal 46b81a0b3908c0 exact=1795353098.5518348 improvement=-74388377.01377869 accepted=False
+exact b43f6ed63e7b09 L1-311 1722.445M rank=2
+exact 27a31c134dbed1 L1-311 1737.980M rank=2
+exact d8d521a9f9d5ac L1-313 1713.035M rank=1
+exact fe1b87f3349f1e L1-313 1643.088M rank=1
+L1-311-K3-shared-26b3bb74031bab i2 optimal 27a31c134dbed1 exact=1737979600.619308 improvement=-10995777.793038845 accepted=False
+L1-311-K6-shared-26b3bb74031bab i2 optimal b43f6ed63e7b09 exact=1722445442.9597936 improvement=4538379.866475582 accepted=True
+L1-313-K3-shared-26b3bb74031bab i2 optimal fe1b87f3349f1e exact=1643087560.7671945 improvement=77877160.77086163 accepted=True
+L1-313-K6-shared-26b3bb74031bab i2 optimal d8d521a9f9d5ac exact=1713035326.2518828 improvement=7929395.286173344 accepted=True
+exact 610d7e82a3f317 C1-301-nbr-5279 1728.808M rank=2
+exact 610d7e82a3f317 C1-302-nbr-5279 1749.827M rank=3
+exact 26b3bb74031bab C1-301-nbr-5279 1721.989M rank=1
+exact 26b3bb74031bab C1-302-nbr-5279 1724.019M rank=2
+exact d9d88a26985caa C1-301-nbr-5279 1924.180M rank=4
+exact 11d264d93a984b C1-301-nbr-5279 1724.444M rank=1
+exact 472163f314a1fd C1-302-nbr-5279 1653.816M rank=1
+exact 709018957868ef C1-302-nbr-5279 1743.291M rank=3
+C1-301-nbr-5279-K3-shared-26b3bb74031bab i1 optimal 11d264d93a984b exact=1724443777.9268422 improvement=-2455153.0852632523 accepted=False
+C1-301-nbr-5279-K6-shared-26b3bb74031bab i1 optimal d9d88a26985caa exact=1924180234.3433962 improvement=-202191609.50181723 accepted=False
+C1-302-nbr-5279-K3-shared-26b3bb74031bab i1 optimal 709018957868ef exact=1743290678.849448 improvement=-19271246.10346985 accepted=False
+C1-302-nbr-5279-K6-shared-26b3bb74031bab i1 optimal 472163f314a1fd exact=1653815697.8623097 improvement=70203734.88366842 accepted=True

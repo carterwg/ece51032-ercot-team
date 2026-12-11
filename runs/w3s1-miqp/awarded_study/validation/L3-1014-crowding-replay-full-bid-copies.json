@@ -1,0 +1,17 @@
+{
+  "field": "L3-1014-crowding-replay-full-bid-copies",
+  "signature": "347327b8b0435e401c9c1ebeb049d476c67280d29db89d72be5e987f272ca7a5",
+  "source": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/exact/610d7e82a3f317/L3-1014-crowding-replay-full-bid-copies.json",
+  "control": "B",
+  "expected_usd": 1742209066.9895132,
+  "replay_usd": 1742209066.9798028,
+  "relative_error": -5.573562940082487e-12,
+  "control_status": "full",
+  "b_status": "full",
+  "b_replay_usd": 1742209066.9798028,
+  "b_cut": null,
+  "b_day": null,
+  "status": "validated",
+  "rival_award_mw": 13500,
+  "runtime_s": 29.321708249975927
+}

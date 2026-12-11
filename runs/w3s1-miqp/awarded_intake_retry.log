@@ -1,0 +1,28 @@
+C1-302-nbr-6056 validated control B relative error -1.4198522210873557e-12 B full
+C1-301-nbr-6056 validated control B relative error 4.804520713316852e-13 B full
+C1-301-nbr-5279 validated control B relative error -3.0181436947193476e-12 B full
+C1-302-nbr-5279 validated control B relative error -1.1363472489167841e-13 B full
+C1-302-nbr-6292 validated control B relative error 6.443799605955112e-14 B full
+C1-301-nbr-6292 validated control B relative error -5.719279299234101e-13 B full
+C1-305-nbr-6056 validated control B relative error -9.611935911931596e-13 B full
+C1-310-spread-r5 validated control B relative error -2.660042690113873e-13 B full
+C1-310-spread-r6 validated control B relative error 1.679602496044588e-13 B full
+C1-305-nbr-6292 validated control B relative error 3.2291299546327914e-12 B full
+C1-311-spread-r5 validated control B relative error -1.0549382595230362e-13 B full
+C1-311-spread-r6 validated control B relative error 9.946546081685402e-12 B full
+L0-0 validated control B relative error 8.205414591294779e-05 B full
+C1-313-spread-r5 validated control B relative error 8.194167938405023e-14 B full
+L1-302 validated control B relative error -4.1639513789321976e-13 B full
+L1-301 validated control A relative error -6.065470920458773e-13 B infeasible
+L1-310 validated control B relative error -9.25768600636421e-13 B full
+L3-1015-crowding-diversified-full-bid-copies validated control B relative error 0.00011293350557927281 B full
+L3-1014-crowding-replay-full-bid-copies validated control B relative error -5.573562940082487e-12 B full
+L1-311 validated control B relative error 1.0489936291975674e-12 B full
+L3-1107-crowding-heavy-storage-full-bid-copies validated control B relative error 0.00015949356127334497 B full
+L1-313 validated control B relative error 1.3032244166528523e-13 B full
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+C1-305-nbr-5279 validated control A relative error -1.0016421253392012e-12 B unresolved
+L1-305 validated control A relative error 1.940402584286244e-12 B unresolved

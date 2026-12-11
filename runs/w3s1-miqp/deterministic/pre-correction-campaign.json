@@ -1,0 +1,4105 @@
+{
+  "phase": "scenario iteration 2 coefficients",
+  "stopped": false,
+  "cutoff_et": "20:45",
+  "fields": {
+    "L0-0": {
+      "status": "full",
+      "bill_usd": 1731724183.2124603,
+      "field": "L0-0",
+      "field_sha256": "afc0c2554f63d577a8cf08d3401589c726b2cf6c0a64229a1a6721722589dcee",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 30.55002345808316
+    },
+    "L1-302": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "L1-302",
+      "field_sha256": "4d74ab2f1e92e85a6f4e3d4bd758ad3f8cd131ed25c0893da90f336ca8218f27",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 4.577703250106424
+    },
+    "L1-301": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "L1-301",
+      "field_sha256": "88496fcb42809d3d83cdf9af814bcd85e56a525742f052d47ddd0823ec7452b2",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 11.330268665915355
+    },
+    "L1-305": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "L1-305",
+      "field_sha256": "0972191c5b48e4972dccd885798850dd5eb21330b8d3518509e2745d65fb6553",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 17.78654145798646
+    },
+    "L1-310": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "L1-310",
+      "field_sha256": "a6da9beaa443c4db1ca324cb82e4134bcf3a5543218fe33b5ad10234208dbab4",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 9.949056458077393
+    },
+    "L1-311": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "L1-311",
+      "field_sha256": "63c697cb11393a419012ad91be9ce015c9d95f4cb000decf8e99b26cbfe67891",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 15.18005325004924
+    },
+    "L1-313": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "L1-313",
+      "field_sha256": "7de5bc6e5429334d90dbf3ed7b94bc125b1070e07f622ce91c2632cef7ecf453",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 12.150213874992914
+    },
+    "C1-301-nbr-5279": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-301-nbr-5279",
+      "field_sha256": "f4457357f41285a7b6e8f9e35a15d66fc2fb7a62fc9d6cd5563529ffd54eba68",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 13.47279500006698
+    },
+    "C1-302-nbr-5279": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-302-nbr-5279",
+      "field_sha256": "ed090a2203f3990ffcb1405c3b511a6a80fae003333a5d7b28ddb8b4f8ce3992",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 4.524148790980689
+    },
+    "C1-305-nbr-5279": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-305-nbr-5279",
+      "field_sha256": "add2848845282eae07b07c9e55bab740b8eb0f8502358ae0fa3cf56315394ec4",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 15.285811624955386
+    },
+    "C1-301-nbr-6292": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-301-nbr-6292",
+      "field_sha256": "958c7d6a5c535e3a8a11ed73deb750e2923cb4020c6f98730089fdd559c06398",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 13.22987166699022
+    },
+    "C1-302-nbr-6292": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-302-nbr-6292",
+      "field_sha256": "f2165e95aec9f31e9d5c9ec378aa449bbd68a9116ae3026d8791b2cec12a1e8e",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 4.2546308329328895
+    },
+    "C1-305-nbr-6292": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-305-nbr-6292",
+      "field_sha256": "5699812a2f0324b7124fb54a960ad2aa40e7f7bfb032f4f5111b3a850ef9e193",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 20.919142499915324
+    },
+    "C1-301-nbr-6056": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-301-nbr-6056",
+      "field_sha256": "64880a55489c7494146363d2082892e3e84c4a78897ada321cfeeffde46a27e0",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 13.001264749909751
+    },
+    "C1-302-nbr-6056": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-302-nbr-6056",
+      "field_sha256": "6bd0bae1f73e2c29f321ffb246839f49456d0904876322985bdbfe44898f3ebe",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 4.54926975001581
+    },
+    "C1-305-nbr-6056": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-305-nbr-6056",
+      "field_sha256": "cf8bc90b2c22abfea4b83960f040ff256027242250cc9f42d597d9d2a5bb7178",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 23.815687083057128
+    },
+    "C1-311-spread-r5": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-311-spread-r5",
+      "field_sha256": "0c4142539f092cb23e9a2e914a0e2926f6ee4e0b31c5d4d35f94b6987c2e7723",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 15.428990624961443
+    },
+    "C1-310-spread-r5": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-310-spread-r5",
+      "field_sha256": "30467cd96aadc12b4713ae2aefb2df09b13a2b8f2fa00f820ca43aee939c72bc",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 1.367286332999356
+    },
+    "C1-313-spread-r5": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-313-spread-r5",
+      "field_sha256": "0251503f9223a32cf74c43aa96fc713a0a44045764e4fec4485c7fa0424ee390",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 9.472606458934024
+    },
+    "C1-310-spread-r6": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-310-spread-r6",
+      "field_sha256": "1b0887e50c57b6c892d1c871cc022eba3c27da5dda675cf93a182cad672fcacc",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 9.038314292090945
+    },
+    "C1-311-spread-r6": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-311-spread-r6",
+      "field_sha256": "c2d6b53f68d38c205e2eb2b827004243c6b465cc4175a720447209c78a96ec91",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 15.60587349999696
+    },
+    "C1-313-spread-r6": {
+      "status": "infeasible",
+      "proof": "representative day 5 is infeasible at full award",
+      "day": 5,
+      "field": "C1-313-spread-r6",
+      "field_sha256": "860235fb9a8eadb98f07202d9644c8ba87cf5f6d44bf7ff42fb396d04b021ff2",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 13.635686167050153
+    },
+    "L3-1014-crowding-replay-full-bid-copies": {
+      "status": "full",
+      "bill_usd": 1742209066.9798028,
+      "field": "L3-1014-crowding-replay-full-bid-copies",
+      "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 24.840047999983653
+    },
+    "L3-1015-crowding-diversified-full-bid-copies": {
+      "status": "full",
+      "bill_usd": 1740107705.1400511,
+      "field": "L3-1015-crowding-diversified-full-bid-copies",
+      "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 24.687778291059658
+    },
+    "L3-1107-crowding-heavy-storage-full-bid-copies": {
+      "status": "full",
+      "bill_usd": 1735381129.1067648,
+      "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+      "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "7209",
+          400
+        ],
+        [
+          "6197",
+          350
+        ]
+      ],
+      "runtime_s": 30.30540591699537
+    }
+  },
+  "weights": {
+    "L0-0": 0.8333333333333334,
+    "L3-1014-crowding-replay-full-bid-copies": 0.05555555555555556,
+    "L3-1015-crowding-diversified-full-bid-copies": 0.05555555555555556,
+    "L3-1107-crowding-heavy-storage-full-bid-copies": 0.05555555555555556
+  },
+  "candidate_buses": [
+    "1017",
+    "1033",
+    "1047",
+    "1048",
+    "1058",
+    "1069",
+    "1072",
+    "1073",
+    "1079",
+    "1087",
+    "2010",
+    "2061",
+    "3018",
+    "3041",
+    "3042",
+    "3048",
+    "3082",
+    "3115",
+    "3116",
+    "5236",
+    "5358",
+    "6030",
+    "6038",
+    "6067",
+    "6102",
+    "6161",
+    "6197",
+    "6243",
+    "6254",
+    "6292",
+    "7018",
+    "7042",
+    "7076",
+    "7079",
+    "7080",
+    "7081",
+    "7082",
+    "7104",
+    "7107",
+    "7110",
+    "7111",
+    "7112",
+    "7113",
+    "7114",
+    "7130",
+    "7134",
+    "7135",
+    "7136",
+    "7137",
+    "7138",
+    "7186",
+    "7204",
+    "7208",
+    "7209",
+    "7210",
+    "7211",
+    "7212",
+    "7227",
+    "7263",
+    "7264",
+    "7266",
+    "7267",
+    "7268",
+    "7269",
+    "7270",
+    "7312",
+    "7320",
+    "7321",
+    "7323",
+    "7324",
+    "7325",
+    "7326",
+    "7351",
+    "7422",
+    "7423",
+    "7428",
+    "7429",
+    "8057",
+    "8067",
+    "8071"
+  ],
+  "hosting": {
+    "1017": 419.382857,
+    "1033": 1076.816774,
+    "1047": 1384.217176,
+    "1048": 676.19999,
+    "1058": 480.556867,
+    "1069": 453.919163,
+    "1072": 408.12999,
+    "1073": 408.12999,
+    "1079": 5737.033965,
+    "1087": 497.974328,
+    "2010": 433.501633,
+    "2061": 412.628593,
+    "3018": 1042.991841,
+    "3041": 2166.699968,
+    "3042": 802.506854,
+    "3048": 10015.45818,
+    "3082": 1487.523968,
+    "3115": 405.539974,
+    "3116": 465.233741,
+    "5236": 7372.05145,
+    "5358": 6882.44985,
+    "6030": 519.765047,
+    "6038": 5182.894654,
+    "6067": 1186.373952,
+    "6102": 1563.641247,
+    "6161": 3883.83189,
+    "6197": 4125.394975,
+    "6243": 803.99999,
+    "6254": 4795.328686,
+    "6292": 6557.494488,
+    "7018": 3689.173424,
+    "7042": 3304.619033,
+    "7076": 1978.662833,
+    "7079": 998.14999,
+    "7080": 999.94999,
+    "7081": 1005.34999,
+    "7082": 990.94999,
+    "7104": 778.107532,
+    "7107": 682.79999,
+    "7110": 778.107533,
+    "7111": 778.107533,
+    "7112": 778.107533,
+    "7113": 778.107533,
+    "7114": 778.107533,
+    "7130": 833.199182,
+    "7134": 833.199182,
+    "7135": 833.199182,
+    "7136": 833.199182,
+    "7137": 833.199182,
+    "7138": 833.199182,
+    "7186": 1301.066185,
+    "7204": 1991.062299,
+    "7208": 1903.49999,
+    "7209": 1898.99999,
+    "7210": 776.09999,
+    "7211": 768.89999,
+    "7212": 780.59999,
+    "7227": 839.81647,
+    "7263": 1144.464761,
+    "7264": 757.728666,
+    "7266": 1144.464761,
+    "7267": 489.33999,
+    "7268": 484.83999,
+    "7269": 486.63999,
+    "7270": 812.17999,
+    "7312": 814.403251,
+    "7320": 1498.728374,
+    "7321": 1100.466162,
+    "7323": 650.07999,
+    "7324": 643.77999,
+    "7325": 647.37999,
+    "7326": 635.67999,
+    "7351": 1230.02999,
+    "7422": 1673.267733,
+    "7423": 905.716224,
+    "7428": 1545.636855,
+    "7429": 1222.429003,
+    "8057": 4646.195508,
+    "8067": 4660.056629,
+    "8071": 2107.49999
+  },
+  "selection": {
+    "mandatory": [
+      "1033",
+      "1047",
+      "1079",
+      "3018",
+      "3041",
+      "3048",
+      "3082",
+      "5236",
+      "5358",
+      "6030",
+      "6038",
+      "6067",
+      "6102",
+      "6161",
+      "6197",
+      "6243",
+      "6254",
+      "6292",
+      "7018",
+      "7042",
+      "7076",
+      "7186",
+      "7209",
+      "7267",
+      "7351",
+      "8057",
+      "8067",
+      "8071"
+    ],
+    "price_300": [
+      "3042",
+      "2010",
+      "1017",
+      "1087",
+      "1058",
+      "1069",
+      "1048",
+      "1047",
+      "2061",
+      "7079",
+      "7080",
+      "7082",
+      "7081",
+      "7076",
+      "3116",
+      "3115",
+      "7211",
+      "7208",
+      "7212",
+      "7210",
+      "7209",
+      "7204",
+      "7422",
+      "7320",
+      "7323",
+      "7325",
+      "7326",
+      "7324",
+      "7263",
+      "7266",
+      "7267",
+      "7268",
+      "7269",
+      "7270",
+      "7428",
+      "7321",
+      "1072",
+      "1073",
+      "1074",
+      "1075"
+    ],
+    "price_500": [
+      "7081",
+      "7080",
+      "7082",
+      "7079",
+      "7076",
+      "1047",
+      "7208",
+      "7210",
+      "7209",
+      "7212",
+      "7211",
+      "7204",
+      "7422",
+      "7323",
+      "7320",
+      "7270",
+      "7263",
+      "7266",
+      "7428",
+      "7321",
+      "7429",
+      "7423",
+      "7264",
+      "7135",
+      "7138",
+      "7130",
+      "7134",
+      "7136",
+      "7137",
+      "7312",
+      "7227",
+      "7104",
+      "7110",
+      "7113",
+      "7107",
+      "7111",
+      "7112",
+      "7114",
+      "7115",
+      "1053"
+    ],
+    "below_minimum": [],
+    "cap_exclusions": [
+      "1074",
+      "7115",
+      "1075",
+      "1053"
+    ]
+  },
+  "best_s_before_robust": {},
+  "best_s_layout": {},
+  "scenario_winners": {
+    "L0-0/K3": {
+      "key": "1f8525e0a20f40",
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "7076",
+          575
+        ]
+      ],
+      "objective_usd": 1710309558.1044075,
+      "track": "L0-0-K3-rival09",
+      "model_mode": "scenario",
+      "k": 3
+    },
+    "L0-0/K6": {
+      "key": "1a5ec2d45ae45b",
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "3042",
+          75
+        ],
+        [
+          "3115",
+          75
+        ],
+        [
+          "7208",
+          375
+        ]
+      ],
+      "objective_usd": 1682205749.9898183,
+      "track": "L0-0-K6-rival09",
+      "model_mode": "scenario",
+      "k": 6
+    },
+    "L3-1014-crowding-replay-full-bid-copies/K3": {
+      "key": "610d7e82a3f317",
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "objective_usd": 1742209066.9895132,
+      "track": "L3-1014-crowding-replay-full-bid-copies-K3-B",
+      "model_mode": "scenario",
+      "k": 3
+    },
+    "L3-1014-crowding-replay-full-bid-copies/K6": {
+      "key": "98455a1747d7bb",
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1033",
+          100
+        ],
+        [
+          "1047",
+          200
+        ],
+        [
+          "3042",
+          275
+        ],
+        [
+          "3115",
+          50
+        ],
+        [
+          "7076",
+          575
+        ]
+      ],
+      "objective_usd": 1666201438.953817,
+      "track": "L3-1014-crowding-replay-full-bid-copies-K6-rival09",
+      "model_mode": "scenario",
+      "k": 6
+    },
+    "L3-1015-crowding-diversified-full-bid-copies/K3": {
+      "key": "f889bc49246a86",
+      "layout": [
+        [
+          "1047",
+          625
+        ],
+        [
+          "2010",
+          325
+        ],
+        [
+          "7076",
+          550
+        ]
+      ],
+      "objective_usd": 1686760702.586658,
+      "track": "L3-1015-crowding-diversified-full-bid-copies-K3-rival09",
+      "model_mode": "scenario",
+      "k": 3
+    },
+    "L3-1015-crowding-diversified-full-bid-copies/K6": {
+      "key": "62e79319332272",
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          325
+        ],
+        [
+          "2010",
+          325
+        ],
+        [
+          "3042",
+          50
+        ],
+        [
+          "3116",
+          50
+        ],
+        [
+          "7076",
+          450
+        ]
+      ],
+      "objective_usd": 1695213028.9794896,
+      "track": "L3-1015-crowding-diversified-full-bid-copies-K6-rival09",
+      "model_mode": "scenario",
+      "k": 6
+    },
+    "L3-1107-crowding-heavy-storage-full-bid-copies/K3": {
+      "key": "a6dd0ed56be54d",
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "5358",
+          300
+        ],
+        [
+          "7209",
+          900
+        ]
+      ],
+      "objective_usd": 1694919114.94229,
+      "track": "L3-1107-crowding-heavy-storage-full-bid-copies-K3-B",
+      "model_mode": "scenario",
+      "k": 3
+    },
+    "L3-1107-crowding-heavy-storage-full-bid-copies/K6": {
+      "key": "4a9706c574c908",
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "1048",
+          100
+        ],
+        [
+          "3115",
+          75
+        ],
+        [
+          "7076",
+          400
+        ]
+      ],
+      "objective_usd": 1695444887.8307717,
+      "track": "L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09",
+      "model_mode": "scenario",
+      "k": 6
+    }
+  },
+  "robust_winners": {},
+  "expected_study": {},
+  "extra": {},
+  "robust_gate_targets": {},
+  "gates": {},
+  "errors": [],
+  "trajectory": [
+    {
+      "track": "L0-0-K3-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L0-0"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "3042",
+          500
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7209",
+          750
+        ]
+      ],
+      "proposal_key": "d8e778059bfdf4",
+      "reference_objective_usd": 1731582099.7221894,
+      "proposal_objective_usd": 1914846951.143453,
+      "improvement_usd": -183264851.42126346,
+      "accepted": false,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.03691411018371582,
+        "min_eigenvalue": -0.0002710460043389865,
+        "negative_eigenvalues": 18,
+        "psd_correction_frobenius": 0.00027668386489150955,
+        "total_variables": 160,
+        "objective_million": 1656.7014502764769,
+        "bound_million": 1656.616613454693,
+        "mip_gap": 5.12082739891246e-05,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "3042",
+            "5358"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L0-0-K3-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L0-0"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "7076",
+          575
+        ]
+      ],
+      "proposal_key": "1f8525e0a20f40",
+      "reference_objective_usd": 1751866880.3447044,
+      "proposal_objective_usd": 1710309558.1044075,
+      "improvement_usd": 41557322.24029684,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.20313501358032227,
+        "min_eigenvalue": -0.00035024170610373467,
+        "negative_eigenvalues": 19,
+        "psd_correction_frobenius": 0.00035264043486239033,
+        "total_variables": 160,
+        "objective_million": 1644.3013030565032,
+        "bound_million": 1644.3013030565032,
+        "mip_gap": 0.0,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "1047"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L0-0-K6-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L0-0"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1048",
+          350
+        ],
+        [
+          "3042",
+          300
+        ],
+        [
+          "3115",
+          50
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7079",
+          250
+        ]
+      ],
+      "proposal_key": "b8a8208dd0b6e1",
+      "reference_objective_usd": 1731582099.7221894,
+      "proposal_objective_usd": 1708063403.2905703,
+      "improvement_usd": 23518696.431619167,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.03895998001098633,
+        "min_eigenvalue": -0.0002710460043389865,
+        "negative_eigenvalues": 18,
+        "psd_correction_frobenius": 0.00027668386489150955,
+        "total_variables": 160,
+        "objective_million": 1633.6160915188636,
+        "bound_million": 1633.4602399076082,
+        "mip_gap": 9.540283795230812e-05,
+        "active": {
+          "total_mw": 1500,
+          "sites": 6,
+          "site_cap_active": true,
+          "min_site": [
+            "3115"
+          ],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "5358"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L0-0-K6-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L0-0"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "3042",
+          75
+        ],
+        [
+          "3115",
+          75
+        ],
+        [
+          "7208",
+          375
+        ]
+      ],
+      "proposal_key": "1a5ec2d45ae45b",
+      "reference_objective_usd": 1751866880.3447044,
+      "proposal_objective_usd": 1682205749.9898183,
+      "improvement_usd": 69661130.35488605,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.2946600914001465,
+        "min_eigenvalue": -0.00035024170610373467,
+        "negative_eigenvalues": 19,
+        "psd_correction_frobenius": 0.00035264043486239033,
+        "total_variables": 160,
+        "objective_million": 1623.6200226912945,
+        "bound_million": 1623.457718174196,
+        "mip_gap": 9.996459444332134e-05,
+        "active": {
+          "total_mw": 1500,
+          "sites": 6,
+          "site_cap_active": true,
+          "min_site": [
+            "1033"
+          ],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "1047"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1014-crowding-replay-full-bid-copies-K3-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1014-crowding-replay-full-bid-copies"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "3042",
+          500
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7209",
+          750
+        ]
+      ],
+      "proposal_key": "d8e778059bfdf4",
+      "reference_objective_usd": 1742209066.9895132,
+      "proposal_objective_usd": 1908317072.065333,
+      "improvement_usd": -166108005.07581973,
+      "accepted": false,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.01649308204650879,
+        "min_eigenvalue": -0.00011479386528275834,
+        "negative_eigenvalues": 17,
+        "psd_correction_frobenius": 0.00012688851691420366,
+        "total_variables": 160,
+        "objective_million": 1654.7922720781544,
+        "bound_million": 1654.7922720781544,
+        "mip_gap": 0.0,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "3042",
+            "5358"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1014-crowding-replay-full-bid-copies-K3-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1014-crowding-replay-full-bid-copies"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "3042",
+          450
+        ],
+        [
+          "7076",
+          575
+        ],
+        [
+          "7208",
+          475
+        ]
+      ],
+      "proposal_key": "31654c7854025a",
+      "reference_objective_usd": 1760346132.117823,
+      "proposal_objective_usd": 1763321250.2312799,
+      "improvement_usd": -2975118.1134569645,
+      "accepted": false,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.21816802024841309,
+        "min_eigenvalue": -0.0003207355371392376,
+        "negative_eigenvalues": 18,
+        "psd_correction_frobenius": 0.000345798549703793,
+        "total_variables": 160,
+        "objective_million": 1642.6272704911464,
+        "bound_million": 1642.6272704911464,
+        "mip_gap": 0.0,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [],
+          "hosting_continuous_cap": [],
+          "trust_bound": []
+        }
+      }
+    },
+    {
+      "track": "L3-1014-crowding-replay-full-bid-copies-K6-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1014-crowding-replay-full-bid-copies"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "2010",
+          275
+        ],
+        [
+          "3042",
+          175
+        ],
+        [
+          "3115",
+          100
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7076",
+          400
+        ]
+      ],
+      "proposal_key": "c43a4a70548f0f",
+      "reference_objective_usd": 1742209066.9895132,
+      "proposal_objective_usd": 1699039790.6208746,
+      "improvement_usd": 43169276.368638515,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.0034830570220947266,
+        "min_eigenvalue": -0.00011479386528275834,
+        "negative_eigenvalues": 17,
+        "psd_correction_frobenius": 0.00012688851691420366,
+        "total_variables": 160,
+        "objective_million": 1626.982563958109,
+        "bound_million": 1626.9391717659794,
+        "mip_gap": 2.6670348589412402e-05,
+        "active": {
+          "total_mw": 1500,
+          "sites": 6,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "5358"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1014-crowding-replay-full-bid-copies-K6-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1014-crowding-replay-full-bid-copies"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1033",
+          100
+        ],
+        [
+          "1047",
+          200
+        ],
+        [
+          "3042",
+          275
+        ],
+        [
+          "3115",
+          50
+        ],
+        [
+          "7076",
+          575
+        ]
+      ],
+      "proposal_key": "98455a1747d7bb",
+      "reference_objective_usd": 1760346132.117823,
+      "proposal_objective_usd": 1666201438.953817,
+      "improvement_usd": 94144693.164006,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.07541704177856445,
+        "min_eigenvalue": -0.0003207355371392376,
+        "negative_eigenvalues": 18,
+        "psd_correction_frobenius": 0.000345798549703793,
+        "total_variables": 160,
+        "objective_million": 1626.3536815046054,
+        "bound_million": 1626.2900151850095,
+        "mip_gap": 3.914666306599138e-05,
+        "active": {
+          "total_mw": 1500,
+          "sites": 6,
+          "site_cap_active": true,
+          "min_site": [
+            "3115"
+          ],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": []
+        }
+      }
+    },
+    {
+      "track": "L3-1015-crowding-diversified-full-bid-copies-K3-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1015-crowding-diversified-full-bid-copies"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "3115",
+          200
+        ],
+        [
+          "5358",
+          400
+        ],
+        [
+          "7209",
+          900
+        ]
+      ],
+      "proposal_key": "3a6ae9a5c6f1f5",
+      "reference_objective_usd": 1739911210.8676112,
+      "proposal_objective_usd": 1700247420.9877496,
+      "improvement_usd": 39663789.87986159,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.03217196464538574,
+        "min_eigenvalue": -0.0002280041856838011,
+        "negative_eigenvalues": 20,
+        "psd_correction_frobenius": 0.0002441661877579763,
+        "total_variables": 160,
+        "objective_million": 1664.831156294335,
+        "bound_million": 1664.7491851005586,
+        "mip_gap": 4.923694121557738e-05,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "7209"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1015-crowding-diversified-full-bid-copies-K3-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1015-crowding-diversified-full-bid-copies"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "1047",
+          625
+        ],
+        [
+          "2010",
+          325
+        ],
+        [
+          "7076",
+          550
+        ]
+      ],
+      "proposal_key": "f889bc49246a86",
+      "reference_objective_usd": 1757407231.4528654,
+      "proposal_objective_usd": 1686760702.586658,
+      "improvement_usd": 70646528.86620736,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.10293006896972656,
+        "min_eigenvalue": -0.00024380654740353816,
+        "negative_eigenvalues": 20,
+        "psd_correction_frobenius": 0.0002610337661483994,
+        "total_variables": 160,
+        "objective_million": 1644.6592838233141,
+        "bound_million": 1644.6592838233141,
+        "mip_gap": 0.0,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "2010"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "1047"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1015-crowding-diversified-full-bid-copies-K6-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1015-crowding-diversified-full-bid-copies"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          500
+        ],
+        [
+          "3115",
+          150
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7076",
+          200
+        ],
+        [
+          "7210",
+          100
+        ]
+      ],
+      "proposal_key": "f28409482eedff",
+      "reference_objective_usd": 1739911210.8676112,
+      "proposal_objective_usd": 1695670483.2490566,
+      "improvement_usd": 44240727.61855459,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.0040378570556640625,
+        "min_eigenvalue": -0.0002280041856838011,
+        "negative_eigenvalues": 20,
+        "psd_correction_frobenius": 0.0002441661877579763,
+        "total_variables": 160,
+        "objective_million": 1631.8003588010822,
+        "bound_million": 1631.7649433519666,
+        "mip_gap": 2.170329778675257e-05,
+        "active": {
+          "total_mw": 1500,
+          "sites": 6,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "1047",
+            "5358"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1015-crowding-diversified-full-bid-copies-K6-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1015-crowding-diversified-full-bid-copies"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          325
+        ],
+        [
+          "2010",
+          325
+        ],
+        [
+          "3042",
+          50
+        ],
+        [
+          "3116",
+          50
+        ],
+        [
+          "7076",
+          450
+        ]
+      ],
+      "proposal_key": "62e79319332272",
+      "reference_objective_usd": 1757407231.4528654,
+      "proposal_objective_usd": 1695213028.9794896,
+      "improvement_usd": 62194202.4733758,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.011256933212280273,
+        "min_eigenvalue": -0.00024380654740353816,
+        "negative_eigenvalues": 20,
+        "psd_correction_frobenius": 0.0002610337661483994,
+        "total_variables": 160,
+        "objective_million": 1623.9640810825379,
+        "bound_million": 1623.9527546029137,
+        "mip_gap": 6.97458752694873e-06,
+        "active": {
+          "total_mw": 1500,
+          "sites": 6,
+          "site_cap_active": true,
+          "min_site": [
+            "3042",
+            "3116"
+          ],
+          "hosting_grid_cap": [
+            "1017",
+            "2010"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": []
+        }
+      }
+    },
+    {
+      "track": "L3-1107-crowding-heavy-storage-full-bid-copies-K3-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1107-crowding-heavy-storage-full-bid-copies"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "5358",
+          300
+        ],
+        [
+          "7209",
+          900
+        ]
+      ],
+      "proposal_key": "a6dd0ed56be54d",
+      "reference_objective_usd": 1735104391.1282427,
+      "proposal_objective_usd": 1694919114.94229,
+      "improvement_usd": 40185276.18595266,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.0358428955078125,
+        "min_eigenvalue": -8.167946940592146e-05,
+        "negative_eigenvalues": 18,
+        "psd_correction_frobenius": 8.843241562874901e-05,
+        "total_variables": 160,
+        "objective_million": 1680.7846802902952,
+        "bound_million": 1680.7846802902952,
+        "mip_gap": 0.0,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "7209"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1107-crowding-heavy-storage-full-bid-copies-K3-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1107-crowding-heavy-storage-full-bid-copies"
+      ],
+      "k": 3,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "7076",
+          575
+        ]
+      ],
+      "proposal_key": "1f8525e0a20f40",
+      "reference_objective_usd": 1749973916.3689706,
+      "proposal_objective_usd": 1709178499.5203989,
+      "improvement_usd": 40795416.84857178,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.01409292221069336,
+        "min_eigenvalue": -9.018307583617455e-05,
+        "negative_eigenvalues": 20,
+        "psd_correction_frobenius": 0.00010604710077589807,
+        "total_variables": 160,
+        "objective_million": 1639.9860143160126,
+        "bound_million": 1639.9860143160126,
+        "mip_gap": 0.0,
+        "active": {
+          "total_mw": 1500,
+          "sites": 3,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "1047"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1107-crowding-heavy-storage-full-bid-copies-K6-B",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1107-crowding-heavy-storage-full-bid-copies"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "reference_key": "610d7e82a3f317",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1048",
+          500
+        ],
+        [
+          "3115",
+          100
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7082",
+          250
+        ],
+        [
+          "7422",
+          100
+        ]
+      ],
+      "proposal_key": "db221de64506ae",
+      "reference_objective_usd": 1735104391.1282427,
+      "proposal_objective_usd": 1698711649.9721026,
+      "improvement_usd": 36392741.15614009,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.001157999038696289,
+        "min_eigenvalue": -8.167946940592146e-05,
+        "negative_eigenvalues": 18,
+        "psd_correction_frobenius": 8.843241562874901e-05,
+        "total_variables": 160,
+        "objective_million": 1646.9245649369977,
+        "bound_million": 1646.92263320887,
+        "mip_gap": 1.1729305451843472e-06,
+        "active": {
+          "total_mw": 1500,
+          "sites": 6,
+          "site_cap_active": true,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "1017",
+            "1048"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "1048",
+            "5358"
+          ]
+        }
+      }
+    },
+    {
+      "track": "L3-1107-crowding-heavy-storage-full-bid-copies-K6-rival09",
+      "mode": "scenario",
+      "scenarios": [
+        "L3-1107-crowding-heavy-storage-full-bid-copies"
+      ],
+      "k": 6,
+      "iteration": 1,
+      "radius": 500,
+      "reference": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "reference_key": "31935b99657475",
+      "proposal": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "1048",
+          100
+        ],
+        [
+          "3115",
+          75
+        ],
+        [
+          "7076",
+          400
+        ]
+      ],
+      "proposal_key": "4a9706c574c908",
+      "reference_objective_usd": 1749973916.3689706,
+      "proposal_objective_usd": 1695444887.8307717,
+      "improvement_usd": 54529028.53819895,
+      "accepted": true,
+      "solver": {
+        "status": "optimal",
+        "runtime_s": 0.0018050670623779297,
+        "min_eigenvalue": -9.018307583617455e-05,
+        "negative_eigenvalues": 20,
+        "psd_correction_frobenius": 0.00010604710077589807,
+        "total_variables": 160,
+        "objective_million": 1629.0152983144174,
+        "bound_million": 1629.0128051161487,
+        "mip_gap": 1.530494078997569e-06,
+        "active": {
+          "total_mw": 1500,
+          "sites": 5,
+          "site_cap_active": false,
+          "min_site": [],
+          "hosting_grid_cap": [
+            "1017"
+          ],
+          "hosting_continuous_cap": [],
+          "trust_bound": [
+            "1047"
+          ]
+        }
+      }
+    }
+  ],
+  "exact": {
+    "610d7e82a3f317": {
+      "layout": [
+        [
+          "5358",
+          750
+        ],
+        [
+          "6197",
+          350
+        ],
+        [
+          "7209",
+          400
+        ]
+      ],
+      "cases": {
+        "L3-1014-crowding-replay-full-bid-copies": {
+          "field": "L3-1014-crowding-replay-full-bid-copies",
+          "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+          "layout": [
+            [
+              "5358",
+              750
+            ],
+            [
+              "7209",
+              400
+            ],
+            [
+              "6197",
+              350
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1742209066.9895132,
+          "score_usd": 53047652380.850174,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53033409999.68416,
+          "margin_to_rival_usd": 14242381.166015625,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 14.47725283401087,
+          "cache": "exact/610d7e82a3f317/L3-1014-crowding-replay-full-bid-copies.json"
+        },
+        "L3-1015-crowding-diversified-full-bid-copies": {
+          "field": "L3-1015-crowding-diversified-full-bid-copies",
+          "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+          "layout": [
+            [
+              "5358",
+              750
+            ],
+            [
+              "7209",
+              400
+            ],
+            [
+              "6197",
+              350
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1739911210.8676112,
+          "score_usd": 53049950236.97208,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53040221725.56915,
+          "margin_to_rival_usd": 9728511.402923584,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 12.666513375006616,
+          "cache": "exact/610d7e82a3f317/L3-1015-crowding-diversified-full-bid-copies.json"
+        },
+        "L0-0": {
+          "field": "L0-0",
+          "field_sha256": "afc0c2554f63d577a8cf08d3401589c726b2cf6c0a64229a1a6721722589dcee",
+          "layout": [
+            [
+              "5358",
+              750
+            ],
+            [
+              "7209",
+              400
+            ],
+            [
+              "6197",
+              350
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1731582099.7221894,
+          "score_usd": 53058279348.11751,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53040963245.77687,
+          "margin_to_rival_usd": 17316102.340637207,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 21.23680545797106,
+          "cache": "exact/610d7e82a3f317/L0-0.json"
+        },
+        "L3-1107-crowding-heavy-storage-full-bid-copies": {
+          "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+          "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+          "layout": [
+            [
+              "5358",
+              750
+            ],
+            [
+              "7209",
+              400
+            ],
+            [
+              "6197",
+              350
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1735104391.1282427,
+          "score_usd": 53054757056.71144,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53045408834.63974,
+          "margin_to_rival_usd": 9348222.07170105,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 21.8589336250443,
+          "cache": "exact/610d7e82a3f317/L3-1107-crowding-heavy-storage-full-bid-copies.json"
+        }
+      }
+    },
+    "31935b99657475": {
+      "layout": [
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          125
+        ],
+        [
+          "3018",
+          50
+        ],
+        [
+          "3041",
+          275
+        ],
+        [
+          "3082",
+          50
+        ],
+        [
+          "6102",
+          50
+        ],
+        [
+          "6197",
+          100
+        ],
+        [
+          "6254",
+          100
+        ],
+        [
+          "7018",
+          100
+        ],
+        [
+          "7042",
+          100
+        ],
+        [
+          "7076",
+          100
+        ],
+        [
+          "7186",
+          50
+        ],
+        [
+          "8057",
+          100
+        ],
+        [
+          "8067",
+          100
+        ],
+        [
+          "8071",
+          150
+        ]
+      ],
+      "cases": {
+        "L0-0": {
+          "field": "L0-0",
+          "field_sha256": "afc0c2554f63d577a8cf08d3401589c726b2cf6c0a64229a1a6721722589dcee",
+          "layout": [
+            [
+              "1033",
+              50
+            ],
+            [
+              "1047",
+              125
+            ],
+            [
+              "3018",
+              50
+            ],
+            [
+              "3041",
+              275
+            ],
+            [
+              "3082",
+              50
+            ],
+            [
+              "6102",
+              50
+            ],
+            [
+              "6197",
+              100
+            ],
+            [
+              "6254",
+              100
+            ],
+            [
+              "7018",
+              100
+            ],
+            [
+              "7042",
+              100
+            ],
+            [
+              "7076",
+              100
+            ],
+            [
+              "7186",
+              50
+            ],
+            [
+              "8057",
+              100
+            ],
+            [
+              "8067",
+              100
+            ],
+            [
+              "8071",
+              150
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1751866880.3447044,
+          "score_usd": 53037994567.49498,
+          "rank": 2,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53037994567.49498,
+          "margin_to_rival_usd": 0.0,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 27.105130042065866,
+          "cache": "exact/31935b99657475/L0-0.json"
+        },
+        "L3-1107-crowding-heavy-storage-full-bid-copies": {
+          "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+          "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+          "layout": [
+            [
+              "1033",
+              50
+            ],
+            [
+              "1047",
+              125
+            ],
+            [
+              "3018",
+              50
+            ],
+            [
+              "3041",
+              275
+            ],
+            [
+              "3082",
+              50
+            ],
+            [
+              "6102",
+              50
+            ],
+            [
+              "6197",
+              100
+            ],
+            [
+              "6254",
+              100
+            ],
+            [
+              "7018",
+              100
+            ],
+            [
+              "7042",
+              100
+            ],
+            [
+              "7076",
+              100
+            ],
+            [
+              "7186",
+              50
+            ],
+            [
+              "8057",
+              100
+            ],
+            [
+              "8067",
+              100
+            ],
+            [
+              "8071",
+              150
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1749973916.3689706,
+          "score_usd": 53039887531.47072,
+          "rank": 2,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53039887531.47072,
+          "margin_to_rival_usd": 0.0,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 31.271199584007263,
+          "cache": "exact/31935b99657475/L3-1107-crowding-heavy-storage-full-bid-copies.json"
+        },
+        "L3-1014-crowding-replay-full-bid-copies": {
+          "field": "L3-1014-crowding-replay-full-bid-copies",
+          "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+          "layout": [
+            [
+              "1033",
+              50
+            ],
+            [
+              "1047",
+              125
+            ],
+            [
+              "3018",
+              50
+            ],
+            [
+              "3041",
+              275
+            ],
+            [
+              "3082",
+              50
+            ],
+            [
+              "6102",
+              50
+            ],
+            [
+              "6197",
+              100
+            ],
+            [
+              "6254",
+              100
+            ],
+            [
+              "7018",
+              100
+            ],
+            [
+              "7042",
+              100
+            ],
+            [
+              "7076",
+              100
+            ],
+            [
+              "7186",
+              50
+            ],
+            [
+              "8057",
+              100
+            ],
+            [
+              "8067",
+              100
+            ],
+            [
+              "8071",
+              150
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1760346132.117823,
+          "score_usd": 53029515315.72186,
+          "rank": 2,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53029515315.72186,
+          "margin_to_rival_usd": 0.0,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 13.704485249938443,
+          "cache": "exact/31935b99657475/L3-1014-crowding-replay-full-bid-copies.json"
+        },
+        "L3-1015-crowding-diversified-full-bid-copies": {
+          "field": "L3-1015-crowding-diversified-full-bid-copies",
+          "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+          "layout": [
+            [
+              "1033",
+              50
+            ],
+            [
+              "1047",
+              125
+            ],
+            [
+              "3018",
+              50
+            ],
+            [
+              "3041",
+              275
+            ],
+            [
+              "3082",
+              50
+            ],
+            [
+              "6102",
+              50
+            ],
+            [
+              "6197",
+              100
+            ],
+            [
+              "6254",
+              100
+            ],
+            [
+              "7018",
+              100
+            ],
+            [
+              "7042",
+              100
+            ],
+            [
+              "7076",
+              100
+            ],
+            [
+              "7186",
+              50
+            ],
+            [
+              "8057",
+              100
+            ],
+            [
+              "8067",
+              100
+            ],
+            [
+              "8071",
+              150
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1757407231.4528654,
+          "score_usd": 53032454216.386826,
+          "rank": 2,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53032454216.386826,
+          "margin_to_rival_usd": 0.0,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 10.42217866703868,
+          "cache": "exact/31935b99657475/L3-1015-crowding-diversified-full-bid-copies.json"
+        }
+      }
+    },
+    "d8e778059bfdf4": {
+      "layout": [
+        [
+          "3042",
+          500
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7209",
+          750
+        ]
+      ],
+      "cases": {
+        "L0-0": {
+          "field": "L0-0",
+          "field_sha256": "afc0c2554f63d577a8cf08d3401589c726b2cf6c0a64229a1a6721722589dcee",
+          "layout": [
+            [
+              "3042",
+              500
+            ],
+            [
+              "5358",
+              250
+            ],
+            [
+              "7209",
+              750
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1914846951.143453,
+          "score_usd": 52875014496.69624,
+          "rank": 6,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53042943200.80374,
+          "margin_to_rival_usd": -167928704.10749817,
+          "gap_to_top_usd": 167928704.10749817,
+          "runtime_s": 6.4305402089376,
+          "cache": "exact/d8e778059bfdf4/L0-0.json"
+        },
+        "L3-1014-crowding-replay-full-bid-copies": {
+          "field": "L3-1014-crowding-replay-full-bid-copies",
+          "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+          "layout": [
+            [
+              "3042",
+              500
+            ],
+            [
+              "5358",
+              250
+            ],
+            [
+              "7209",
+              750
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1908317072.065333,
+          "score_usd": 52881544375.77435,
+          "rank": 8,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53042766734.08452,
+          "margin_to_rival_usd": -161222358.3101654,
+          "gap_to_top_usd": 161222358.3101654,
+          "runtime_s": 4.75096375006251,
+          "cache": "exact/d8e778059bfdf4/L3-1014-crowding-replay-full-bid-copies.json"
+        }
+      }
+    },
+    "1f8525e0a20f40": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "7076",
+          575
+        ]
+      ],
+      "cases": {
+        "L0-0": {
+          "field": "L0-0",
+          "field_sha256": "afc0c2554f63d577a8cf08d3401589c726b2cf6c0a64229a1a6721722589dcee",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1047",
+              625
+            ],
+            [
+              "7076",
+              575
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1710309558.1044075,
+          "score_usd": 53079551889.73529,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53039718496.23842,
+          "margin_to_rival_usd": 39833393.49687195,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 7.133454917115159,
+          "cache": "exact/1f8525e0a20f40/L0-0.json"
+        },
+        "L3-1107-crowding-heavy-storage-full-bid-copies": {
+          "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+          "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1047",
+              625
+            ],
+            [
+              "7076",
+              575
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1709178499.5203989,
+          "score_usd": 53080682948.31929,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53045283024.688095,
+          "margin_to_rival_usd": 35399923.63119507,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 5.79918179102242,
+          "cache": "exact/1f8525e0a20f40/L3-1107-crowding-heavy-storage-full-bid-copies.json"
+        }
+      }
+    },
+    "b8a8208dd0b6e1": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1048",
+          350
+        ],
+        [
+          "3042",
+          300
+        ],
+        [
+          "3115",
+          50
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7079",
+          250
+        ]
+      ],
+      "cases": {
+        "L0-0": {
+          "field": "L0-0",
+          "field_sha256": "afc0c2554f63d577a8cf08d3401589c726b2cf6c0a64229a1a6721722589dcee",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1048",
+              350
+            ],
+            [
+              "3042",
+              300
+            ],
+            [
+              "3115",
+              50
+            ],
+            [
+              "5358",
+              250
+            ],
+            [
+              "7079",
+              250
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1708063403.2905703,
+          "score_usd": 53081798044.54912,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53037792602.81052,
+          "margin_to_rival_usd": 44005441.738601685,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 10.812687917030416
+        }
+      }
+    },
+    "1a5ec2d45ae45b": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1033",
+          50
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "3042",
+          75
+        ],
+        [
+          "3115",
+          75
+        ],
+        [
+          "7208",
+          375
+        ]
+      ],
+      "cases": {
+        "L0-0": {
+          "field": "L0-0",
+          "field_sha256": "afc0c2554f63d577a8cf08d3401589c726b2cf6c0a64229a1a6721722589dcee",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1033",
+              50
+            ],
+            [
+              "1047",
+              625
+            ],
+            [
+              "3042",
+              75
+            ],
+            [
+              "3115",
+              75
+            ],
+            [
+              "7208",
+              375
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1682205749.9898183,
+          "score_usd": 53107655697.84987,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53040102876.932556,
+          "margin_to_rival_usd": 67552820.91731262,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 11.862944082939066
+        }
+      }
+    },
+    "31654c7854025a": {
+      "layout": [
+        [
+          "3042",
+          450
+        ],
+        [
+          "7076",
+          575
+        ],
+        [
+          "7208",
+          475
+        ]
+      ],
+      "cases": {
+        "L3-1014-crowding-replay-full-bid-copies": {
+          "field": "L3-1014-crowding-replay-full-bid-copies",
+          "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+          "layout": [
+            [
+              "3042",
+              450
+            ],
+            [
+              "7076",
+              575
+            ],
+            [
+              "7208",
+              475
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1763321250.2312799,
+          "score_usd": 53026540197.60841,
+          "rank": 5,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53047013263.085266,
+          "margin_to_rival_usd": -20473065.476852417,
+          "gap_to_top_usd": 20473065.476852417,
+          "runtime_s": 6.935874250018969
+        }
+      }
+    },
+    "c43a4a70548f0f": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "2010",
+          275
+        ],
+        [
+          "3042",
+          175
+        ],
+        [
+          "3115",
+          100
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7076",
+          400
+        ]
+      ],
+      "cases": {
+        "L3-1014-crowding-replay-full-bid-copies": {
+          "field": "L3-1014-crowding-replay-full-bid-copies",
+          "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "2010",
+              275
+            ],
+            [
+              "3042",
+              175
+            ],
+            [
+              "3115",
+              100
+            ],
+            [
+              "5358",
+              250
+            ],
+            [
+              "7076",
+              400
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1699039790.6208746,
+          "score_usd": 53090821657.21881,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53035758220.67032,
+          "margin_to_rival_usd": 55063436.54849243,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 6.882384291035123
+        }
+      }
+    },
+    "98455a1747d7bb": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1033",
+          100
+        ],
+        [
+          "1047",
+          200
+        ],
+        [
+          "3042",
+          275
+        ],
+        [
+          "3115",
+          50
+        ],
+        [
+          "7076",
+          575
+        ]
+      ],
+      "cases": {
+        "L3-1014-crowding-replay-full-bid-copies": {
+          "field": "L3-1014-crowding-replay-full-bid-copies",
+          "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1033",
+              100
+            ],
+            [
+              "1047",
+              200
+            ],
+            [
+              "3042",
+              275
+            ],
+            [
+              "3115",
+              50
+            ],
+            [
+              "7076",
+              575
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1666201438.953817,
+          "score_usd": 53123660008.88588,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53039507052.25955,
+          "margin_to_rival_usd": 84152956.62632751,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 6.249528042040765
+        }
+      }
+    },
+    "3a6ae9a5c6f1f5": {
+      "layout": [
+        [
+          "3115",
+          200
+        ],
+        [
+          "5358",
+          400
+        ],
+        [
+          "7209",
+          900
+        ]
+      ],
+      "cases": {
+        "L3-1015-crowding-diversified-full-bid-copies": {
+          "field": "L3-1015-crowding-diversified-full-bid-copies",
+          "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+          "layout": [
+            [
+              "3115",
+              200
+            ],
+            [
+              "5358",
+              400
+            ],
+            [
+              "7209",
+              900
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1700247420.9877496,
+          "score_usd": 53089614026.851944,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53044538679.29277,
+          "margin_to_rival_usd": 45075347.559173584,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 5.952365458011627
+        }
+      }
+    },
+    "f889bc49246a86": {
+      "layout": [
+        [
+          "1047",
+          625
+        ],
+        [
+          "2010",
+          325
+        ],
+        [
+          "7076",
+          550
+        ]
+      ],
+      "cases": {
+        "L3-1015-crowding-diversified-full-bid-copies": {
+          "field": "L3-1015-crowding-diversified-full-bid-copies",
+          "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+          "layout": [
+            [
+              "1047",
+              625
+            ],
+            [
+              "2010",
+              325
+            ],
+            [
+              "7076",
+              550
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1686760702.586658,
+          "score_usd": 53103100745.25304,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53042948695.789276,
+          "margin_to_rival_usd": 60152049.463760376,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 5.7767739170230925
+        }
+      }
+    },
+    "f28409482eedff": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          500
+        ],
+        [
+          "3115",
+          150
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7076",
+          200
+        ],
+        [
+          "7210",
+          100
+        ]
+      ],
+      "cases": {
+        "L3-1015-crowding-diversified-full-bid-copies": {
+          "field": "L3-1015-crowding-diversified-full-bid-copies",
+          "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1047",
+              500
+            ],
+            [
+              "3115",
+              150
+            ],
+            [
+              "5358",
+              250
+            ],
+            [
+              "7076",
+              200
+            ],
+            [
+              "7210",
+              100
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1695670483.2490566,
+          "score_usd": 53094190964.59064,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53040955940.84984,
+          "margin_to_rival_usd": 53235023.74079895,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 5.837324500083923
+        }
+      }
+    },
+    "62e79319332272": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          325
+        ],
+        [
+          "2010",
+          325
+        ],
+        [
+          "3042",
+          50
+        ],
+        [
+          "3116",
+          50
+        ],
+        [
+          "7076",
+          450
+        ]
+      ],
+      "cases": {
+        "L3-1015-crowding-diversified-full-bid-copies": {
+          "field": "L3-1015-crowding-diversified-full-bid-copies",
+          "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1047",
+              325
+            ],
+            [
+              "2010",
+              325
+            ],
+            [
+              "3042",
+              50
+            ],
+            [
+              "3116",
+              50
+            ],
+            [
+              "7076",
+              450
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1695213028.9794896,
+          "score_usd": 53094648418.8602,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53040643826.86105,
+          "margin_to_rival_usd": 54004591.99914551,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 5.409477666020393
+        }
+      }
+    },
+    "a6dd0ed56be54d": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "5358",
+          300
+        ],
+        [
+          "7209",
+          900
+        ]
+      ],
+      "cases": {
+        "L3-1107-crowding-heavy-storage-full-bid-copies": {
+          "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+          "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "5358",
+              300
+            ],
+            [
+              "7209",
+              900
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1694919114.94229,
+          "score_usd": 53094942332.8974,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53047923779.89842,
+          "margin_to_rival_usd": 47018552.99897766,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 11.60833650000859
+        }
+      }
+    },
+    "db221de64506ae": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1048",
+          500
+        ],
+        [
+          "3115",
+          100
+        ],
+        [
+          "5358",
+          250
+        ],
+        [
+          "7082",
+          250
+        ],
+        [
+          "7422",
+          100
+        ]
+      ],
+      "cases": {
+        "L3-1107-crowding-heavy-storage-full-bid-copies": {
+          "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+          "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1048",
+              500
+            ],
+            [
+              "3115",
+              100
+            ],
+            [
+              "5358",
+              250
+            ],
+            [
+              "7082",
+              250
+            ],
+            [
+              "7422",
+              100
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1698711649.9721026,
+          "score_usd": 53091149797.867584,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53045153476.37135,
+          "margin_to_rival_usd": 45996321.49623108,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 9.264548374922015
+        }
+      }
+    },
+    "4a9706c574c908": {
+      "layout": [
+        [
+          "1017",
+          300
+        ],
+        [
+          "1047",
+          625
+        ],
+        [
+          "1048",
+          100
+        ],
+        [
+          "3115",
+          75
+        ],
+        [
+          "7076",
+          400
+        ]
+      ],
+      "cases": {
+        "L3-1107-crowding-heavy-storage-full-bid-copies": {
+          "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+          "field_sha256": "7701601c507536bc82b8a40f9e43d0cac4900fee02e8ee4e3b4e2fab961dcdb1",
+          "layout": [
+            [
+              "1017",
+              300
+            ],
+            [
+              "1047",
+              625
+            ],
+            [
+              "1048",
+              100
+            ],
+            [
+              "3115",
+              75
+            ],
+            [
+              "7076",
+              400
+            ]
+          ],
+          "scope": "joint",
+          "bill_usd": 1695444887.8307717,
+          "score_usd": 53094416560.00893,
+          "rank": 1,
+          "class_award_mw": 14999.999999996817,
+          "award_mw": 1499.9999999996817,
+          "alpha": 1.0,
+          "class_alpha": 1.0,
+          "top_rival": "rival-09",
+          "top_rival_score_usd": 53045618834.47618,
+          "margin_to_rival_usd": 48797725.53274536,
+          "gap_to_top_usd": 0.0,
+          "runtime_s": 9.741491458029486
+        }
+      }
+    }
+  }
+}

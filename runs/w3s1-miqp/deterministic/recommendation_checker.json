@@ -1,0 +1,37 @@
+{
+  "layout": "4430de1df9ca17",
+  "course_release": "game_release_representative_v1.json",
+  "course": {
+    "path": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/deterministic/recommended.csv",
+    "valid": true,
+    "issues": [],
+    "team_id": "team07",
+    "submission_id": null,
+    "row_count": 6,
+    "bus_count": 6,
+    "generator_count": 0,
+    "storage_count": 0,
+    "site_count": 6,
+    "horizon": 120
+  },
+  "exit_code": 0,
+  "sha256": "8923b3f393235329015df05b98e537e1306bfdfcd7e8aca7604c467f2f612d20",
+  "finalized_500mw": {
+    "path": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/deterministic/recommended.csv",
+    "valid": false,
+    "issues": [
+      {
+        "message": "total connection capacity cannot exceed 500 MW per team (1500 MW requested)",
+        "row": null
+      }
+    ],
+    "team_id": "team07",
+    "submission_id": null,
+    "row_count": 6,
+    "bus_count": 6,
+    "generator_count": 0,
+    "storage_count": 0,
+    "site_count": 6,
+    "horizon": 120
+  }
+}

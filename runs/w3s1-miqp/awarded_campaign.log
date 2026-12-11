@@ -1,0 +1,485 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Academic license - for non-commercial use only - expires 2027-02-10
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Process SpawnProcess-7:
+Process SpawnProcess-6:
+Process SpawnProcess-2:
+Process SpawnProcess-5:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+Process SpawnProcess-4:
+Process SpawnProcess-1:
+
+Interrupt request received
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 120, in get
+    return _ForkingPickler.loads(res)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^
+EOFError: Ran out of input
+
+Interrupt request received
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 101, in get
+    res = self._recv_bytes()
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/connection.py", line 222, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/connection.py", line 447, in _recv_bytes
+    buf = self._recv(4)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/connection.py", line 412, in _recv
+    chunk = read(handle, to_read)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 261, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 253, in main
+    c.full_run()
+    ~~~~~~~~~~^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 216, in full_run
+    self.run_exact(pool,(A,B,rival_start()))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 106, in run_exact
+    for (layout,n),row in self.jobs(pool,awarded_exact,items).items():
+                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/campaign.py", line 100, in jobs
+    for f in as_completed(futures, timeout=remaining):
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 237, in as_completed
+    waiter.event.wait(wait_timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 670, in wait
+    signaled = self._cond.wait(timeout)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 373, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+awarded exact bc24c8065e0724 L1-311 $1733.924M 1
+awarded exact bc24c8065e0724 L1-302 $1729.113M 2
+awarded exact bc24c8065e0724 L1-310 $1743.187M 1
+awarded exact bc24c8065e0724 L1-301 $1719.704M 1
+awarded exact bc24c8065e0724 L1-313 $1722.755M 1
+awarded exact bc24c8065e0724 L0-0 $1767.754M 2
+awarded exact bc24c8065e0724 L1-305 $1737.637M 1
+awarded exact bc24c8065e0724 C1-301-nbr-5279 $1727.115M 2
+awarded exact bc24c8065e0724 C1-302-nbr-5279 $1729.399M 2
+awarded exact bc24c8065e0724 C1-305-nbr-6292 $1740.739M 1
+awarded exact bc24c8065e0724 C1-302-nbr-6292 $1730.208M 3
+awarded exact bc24c8065e0724 C1-305-nbr-5279 $1739.745M 1
+awarded exact bc24c8065e0724 C1-301-nbr-6292 $1731.431M 3
+awarded exact bc24c8065e0724 C1-301-nbr-6056 $1721.858M 1
+awarded exact bc24c8065e0724 C1-302-nbr-6056 $1727.076M 3
+awarded exact bc24c8065e0724 C1-311-spread-r5 $1735.299M 1
+awarded exact bc24c8065e0724 C1-310-spread-r5 infeasible on day 5
+awarded exact bc24c8065e0724 C1-305-nbr-6056 $1736.056M 2
+awarded exact bc24c8065e0724 C1-310-spread-r6 infeasible on day 5
+awarded exact bc24c8065e0724 C1-313-spread-r5 $1728.503M 1
+awarded exact bc24c8065e0724 C1-311-spread-r6 $1727.954M 1
+awarded exact bc24c8065e0724 L3-1107-crowding-heavy-storage-full-bid-copies $1778.072M 3
+awarded exact 610d7e82a3f317 L1-310 $1725.748M 1
+awarded exact bc24c8065e0724 L3-1014-crowding-replay-full-bid-copies $1781.414M 3
+awarded exact 610d7e82a3f317 L1-302 $1756.096M 2
+awarded exact 610d7e82a3f317 L0-0 $1731.582M 1
+awarded exact bc24c8065e0724 L3-1015-crowding-diversified-full-bid-copies $1778.271M 4
+awarded exact 610d7e82a3f317 L1-311 $1719.624M 1
+awarded exact 610d7e82a3f317 L1-313 $1728.832M 1
+awarded exact 610d7e82a3f317 C1-301-nbr-5279 $1728.808M 2
+awarded exact 610d7e82a3f317 C1-302-nbr-5279 $1749.827M 3
+awarded exact 610d7e82a3f317 C1-301-nbr-6292 $1729.169M 2
+awarded exact 610d7e82a3f317 C1-302-nbr-6292 $1750.085M 3
+awarded exact 610d7e82a3f317 C1-305-nbr-6292 $1725.641M 1
+awarded exact 610d7e82a3f317 C1-301-nbr-6056 $1724.427M 1
+awarded exact 610d7e82a3f317 C1-302-nbr-6056 $1772.709M 2
+awarded exact 610d7e82a3f317 C1-305-nbr-6056 $1725.892M 1
+awarded exact 610d7e82a3f317 C1-310-spread-r5 $1726.266M 1
+awarded exact 610d7e82a3f317 C1-313-spread-r5 $1725.401M 1
+awarded exact 610d7e82a3f317 C1-311-spread-r5 $1722.138M 1
+awarded exact 610d7e82a3f317 C1-310-spread-r6 $1721.846M 1
+awarded exact 610d7e82a3f317 C1-311-spread-r6 $1722.747M 1
+awarded exact 610d7e82a3f317 L3-1014-crowding-replay-full-bid-copies $1742.209M 1
+awarded exact 610d7e82a3f317 L3-1107-crowding-heavy-storage-full-bid-copies $1735.104M 1
+awarded exact 610d7e82a3f317 L3-1015-crowding-diversified-full-bid-copies $1739.911M 1
+awarded exact 31935b99657475 L0-0 $1751.867M 2
+awarded exact 31935b99657475 L1-302 $1711.112M 2
+awarded exact 31935b99657475 L1-301 infeasible on day 5
+awarded exact 31935b99657475 L1-310 infeasible on day 5
+awarded exact 31935b99657475 L1-313 $1721.027M 1
+awarded exact 31935b99657475 L1-311 $1718.695M 1
+awarded exact 31935b99657475 C1-302-nbr-5279 $1709.066M 2
+awarded exact 31935b99657475 C1-301-nbr-5279 $1728.229M 2
+awarded exact 31935b99657475 C1-301-nbr-6292 $1728.304M 3
+awarded exact 31935b99657475 C1-302-nbr-6292 $1711.538M 2
+awarded exact 31935b99657475 C1-305-nbr-6292 $1726.429M 1
+awarded exact 31935b99657475 C1-302-nbr-6056 $1709.998M 1
+awarded exact 31935b99657475 C1-301-nbr-6056 $1724.765M 1
+awarded exact 31935b99657475 C1-305-nbr-6056 $1728.421M 1
+awarded exact 31935b99657475 C1-310-spread-r5 infeasible on day 5
+awarded exact 31935b99657475 C1-313-spread-r5 $1724.373M 1
+awarded exact 31935b99657475 C1-311-spread-r5 $1723.275M 1
+awarded exact 31935b99657475 C1-310-spread-r6 infeasible on day 5
+awarded exact 31935b99657475 C1-311-spread-r6 $1719.001M 1
+awarded exact 31935b99657475 L3-1107-crowding-heavy-storage-full-bid-copies $1749.974M 2
+awarded exact 31935b99657475 L3-1015-crowding-diversified-full-bid-copies $1757.407M 2
+awarded exact 31935b99657475 L3-1014-crowding-replay-full-bid-copies $1760.346M 2
+awarded exact 31935b99657475 C1-305-nbr-5279 infeasible on day 5
+awarded exact 31935b99657475 L1-305 infeasible on day 5
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 261, in <module>
+    self.iterating = False
+    ^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 253, in main
+    for beta in (0.,.25):
+    
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 227, in full_run
+    prior_snapshots = {n:r["signature"] for n,r in previous_state.get("intake",{}).get("validations",{}).items()}
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 174, in repair
+    return None
+         ^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/campaign.py", line 100, in jobs
+    for f in as_completed(futures, timeout=remaining):
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 237, in as_completed
+    waiter.event.wait(wait_timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 670, in wait
+    signaled = self._cond.wait(timeout)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 373, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt
+awarded exact bc24c8065e0724 L0-0 $1767.754M 2
+awarded exact bc24c8065e0724 L1-302 $1729.113M 2
+awarded exact bc24c8065e0724 L1-301 $1719.704M 1
+awarded exact bc24c8065e0724 L1-305 $1737.637M 1
+awarded exact bc24c8065e0724 L1-310 $1743.187M 1
+awarded exact bc24c8065e0724 L1-313 $1722.755M 1
+awarded exact bc24c8065e0724 L1-311 $1733.924M 1
+awarded exact bc24c8065e0724 C1-302-nbr-6292 $1730.208M 3
+awarded exact bc24c8065e0724 C1-301-nbr-6292 $1731.431M 3
+awarded exact bc24c8065e0724 C1-301-nbr-6056 $1721.858M 1
+awarded exact bc24c8065e0724 C1-305-nbr-6292 $1740.739M 1
+awarded exact bc24c8065e0724 C1-301-nbr-5279 $1727.115M 2
+awarded exact bc24c8065e0724 C1-302-nbr-5279 $1729.399M 2
+awarded exact bc24c8065e0724 C1-305-nbr-5279 $1739.745M 1
+awarded exact bc24c8065e0724 C1-302-nbr-6056 $1727.076M 3
+awarded exact bc24c8065e0724 C1-305-nbr-6056 $1736.056M 2
+awarded exact bc24c8065e0724 C1-310-spread-r5 infeasible on day 5
+awarded exact bc24c8065e0724 C1-313-spread-r5 $1728.503M 1
+awarded exact bc24c8065e0724 C1-311-spread-r5 $1735.299M 1
+awarded exact bc24c8065e0724 C1-310-spread-r6 infeasible on day 5
+awarded exact bc24c8065e0724 C1-311-spread-r6 $1727.954M 1
+awarded exact bc24c8065e0724 L3-1107-crowding-heavy-storage-full-bid-copies $1778.072M 3
+awarded exact bc24c8065e0724 L3-1014-crowding-replay-full-bid-copies $1781.414M 3
+awarded exact bc24c8065e0724 L3-1015-crowding-diversified-full-bid-copies $1778.271M 4
+awarded exact 610d7e82a3f317 L0-0 $1731.582M 1
+awarded exact 610d7e82a3f317 L1-302 $1756.096M 2
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 282, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 274, in main
+    c.full_run()
+    ~~~~~~~~~~^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 226, in full_run
+    self.run_exact(pool,(A,B,rival_start()))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_campaign.py", line 112, in run_exact
+    print("awarded exact",key(layout),n,f"${row['bill_usd']/1e6:.3f}M",row["rank"],flush=True)
+                                            ~~~^^^^^^^^^^^^
+KeyError: 'bill_usd'
+awarded exact bc24c8065e0724 L0-0 $1767.754M 2
+awarded exact bc24c8065e0724 L1-301 $1719.704M 1
+awarded exact bc24c8065e0724 L1-310 $1743.187M 1
+awarded exact bc24c8065e0724 L1-313 $1722.755M 1
+awarded exact bc24c8065e0724 L1-311 $1733.924M 1
+awarded exact bc24c8065e0724 L1-305 $1737.637M 1
+awarded exact bc24c8065e0724 L1-302 $1729.113M 2
+awarded exact bc24c8065e0724 C1-301-nbr-5279 $1727.115M 2
+awarded exact bc24c8065e0724 C1-302-nbr-5279 $1729.399M 2
+awarded exact bc24c8065e0724 C1-305-nbr-5279 $1739.745M 1
+awarded exact bc24c8065e0724 C1-305-nbr-6292 $1740.739M 1
+awarded exact bc24c8065e0724 C1-301-nbr-6292 $1731.431M 3
+awarded exact bc24c8065e0724 C1-302-nbr-6292 $1730.208M 3
+awarded exact bc24c8065e0724 C1-301-nbr-6056 $1721.858M 1
+awarded exact bc24c8065e0724 C1-302-nbr-6056 $1727.076M 3
+awarded exact bc24c8065e0724 C1-311-spread-r5 $1735.299M 1
+awarded exact bc24c8065e0724 C1-310-spread-r5 infeasible on day 5
+awarded exact bc24c8065e0724 C1-310-spread-r6 infeasible on day 5
+awarded exact bc24c8065e0724 C1-313-spread-r5 $1728.503M 1
+awarded exact bc24c8065e0724 C1-305-nbr-6056 $1736.056M 2
+awarded exact bc24c8065e0724 C1-311-spread-r6 $1727.954M 1
+awarded exact bc24c8065e0724 L3-1014-crowding-replay-full-bid-copies $1781.414M 3
+awarded exact bc24c8065e0724 L3-1015-crowding-diversified-full-bid-copies $1778.271M 4
+awarded exact bc24c8065e0724 L3-1107-crowding-heavy-storage-full-bid-copies $1778.072M 3
+awarded exact 610d7e82a3f317 L1-302 $1756.096M 2
+awarded exact 610d7e82a3f317 L1-310 $1725.748M 1
+awarded exact 610d7e82a3f317 L0-0 $1731.582M 1
+awarded exact 610d7e82a3f317 L1-311 $1719.624M 1
+awarded exact 610d7e82a3f317 L1-313 $1728.832M 1
+awarded exact 610d7e82a3f317 C1-301-nbr-5279 $1728.808M 2
+awarded exact 610d7e82a3f317 C1-302-nbr-5279 $1749.827M 3
+awarded exact 610d7e82a3f317 C1-301-nbr-6292 $1729.169M 2
+awarded exact 610d7e82a3f317 C1-302-nbr-6292 $1750.085M 3
+awarded exact 610d7e82a3f317 C1-305-nbr-6292 $1725.641M 1
+awarded exact 610d7e82a3f317 C1-302-nbr-6056 $1772.709M 2
+awarded exact 610d7e82a3f317 C1-301-nbr-6056 $1724.427M 1
+awarded exact 610d7e82a3f317 C1-305-nbr-6056 $1725.892M 1
+awarded exact 610d7e82a3f317 C1-310-spread-r5 $1726.266M 1
+awarded exact 610d7e82a3f317 C1-311-spread-r5 $1722.138M 1
+awarded exact 610d7e82a3f317 C1-313-spread-r5 $1725.401M 1
+awarded exact 610d7e82a3f317 L1-305 infeasible on day 5
+awarded exact 610d7e82a3f317 C1-310-spread-r6 $1721.846M 1
+awarded exact 610d7e82a3f317 C1-311-spread-r6 $1722.747M 1
+awarded exact 610d7e82a3f317 L3-1014-crowding-replay-full-bid-copies $1742.209M 1
+awarded exact 610d7e82a3f317 L3-1015-crowding-diversified-full-bid-copies $1739.911M 1
+awarded exact 610d7e82a3f317 L3-1107-crowding-heavy-storage-full-bid-copies $1735.104M 1
+awarded exact 610d7e82a3f317 C1-305-nbr-5279 infeasible on day 5
+awarded exact 31935b99657475 L0-0 $1751.867M 2
+awarded exact 31935b99657475 L1-301 infeasible on day 5
+awarded exact 31935b99657475 L1-302 $1711.112M 2
+awarded exact 31935b99657475 L1-305 infeasible on day 5
+awarded exact 31935b99657475 L1-310 infeasible on day 5
+awarded exact 31935b99657475 L1-311 $1718.695M 1
+awarded exact 31935b99657475 L1-313 $1721.027M 1
+awarded exact 31935b99657475 C1-301-nbr-5279 $1728.229M 2
+awarded exact 31935b99657475 C1-302-nbr-5279 $1709.066M 2
+awarded exact 31935b99657475 C1-305-nbr-5279 infeasible on day 5
+awarded exact 31935b99657475 C1-301-nbr-6292 $1728.304M 3
+awarded exact 31935b99657475 C1-302-nbr-6292 $1711.538M 2
+awarded exact 31935b99657475 C1-305-nbr-6292 $1726.429M 1
+awarded exact 31935b99657475 C1-301-nbr-6056 $1724.765M 1
+awarded exact 31935b99657475 C1-302-nbr-6056 $1709.998M 1
+awarded exact 31935b99657475 C1-305-nbr-6056 $1728.421M 1
+awarded exact 31935b99657475 C1-310-spread-r5 infeasible on day 5
+awarded exact 31935b99657475 C1-311-spread-r5 $1723.275M 1
+awarded exact 31935b99657475 C1-313-spread-r5 $1724.373M 1
+awarded exact 31935b99657475 C1-310-spread-r6 infeasible on day 5
+awarded exact 31935b99657475 C1-311-spread-r6 $1719.001M 1
+awarded exact 31935b99657475 L3-1014-crowding-replay-full-bid-copies $1760.346M 2
+awarded exact 31935b99657475 L3-1107-crowding-heavy-storage-full-bid-copies $1749.974M 2
+awarded exact 31935b99657475 L3-1015-crowding-diversified-full-bid-copies $1757.407M 2
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+awarded exact 26b3bb74031bab L1-310 $1731.934M 1
+awarded exact 26b3bb74031bab L1-313 $1720.965M 1
+awarded exact 26b3bb74031bab L1-311 $1726.984M 1
+awarded exact 26b3bb74031bab C1-301-nbr-5279 $1721.989M 1
+awarded exact 26b3bb74031bab L0-0 $1751.586M 1
+awarded exact 26b3bb74031bab L1-302 $1723.345M 2
+awarded exact 26b3bb74031bab C1-301-nbr-6292 $1727.278M 1
+awarded exact 26b3bb74031bab C1-302-nbr-5279 $1724.019M 2
+awarded exact 26b3bb74031bab C1-301-nbr-6056 $1717.500M 1
+awarded exact 26b3bb74031bab C1-302-nbr-6292 $1725.271M 2
+awarded exact 26b3bb74031bab C1-310-spread-r5 $1731.617M 1
+awarded exact 26b3bb74031bab C1-302-nbr-6056 $1722.820M 1
+awarded exact 26b3bb74031bab C1-305-nbr-6292 $1731.567M 1
+awarded exact 26b3bb74031bab C1-305-nbr-6056 $1729.704M 2
+awarded exact 26b3bb74031bab C1-310-spread-r6 $1729.378M 2
+awarded exact 26b3bb74031bab C1-313-spread-r5 $1725.263M 1
+awarded exact 26b3bb74031bab C1-311-spread-r5 $1727.527M 1
+awarded exact 26b3bb74031bab L3-1015-crowding-diversified-full-bid-copies $1763.749M 3
+awarded exact 26b3bb74031bab L3-1014-crowding-replay-full-bid-copies $1763.792M 2
+awarded exact 26b3bb74031bab C1-311-spread-r6 $1722.734M 1
+awarded exact 26b3bb74031bab L3-1107-crowding-heavy-storage-full-bid-copies $1759.685M 2
+awarded exact 26b3bb74031bab L1-301 $1716.695M 1
+awarded exact 26b3bb74031bab L1-305 $1731.096M 1
+awarded exact 26b3bb74031bab C1-305-nbr-5279 $1732.142M 1
+awarded exact c04bf33f6bf35d L1-310 $1721.252M 1
+awarded exact c04bf33f6bf35d L1-313 $1710.882M 1
+awarded exact c04bf33f6bf35d L0-0 $1727.999M 1
+awarded exact c04bf33f6bf35d L1-302 $1722.177M 2
+awarded exact c04bf33f6bf35d C1-301-nbr-5279 $1714.130M 1
+awarded exact c04bf33f6bf35d L1-311 $1715.773M 1
+awarded exact c04bf33f6bf35d C1-301-nbr-6292 $1719.557M 1
+awarded exact c04bf33f6bf35d C1-302-nbr-5279 $1720.909M 2
+awarded exact c04bf33f6bf35d C1-302-nbr-6292 $1723.179M 2
+awarded exact c04bf33f6bf35d C1-301-nbr-6056 $1709.261M 1
+awarded exact c04bf33f6bf35d C1-310-spread-r5 $1722.950M 1
+awarded exact c04bf33f6bf35d C1-302-nbr-6056 $1720.339M 1
+awarded exact c04bf33f6bf35d C1-305-nbr-6292 $1721.165M 1
+awarded exact c04bf33f6bf35d C1-313-spread-r5 $1712.787M 1
+awarded exact c04bf33f6bf35d C1-305-nbr-6056 $1719.337M 1
+awarded exact c04bf33f6bf35d C1-310-spread-r6 $1719.491M 2
+awarded exact c04bf33f6bf35d L3-1015-crowding-diversified-full-bid-copies $1731.332M 1
+awarded exact c04bf33f6bf35d C1-311-spread-r5 $1716.722M 1
+awarded exact c04bf33f6bf35d L3-1014-crowding-replay-full-bid-copies $1734.696M 1
+awarded exact c04bf33f6bf35d C1-311-spread-r6 $1715.559M 1
+awarded exact c04bf33f6bf35d L3-1107-crowding-heavy-storage-full-bid-copies $1729.602M 1
+awarded exact c04bf33f6bf35d L1-301 $1713.403M 1
+awarded exact c04bf33f6bf35d L1-305 $1724.261M 1
+awarded exact c04bf33f6bf35d C1-305-nbr-5279 $1721.556M 1
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details

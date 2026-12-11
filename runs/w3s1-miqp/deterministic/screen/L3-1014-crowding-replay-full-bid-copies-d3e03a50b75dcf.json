@@ -1,0 +1,34 @@
+{
+  "status": "infeasible",
+  "proof": "representative day 5 is infeasible at full award",
+  "day": 5,
+  "field": "L3-1014-crowding-replay-full-bid-copies",
+  "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+  "layout": [
+    [
+      "1017",
+      150
+    ],
+    [
+      "2010",
+      325
+    ],
+    [
+      "2061",
+      200
+    ],
+    [
+      "3116",
+      125
+    ],
+    [
+      "7076",
+      250
+    ],
+    [
+      "7422",
+      450
+    ]
+  ],
+  "runtime_s": 8.767602875013836
+}

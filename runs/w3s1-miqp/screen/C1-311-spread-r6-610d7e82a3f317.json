@@ -1,0 +1,22 @@
+{
+  "status": "infeasible",
+  "proof": "representative day 5 is infeasible at full award",
+  "day": 5,
+  "field": "C1-311-spread-r6",
+  "field_sha256": "c2d6b53f68d38c205e2eb2b827004243c6b465cc4175a720447209c78a96ec91",
+  "layout": [
+    [
+      "5358",
+      750
+    ],
+    [
+      "7209",
+      400
+    ],
+    [
+      "6197",
+      350
+    ]
+  ],
+  "runtime_s": 15.60587349999696
+}
