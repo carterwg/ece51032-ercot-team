@@ -1,0 +1,10 @@
+{
+  "field_id": "L3-1010-crowding-replay-6197-two",
+  "level": "L3",
+  "seed": 1010,
+  "background": "replay",
+  "case": "6197-two",
+  "rival_03": "[[\"6197\", 1500]]",
+  "rival_04": "[[\"6197\", 1500]]",
+  "rival_04_battery_mw": 5
+}

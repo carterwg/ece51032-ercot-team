@@ -3,13 +3,13 @@ from itertools import product
 import pytest
 
 from team_strategy.experiments.battery_s1_optimization import (
-    FIELDS, ROOT, adversarial_fields, colocalized_award, hosting_profile, prior_fields, read,
+    adversarial_fields, colocalized_award, hosting_profile, load_fields, prior_fields,
     storage_envelope, validation_fields,
 )
 
 
 def test_adversarial_grid_shares_one_field_with_the_existing_set():
-    config = read(ROOT / FIELDS)
+    config = load_fields()
     adverse = adversarial_fields(config)
     equipment = {
         (round(500 * field['rival_plan']['generation_schedule']['1']),
@@ -33,6 +33,6 @@ def test_colocated_screen_respects_daily_exact_cycle():
 
 def test_colocated_screen_reproduces_the_existing_reduced_award():
     pytest.importorskip('highspy')
-    config = read(ROOT / FIELDS)
+    config = load_fields()
     envelope = storage_envelope(hosting_profile(config))
     assert colocalized_award((75, 150), (75, 125), envelope) == pytest.approx(499.937843788, abs=1e-6)

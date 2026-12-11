@@ -15,7 +15,7 @@ from .contracts import GRADED_ROUNDS, RoundKey
 from .experiments.comparison import compare, frontier_names
 from .experiments.scoring import ScoreBounds, combined_score_usd
 from .strategies import build_strategy
-from .settings import DEFAULT_RELEASE
+from .settings import default_release_for_week
 from .submissions import export_plan
 
 
@@ -65,8 +65,9 @@ def _propose(args, output: Path) -> None:
         if not rows or any(row.get("team_id") != args.team_id or not row.get("site_id") for row in rows):
             raise ValueError("prior submission must contain this team's site IDs")
         prior_ids = frozenset(row["site_id"] for row in rows)
+    release_file = args.release or default_release_for_week(args.week)
     context = load_context(
-        release_file=args.release, round=RoundKey(args.week, args.submission),
+        release_file=release_file, round=RoundKey(args.week, args.submission),
         team_id=args.team_id, scenario_dir=args.scenario_dir, rules_file=args.rules,
         connection_budget_mw=args.budget_mw, seed=args.seed, prior_site_ids=prior_ids,
     )
@@ -84,7 +85,7 @@ def _propose(args, output: Path) -> None:
         "energy_cost_enabled": context.energy_cost_enabled,
         "scenario_dir": str(context.scenario_dir), "rules_file": str(context.rules_file),
         "scenario_sha256": context.scenario_fingerprint, "rules_sha256": context.rules_fingerprint,
-        "release_file": str(args.release.resolve()), "release_sha256": file_fingerprint(args.release),
+        "release_file": str(release_file.resolve()), "release_sha256": file_fingerprint(release_file),
         "prior_submission_sha256": file_fingerprint(args.prior_submission) if args.prior_submission else None,
         "candidate_sha256": file_fingerprint(candidate),
         "comparison_bounds_billions": {"lower": bounds.lower_billions, "upper": bounds.upper_billions},
@@ -132,7 +133,7 @@ def main(argv=None) -> int:
     propose.add_argument("--team-id", required=True)
     propose.add_argument("--week", required=True, type=int, choices=(1, 2, 3))
     propose.add_argument("--submission", required=True, type=int, choices=(1, 2))
-    propose.add_argument("--release", type=Path, default=DEFAULT_RELEASE)
+    propose.add_argument("--release", type=Path)
     propose.add_argument("--scenario-dir", type=Path)
     propose.add_argument("--rules", type=Path)
     propose.add_argument("--prior-submission", type=Path)

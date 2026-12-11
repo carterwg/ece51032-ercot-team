@@ -1,0 +1,7 @@
+Running 6 evaluations
+hedge-5358-0 E0 L0-1100-crowding-heavy-storage-control ok 1499.9999999996817 2 1780742971.686565
+hedge-5358-0 E0 L3-1102-crowding-heavy-storage-anchor-two ok 1499.9999999996817 2 1787946865.6081464
+hedge-5358-0 E0 L2-1104-crowding-heavy-storage-north-3000 ok 1499.9999999996817 2 1770034358.4576056
+hedge-5358-0 E0 L2-1103-crowding-heavy-storage-south-3000 ok 1499.9999999996817 4 1763303162.5131407
+hedge-5358-0 E0 L3-1107-crowding-heavy-storage-full-bid-copies ok 1499.9999999996817 3 1778072040.4019141
+hedge-5358-0 E0 L3-1105-crowding-heavy-storage-6197-two ok 1499.9999999996817 3 1769240833.3330166

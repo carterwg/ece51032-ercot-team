@@ -1,0 +1,6 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+{"status": "ok", "our_award_mw": 1499.9999999996817, "our_alpha_min": 1, "our_energy_cost": 1700779436.0044897, "our_capex": 37500000000.0, "our_score": 53089082011.835205, "our_rank": 1, "top_score": 53089082011.835205, "top_team": "team07", "score_gap_to_top": 0.0, "class_award_mw": 14999.999999996815, "our_lmp_purchase_weighted": 18.42867037963565, "our_lmp_by_site": "{\"6062\": 18.516633, \"7209\": 18.340708}", "region_load_added_mw": "{\"8\": 1930.0, \"5\": 4057.4936, \"6\": 3782.2434, \"7\": 1644.897, \"1\": 1169.907, \"3\": 1435.459, \"2\": 800.0, \"4\": 180.0}", "detail": "full-output generation sensitivity"}

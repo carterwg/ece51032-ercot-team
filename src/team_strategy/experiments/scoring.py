@@ -11,26 +11,26 @@ import math
 from typing import Mapping
 
 from ..contracts import GRADED_ROUNDS, RoundKey
-from ..settings import FINALIZED_CAPACITY_MW
+from ..settings import GRADED_CAPACITY_MW, WEEK1_CAPACITY_MW
 
 
 @dataclass(frozen=True)
 class ScoreBounds:
-    capacity_per_submission_mw: float = FINALIZED_CAPACITY_MW
+    capacity_per_submission_mw: float = WEEK1_CAPACITY_MW
 
     def __post_init__(self) -> None:
         if not math.isfinite(self.capacity_per_submission_mw) or self.capacity_per_submission_mw <= 0:
             raise ValueError("capacity per submission must be finite and positive")
-        if self.capacity_per_submission_mw > FINALIZED_CAPACITY_MW:
-            raise ValueError("comparison capacity exceeds the finalized 500 MW cap")
+        if self.capacity_per_submission_mw > GRADED_CAPACITY_MW:
+            raise ValueError(f"comparison capacity exceeds the {GRADED_CAPACITY_MW:g} MW cap")
 
     @property
     def lower_billions(self) -> float:
-        return 49.67 * (self.capacity_per_submission_mw / FINALIZED_CAPACITY_MW)
+        return 49.67 * (self.capacity_per_submission_mw / WEEK1_CAPACITY_MW)
 
     @property
     def upper_billions(self) -> float:
-        return 73.0525 * (self.capacity_per_submission_mw / FINALIZED_CAPACITY_MW)
+        return 73.0525 * (self.capacity_per_submission_mw / WEEK1_CAPACITY_MW)
 
     def normalize_billions(self, score_billions: float) -> float:
         if not math.isfinite(score_billions):

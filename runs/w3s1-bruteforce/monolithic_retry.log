@@ -1,0 +1,10 @@
+Running 9 evaluations
+anchor-6292-1000 E0 L1-413-anchor-6292-1000 timeout None None None
+three-3048 E0 L1-413-three-3048 timeout None None None
+anchor-5358-750 E0 L1-413-anchor-5358-750 timeout None None None
+anchor-6292-1000 E0 L1-418-anchor-6292-1000 timeout None None None
+three-3048 E0 L1-418-three-3048 timeout None None None
+anchor-5358-750 E0 L1-418-anchor-5358-750 timeout None None None
+anchor-6292-1000 E0 L3-444-6292-anchor-6292-1000 timeout None None None
+three-3048 E0 L3-444-3048-three-3048 timeout None None None
+anchor-5358-750 E0 L3-444-5358-anchor-5358-750 ok 1499.9999999996817 1 1722115657.491119

@@ -1,0 +1,10 @@
+{
+  "field_id": "L3-1003-crowding-diversified-anchor-one",
+  "level": "L3",
+  "seed": 1003,
+  "background": "diversified",
+  "case": "anchor-one",
+  "rival_03": "[[\"5358\", 1500]]",
+  "rival_04": "[[\"1079\", 500], [\"3048\", 500], [\"8082\", 500]]",
+  "rival_04_battery_mw": 5
+}

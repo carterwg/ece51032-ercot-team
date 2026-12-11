@@ -19,6 +19,7 @@ from ..contracts import NamedPlan, Plan, RoundKey, Scenario, SiteProposal
 from ..evaluation.allocation_roundoff import (correct_zero_anchor_cuts, omit_zero_generator_columns,
                                               presolve_exact_self_supply, zero_allocation_roundoff)
 from ..evaluation.campaign import BatchEvaluator, run_campaign, save_json
+from ..settings import WEEK1_SCENARIO
 from .bulk_storage_model import bulk_storage_model
 from .findings import native_profiles
 from .matched_weeks import reuse_identical_week_physics
@@ -31,6 +32,11 @@ INITIAL = ((0, 125), (50, 75), (75, 50), (100, 25), (125, 0), (200, 0),
            (0, 200), (0, 75), (0, 25), (25, 75), (50, 50), (75, 25), (100, 0), (0, 0))
 FIELDS = 'analysis/strategy/ten-teams-500mw/experiment.json'
 RIVAL_STORAGE_SEED = 20261120
+
+
+def load_fields():
+    config = read(ROOT / FIELDS)
+    return {**config, 'scenario_directory': WEEK1_SCENARIO.as_posix()}
 
 
 @dataclass(frozen=True)
@@ -329,7 +335,7 @@ def execute(output, config, field, sizes, phase, timeout, *, storage_slots=4, s1
 
 
 def run(output, candidates, phase, jobs, timeout, fields=None):
-    config = read(ROOT/FIELDS)
+    config = load_fields()
     if phase in {'stress','stress_campaign','refined','finalists'}:
         challenge = challenge_fields(config)
         config['scenarios'] = challenge if phase.startswith('stress') else config['scenarios']+challenge

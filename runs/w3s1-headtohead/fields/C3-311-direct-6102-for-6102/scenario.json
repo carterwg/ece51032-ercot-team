@@ -1,0 +1,11 @@
+{
+  "kind": "new-site-crowd-direct",
+  "target_site": "6102",
+  "background": "L1-311",
+  "rival": [
+    [
+      "6102",
+      1500
+    ]
+  ]
+}

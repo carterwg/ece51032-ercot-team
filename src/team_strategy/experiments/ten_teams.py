@@ -13,6 +13,7 @@ from ..context import file_fingerprint, scenario_fingerprint
 from ..evaluation.allocation_roundoff import (correct_zero_anchor_cuts, omit_zero_generator_columns,
                                               presolve_exact_self_supply, zero_allocation_roundoff)
 from ..evaluation.campaign import run_campaign, save_json
+from ..settings import WEEK1_SCENARIO
 from ..strategies.corridor_portfolio import CorridorPortfolio
 from .concentration import verify_cell
 from . import matched_weeks
@@ -87,7 +88,7 @@ def define_experiment(root):
     return {'schema_version': 1, 'team_count': 10, 'capacity_per_submission_mw': 500, 'seed': 17,
             'part1_directory': str(part1.relative_to(root)),
             'release_file': 'configs/rounds/finalized_release_500mw.json',
-            'scenario_directory': 'ercot-connection-game/data/processed/activsg2000_representative_v1',
+            'scenario_directory': WEEK1_SCENARIO.as_posix(),
             'rules_file': 'configs/scoring/dispatch_scoring_rules_500mw.json',
             'candidate_selection': {b: {'minimum_stress_hc_mw': residual[b], 'signed_constraints': sorted(signed[b])}
                                     for b in hosting + diversified},

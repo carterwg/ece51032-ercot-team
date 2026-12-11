@@ -30,21 +30,29 @@ def test_propose_bundle_and_no_overwrite(tmp_path):
     assert main(propose_args(output)) == 2
 
 
-def test_cli_defaults_use_finalized_500mw_profile(tmp_path, monkeypatch):
+@pytest.mark.parametrize("week, budget, rules, bounds", [
+    (1, 500, "configs/scoring/dispatch_scoring_rules_500mw.json", (49.67, 73.0525)),
+    (2, 1500, "ercot-connection-game/data/teaching/dispatch_scoring_rules_representative_v1.json",
+     (149.01, 219.1575)),
+    (3, 1500, "ercot-connection-game/data/teaching/dispatch_scoring_rules_representative_v1.json",
+     (149.01, 219.1575)),
+])
+def test_cli_defaults_use_round_profile(tmp_path, monkeypatch, week, budget, rules, bounds):
     monkeypatch.chdir(ROOT)
     output = tmp_path / "finalized-candidate"
     assert main([
         "propose", "--config", "configs/strategies/full_generation.json",
-        "--team-id", "team-test", "--week", "2", "--submission", "1",
+        "--team-id", "team-test", "--week", str(week), "--submission", "1",
         "--output-dir", str(output),
     ]) == 0
     manifest = read_json(output / "manifest.json")
-    assert manifest["connection_budget_mw"] == 500
-    assert manifest["rules_file"] == str(ROOT / "configs/scoring/dispatch_scoring_rules_500mw.json")
-    assert manifest["comparison_bounds_billions"] == {"lower": 49.67, "upper": 73.0525}
+    assert manifest["connection_budget_mw"] == budget
+    assert manifest["rules_file"] == str(ROOT / rules)
+    assert manifest["energy_cost_enabled"] == (week == 3)
+    assert manifest["comparison_bounds_billions"] == pytest.approx(dict(zip(("lower", "upper"), bounds)))
     with (output / "candidate.csv").open(newline="") as handle:
         rows = list(csv.DictReader(handle))
-    assert sum(float(row["connection_capacity_mw"]) for row in rows) == 500
+    assert sum(float(row["connection_capacity_mw"]) for row in rows) == budget
 
 
 def test_failed_proposal_does_not_leave_partial_bundle(tmp_path):

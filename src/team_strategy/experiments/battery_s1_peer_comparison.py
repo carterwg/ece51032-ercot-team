@@ -9,7 +9,7 @@ from statistics import mean
 from ercot_game.csv_submission import STORAGE_DURATION_HOURS
 
 from ..evaluation.campaign import save_json
-from .battery_s1 import BUS, CAPACITY_MW, FIELDS, ROOT, BatteryPlan, read
+from .battery_s1 import BUS, CAPACITY_MW, ROOT, BatteryPlan, load_fields, read
 from .battery_s1_optimization import (
     CAPITAL_LIMIT_M, OUTPUT, THRESHOLD, capital_cost, exact_tasks, stored_results, validation_fields,
 )
@@ -28,7 +28,7 @@ REPORT = 'Battery_S1_peer_campaign_comparison.md'
 
 
 def report(output, destination, analysis):
-    config = read(ROOT / FIELDS)
+    config = load_fields()
     fields = validation_fields(config)
     rates = read(ROOT / config['rules_file'])
     campaigns = stored_results(output, 'campaign')
@@ -289,7 +289,7 @@ def main():
     if args.jobs < 1 or args.timeout < 1:
         parser.error('jobs and timeout must be positive')
     if not args.report_only:
-        config = read(ROOT / FIELDS)
+        config = load_fields()
         tasks = [(plan, field) for field in validation_fields(config) for plan in PLANS.values()]
         exact_tasks(args.output, config, {'campaign': tasks}, jobs=args.jobs, slots=args.jobs,
                     timeout=args.timeout, group='targeted_peer')

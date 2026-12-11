@@ -1,0 +1,10 @@
+{
+  "field_id": "L3-1014-crowding-replay-full-bid-copies",
+  "level": "L3",
+  "seed": 1014,
+  "background": "replay",
+  "case": "full-bid-copies",
+  "rival_03": "[[\"5358\", 850], [\"6292\", 450], [\"6197\", 200]]",
+  "rival_04": "[[\"5358\", 850], [\"6292\", 450], [\"6197\", 200]]",
+  "rival_04_battery_mw": 5
+}

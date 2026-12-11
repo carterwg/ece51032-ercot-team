@@ -1,0 +1,7 @@
+Running 6 evaluations
+hedge-6292-0 E0 L0-0-gfull ok 1499.9999999996817 2 1739571116.7054741
+hedge-5358-0 E0 L0-0-gfull ok 1499.9999999996817 2 1740760513.0982165
+hedge-8082-0 E0 L0-0-gfull ok 1499.9999999996817 2 1741392137.9173405
+hedge-6292-0 E0 L3-541-6292-hedge-6292-0-gfull timeout None None None
+hedge-5358-0 E0 L3-541-5358-hedge-5358-0-gfull timeout None None None
+hedge-8082-0 E0 L3-541-8082-hedge-8082-0-gfull timeout None None None

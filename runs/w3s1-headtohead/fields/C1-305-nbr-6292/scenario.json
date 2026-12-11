@@ -1,0 +1,14 @@
+{
+  "field_id": "C1-305-nbr-6292",
+  "set": "nbr-6003",
+  "level": "C1",
+  "seed": 305,
+  "kind": "one-crowd-neighbor",
+  "background": "L1-305",
+  "rival": [
+    [
+      "6292",
+      1500
+    ]
+  ]
+}

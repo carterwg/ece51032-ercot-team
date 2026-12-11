@@ -1,0 +1,6 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+rival-03,w3-s1-0001,5179,300,0,1,4
+rival-03,w3-s1-0002,8057,300,0,1,4
+rival-03,w3-s1-0003,5033,300,0,1,4
+rival-03,w3-s1-0004,8155,300,0,1,4
+rival-03,w3-s1-0005,3046,300,0,1,4

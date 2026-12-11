@@ -3,7 +3,7 @@
   "capacity_per_submission_mw": 500,
   "part1_directory": "analysis/clustering/part1",
   "release_file": "configs/rounds/finalized_release_500mw.json",
-  "scenario_directory": "ercot-connection-game/data/processed/activsg2000_representative_v1",
+  "scenario_directory": "configs/scenarios/activsg2000_week1",
   "rules_file": "configs/scoring/dispatch_scoring_rules_500mw.json",
   "decision_rule": "maximin_primary",
   "seed": 17,

@@ -1,0 +1,34 @@
+candidate,family,level,seed,award,bill,rank,score,class_award,lmp_by_site,cuts,status
+F2-01,F2,L2,303,1241.661911,1416705741.34,5,43936950316.85,11519.333558,"{""6062"": 18.73626, ""7209"": 18.41868}",11,ok
+F3a-01,F3a,L2,303,,,,,,,,Allocation proxy exceeded its cut limit
+F4-01,F4,L2,303,,,,,,,,Allocation proxy exceeded its cut limit
+F5-01,F5,L2,303,,,,,,,,Allocation proxy exceeded its cut limit
+F6-01,F6,L2,303,,,,,,,,Allocation proxy exceeded its cut limit
+F7-01,F7,L2,303,,,,,,,,Allocation proxy exceeded its cut limit
+W2S1-four,control,L2,303,1478.376368,2172924080.03,4,51827100158.78,12703.511251,"{""1081"": 37.72274, ""6141"": 18.74957, ""6254"": 19.19083, ""7209"": 20.69031}",17,ok
+single-6161,F1,L2,303,,,,,,,,Allocation proxy exceeded its cut limit
+single-6197,F1,L2,303,,,,,,,,Allocation proxy exceeded its cut limit
+single-7076,F1,L2,303,519.706002,599262476.78,10,18383817401.17,11293.831253,"{""7076"": 18.74117}",12,ok
+single-7209,F1,L2,303,567.000007,647348232.69,9,20063219668.54,10819.325959,"{""7209"": 18.55633}",12,ok
+F2-01,F2,L3,301,1021.305385,1210252794.35,4,36094534231.48,8338.845534,"{""6062"": 19.18952, ""7209"": 19.28558}",15,ok
+F3a-01,F3a,L3,301,,,,,,,,Allocation proxy exceeded its cut limit
+F4-01,F4,L3,301,,,,,,,,Allocation proxy exceeded its cut limit
+F5-01,F5,L3,301,,,,,,,,Allocation proxy master status 3
+F6-01,F6,L3,301,,,,,,,,Allocation proxy exceeded its cut limit
+F7-01,F7,L3,301,,,,,,,,Allocation proxy exceeded its cut limit
+W2S1-four,control,L3,301,1279.447915,1517984884.92,3,45215864433.93,9667.868542,"{""1081"": 22.65189, ""6141"": 19.25927, ""6254"": 18.37429, ""7209"": 18.82906}",14,ok
+single-6161,F1,L3,301,,,,,,,,Allocation proxy exceeded its cut limit
+single-6197,F1,L3,301,,,,,,,,Allocation proxy exceeded its cut limit
+single-7076,F1,L3,301,,,,,,,,Allocation proxy exceeded its cut limit
+single-7209,F1,L3,301,438.20824,587398981.31,8,15418846855.18,8089.287763,"{""7209"": 21.78662}",18,ok
+F2-01,F2,L1,301,1500.0,1819242475.85,3,52970618971.96,9711.722176,"{""6062"": 19.62388, ""7209"": 19.80065}",16,ok
+F3a-01,F3a,L1,301,,,,,,,,Allocation proxy exceeded its cut limit
+F4-01,F4,L1,301,1500.0,2033302173.41,1,52756559274.41,8790.19983,"{""1056"": 19.18884, ""1063"": 19.58136, ""2073"": 16.59983, ""3127"": 15.34253, ""3129"": 39.44591}",3,ok
+F5-01,F5,L1,301,1500.0,1736236148.84,1,53053625298.93,10639.720494,"{""1003"": 18.77421, ""1027"": 18.88885, ""1038"": 18.81881, ""1041"": 18.87947, ""1063"": 18.87031, ""1087"": 18.95107, ""2073"": 18.75695, ""3025"": 19.29759, ""3067"": 18.80448, ""3091"": 18.76445, ""3115"": 18.7627, ""3127"": 18.79734, ""3129"": 18.78734, ""7079"": 17.85707, ""7150"": 19.18224}",11,ok
+F6-01,F6,L1,301,,,,,,,,Allocation proxy exceeded its cut limit
+F7-01,F7,L1,301,1500.0,1815184639.56,2,52974676808.18,10604.161199,"{""1056"": 19.00217, ""1063"": 18.81249, ""2073"": 24.38748, ""3127"": 17.87955, ""3129"": 17.95738, ""1041"": 18.86466}",9,ok
+W2S1-four,control,L1,301,,,,,,,,Allocation proxy exceeded its cut limit
+single-6161,F1,L1,301,,,,,,,,Allocation proxy exceeded its cut limit
+single-6197,F1,L1,301,,,,,,,,Allocation proxy exceeded its cut limit
+single-7076,F1,L1,301,,,,,,,,Allocation proxy exceeded its cut limit
+single-7209,F1,L1,301,,,,,,,,Allocation proxy exceeded its cut limit

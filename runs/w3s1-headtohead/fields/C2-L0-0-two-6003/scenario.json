@@ -1,0 +1,23 @@
+{
+  "field_id": "C2-L0-0-two-6003",
+  "set": "two-6003",
+  "level": "C2",
+  "seed": 0,
+  "kind": "two-rivals-largest",
+  "background": "L0-0",
+  "rivals": [
+    [
+      [
+        "6003",
+        1500
+      ]
+    ],
+    [
+      [
+        "6003",
+        1500
+      ],
+      "5 MW / 20 MWh battery"
+    ]
+  ]
+}

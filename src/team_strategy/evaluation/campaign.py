@@ -19,6 +19,9 @@ from ..contracts import (EvaluationResult, EvaluationStatus, NamedPlan, RoundKey
 from ..submissions.csv_export import export_plan, site_ids
 
 
+EVALUATOR_VERSION = "instructor-ercot-game-0.3+7a402e7"
+
+
 def save_json(path, value):
     temporary = path.with_suffix(path.suffix + ".tmp")
     temporary.write_text(json.dumps(value, indent=2, allow_nan=False) + "\n")
@@ -70,7 +73,7 @@ class BatchEvaluator:
         )
         canonical = destination / "canonical"
         write_batch_outputs(evaluation, canonical, scenario_version=context.scenario_fingerprint,
-                            evaluator_version="instructor-ercot-game-0.3", period_indices=tuple(range(context.horizon)),
+                            evaluator_version=EVALUATOR_VERSION, period_indices=tuple(range(context.horizon)),
                             output_mode="compact")
         if (evaluation.rejected_submissions or set(s.team_id for s in evaluation.team_scores) != set(ids)
                 or any(not s.valid or not s.feasible for s in evaluation.team_scores)
@@ -100,6 +103,7 @@ class BatchEvaluator:
                    "site_allocations": [asdict(a) for a in allocations],
                    "team_scores": [asdict(s) for s in evaluation.team_scores],
                    "competition_scope": evaluation.competition_scope,
+                   "evaluator_version": EVALUATOR_VERSION,
                    "scenario_sha256": context.scenario_fingerprint, "rules_sha256": context.rules_fingerprint,
                    "input_sha256_by_team": {team: file_fingerprint(path) for team, path in files.items()},
                    "energy_cost_enabled": context.energy_cost_enabled, "horizon": context.horizon}

@@ -1,0 +1,22 @@
+Running 544 evaluations
+F1-01 E0 L0-0 ok 1499.9999999996817 1 1749964707.5748267
+F1-02 E0 L0-0 ok 1499.9999999996817 2 1757435500.87734
+Traceback (most recent call last):
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/analysis/week3/w3s1_campaign.py", line 258, in <module>
+    with result_path.open("a", newline="") as stream, ThreadPoolExecutor(max_workers=workers) as pool:
+    ^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/analysis/week3/w3s1_campaign.py", line 254, in main
+    fields[field_id] = (field_path if (field_path / "seed.json").exists() else
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/analysis/week3/w3s1_campaign.py", line 228, in run_jobs
+    our_lmp_by_site=json.dumps({bus: round(cost[bus]/qty, 6) for bus, qty in purchase.items() if qty}),
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 237, in as_completed
+    waiter.event.wait(wait_timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 670, in wait
+    signaled = self._cond.wait(timeout)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 369, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt

@@ -1,0 +1,11 @@
+{
+  "kind": "new-site-crowd-nbr",
+  "target_site": "6067",
+  "background": "L1-311",
+  "rival": [
+    [
+      "6066",
+      1500
+    ]
+  ]
+}

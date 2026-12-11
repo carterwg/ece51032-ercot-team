@@ -1,0 +1,6 @@
+{
+  "kind": "three-rivals-on-bus",
+  "bus": "5358",
+  "background": "L1-302",
+  "rivals": "3 x 1500 MW grid-only, middle one with 5 MW / 20 MWh battery"
+}

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+from functools import lru_cache
 import hashlib
 import json
 import math
@@ -18,12 +19,10 @@ from typing import Iterable, Mapping, Sequence
 
 from ercot_game.csv_submission import CANONICAL_CSV_COLUMNS
 from ercot_game.csv_validator import validate_csv_submission
+from team_strategy.settings import capacity_limit_for_week, default_release_for_week
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_SCENARIO_DIR = REPOSITORY_ROOT / "ercot-connection-game" / "data" / "processed" / "activsg2000_representative_v1"
-DEFAULT_RELEASE = REPOSITORY_ROOT / "configs" / "rounds" / "finalized_release_500mw.json"
-DEFAULT_RULES = REPOSITORY_ROOT / "configs" / "scoring" / "dispatch_scoring_rules_500mw.json"
 DEFAULT_DATABASE = REPOSITORY_ROOT / "analysis" / "run_database.csv"
 DEFAULT_EXPERIMENT_LOG = REPOSITORY_ROOT / "analysis" / "experiment_log.csv"
 DEFAULT_RUNS_DIR = REPOSITORY_ROOT / "runs" / "experiments"
@@ -396,44 +395,48 @@ def run_experiment(
     team_id: str = "team-experiment",
     week: int = 2,
     submission: int = 1,
-    scenario_dir: str | Path = DEFAULT_SCENARIO_DIR,
-    rules: str | Path = DEFAULT_RULES,
-    release: str | Path = DEFAULT_RELEASE,
+    scenario_dir: str | Path | None = None,
+    rules: str | Path | None = None,
+    release: str | Path | None = None,
     base_load_from: str | Path | None = None,
     runs_dir: str | Path = DEFAULT_RUNS_DIR,
     database: str | Path = DEFAULT_DATABASE,
     experiment_log: str | Path = DEFAULT_EXPERIMENT_LOG,
     preview_stride: int = 1,
 ) -> list[dict[str, object]]:
-    scenario_path = Path(scenario_dir).resolve()
-    rules_path = Path(rules).resolve()
-    release_path = Path(release).resolve()
     runs_path = Path(runs_dir).resolve()
     database_path = Path(database).resolve()
     log_path = Path(experiment_log).resolve()
 
-    if not scenario_path.is_dir():
-        raise ValueError(f"scenario package does not exist: {scenario_path}")
-    if not rules_path.is_file():
-        raise ValueError(f"rules file does not exist: {rules_path}")
-    if not release_path.is_file():
-        raise ValueError(f"release file does not exist: {release_path}")
     if preview_stride < 1:
         raise ValueError("preview_stride must be at least 1")
 
-    rules_payload = json.loads(rules_path.read_text(encoding="utf-8"))
-    release_payload = json.loads(release_path.read_text(encoding="utf-8"))
-    team_cap = min(
-        float(rules_payload["max_team_connection_capacity_mw"]),
-        float(release_payload["max_team_connection_capacity_mw"]),
-    )
-    max_generator_ratio = min(
-        float(rules_payload["max_generator_to_connection_ratio"]),
-        float(release_payload["max_generator_to_connection_ratio"]),
-    )
-    scenario_sha = sha256_directory(scenario_path)
-    rules_sha = sha256_file(rules_path)
-    release_sha = sha256_file(release_path)
+    @lru_cache(maxsize=3)
+    def round_inputs(candidate_week: int):
+        release_path = (Path(release) if release else REPOSITORY_ROOT / default_release_for_week(candidate_week)).resolve()
+        if not release_path.is_file():
+            raise ValueError(f"release file does not exist: {release_path}")
+        release_payload = json.loads(release_path.read_text(encoding="utf-8"))
+        release_root = release_path.parents[2]
+        scenario_path = (Path(scenario_dir) if scenario_dir else release_root / release_payload["scenario_package"]).resolve()
+        rules_path = (Path(rules) if rules else release_root / release_payload["scoring_rules"]).resolve()
+        if not scenario_path.is_dir():
+            raise ValueError(f"scenario package does not exist: {scenario_path}")
+        if not rules_path.is_file():
+            raise ValueError(f"rules file does not exist: {rules_path}")
+        rules_payload = json.loads(rules_path.read_text(encoding="utf-8"))
+        team_cap = min(
+            capacity_limit_for_week(candidate_week),
+            float(rules_payload["max_team_connection_capacity_mw"]),
+            float(release_payload["max_team_connection_capacity_mw"]),
+        )
+        max_generator_ratio = min(
+            float(rules_payload["max_generator_to_connection_ratio"]),
+            float(release_payload["max_generator_to_connection_ratio"]),
+        )
+        return (scenario_path, rules_path, sha256_directory(scenario_path), sha256_file(rules_path),
+                sha256_file(release_path), team_cap, max_generator_ratio, int(release_payload.get("horizon", 120)))
+
     base_load_sha = ""
     if base_load_from is not None:
         base_load_path = Path(base_load_from).resolve()
@@ -442,7 +445,6 @@ def run_experiment(
         base_load_sha = sha256_directory(base_load_path)
 
     git_revision_value = git_revision()
-    horizon = int(release_payload.get("horizon", 120))
     results: list[dict[str, object]] = []
 
     for candidate_index, candidate in enumerate(candidate_plans, start=1):
@@ -452,6 +454,8 @@ def run_experiment(
             week=week,
             submission=submission,
         )
+        (scenario_path, rules_path, scenario_sha, rules_sha, release_sha,
+         team_cap, max_generator_ratio, horizon) = round_inputs(int(normalized["week"]))
         plan_name = str(normalized["plan_name"])
         run_id = str(uuid.uuid4())
         record_id = str(uuid.uuid4())
@@ -804,9 +808,9 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--team-id", default="team-experiment")
     parser.add_argument("--week", type=int, choices=(1, 2, 3), default=2)
     parser.add_argument("--submission", type=int, choices=(1, 2), default=1)
-    parser.add_argument("--scenario-dir", type=Path, default=DEFAULT_SCENARIO_DIR)
-    parser.add_argument("--rules", type=Path, default=DEFAULT_RULES)
-    parser.add_argument("--release", type=Path, default=DEFAULT_RELEASE)
+    parser.add_argument("--scenario-dir", type=Path)
+    parser.add_argument("--rules", type=Path)
+    parser.add_argument("--release", type=Path)
     parser.add_argument("--base-load-from", type=Path)
     parser.add_argument("--runs-dir", type=Path, default=DEFAULT_RUNS_DIR)
     parser.add_argument("--database", type=Path, default=DEFAULT_DATABASE)

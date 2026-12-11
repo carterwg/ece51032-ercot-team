@@ -2,8 +2,9 @@
 
 The instructor day LP separates into hourly LPs when storage is absent. A
 positive partial-day sum is already a valid cut. Candidate acceptance still
-checks every hour and applies the original per-day shed threshold. The original
-capacity objective, quadratic tie-break, scaling, redispatch and scores apply.
+checks every hour and applies the evaluator's per-day shed threshold. The
+grid-request objective, quadratic tie-break, scaling, redispatch and scores
+come from the evaluator.
 """
 from collections import defaultdict
 from contextlib import contextmanager
@@ -169,12 +170,19 @@ def separate_independent_hours(*, alternate_dispatch=False):
         return original_dispatch(directory,plans,period_indices,**kwargs)
 
     class HourPool:
-        def __init__(self, artifact_root, sites, period_indices, blocks, time_step_hours, workers):
+        def __init__(
+            self, artifact_root, sites, period_indices, blocks, time_step_hours, workers,
+            solver_backend="highs", solver_threads=1, screened_hours=None,
+        ):
             self.fallback = None
-            if (workers != 1 or time_step_hours != 1 or any(
+            pool_args = (
+                artifact_root, sites, period_indices, blocks, time_step_hours, workers,
+                solver_backend, solver_threads, screened_hours,
+            )
+            if (workers != 1 or solver_backend != "highs" or time_step_hours != 1 or any(
                     s.storage_power_mw or s.storage_energy_mwh or
                     any(load != s.load_mw_by_period[0] for load in s.load_mw_by_period) for s in sites)):
-                self.fallback = original_pool(artifact_root, sites, period_indices, blocks, time_step_hours, workers)
+                self.fallback = original_pool(*pool_args)
                 return
             artifact = dcopf.load_prepared_artifact(artifact_root)
             periods = [dcopf._prepared_period_inputs(artifact_root, artifact, period_index=i, validate_artifact=False)
@@ -184,13 +192,15 @@ def separate_independent_hours(*, alternate_dispatch=False):
                                tuple((b.bus_id,b.reference) for b in bs) == tuple((b.bus_id,b.reference) for b in buses)
                                for bs,g,l,f in periods)
             if not same_network:
-                self.fallback = original_pool(artifact_root, sites, period_indices, blocks, time_step_hours, workers)
+                self.fallback = original_pool(*pool_args)
                 return
-            self.model = allocation._DayModel([periods[0]],sites,[0],time_step_hours=1.,base_mva=100.)
-            # Row order in the instructor's one-hour model: line bounds,
-            # private-generator limits, bus balances, private-owner limits.
-            self.row_offset = len(branches) + sum(s.generator_mw > 0 for s in sites)
-            self.row_indices = list(range(self.row_offset,self.row_offset+len(buses)))
+            self.model = allocation._DayModel(
+                [periods[0]], sites, [0], time_step_hours=1., base_mva=100.,
+                solver_threads=solver_threads,
+            )
+            # The instructor's one-hour model adds bus balances last.
+            row_count = self.model.highs.getNumRow()
+            self.row_indices = list(range(row_count - len(buses), row_count))
             self.rhs = [[b.demand_mw-f.get(b.bus_id,0.) for b in bs] for bs,g,l,f in periods]
             self.block_by_hour = {hour: day for day,block in enumerate(blocks) for hour in block}
             self.capacity = math.fsum(g.p_max_mw for g in generators)
@@ -234,6 +244,17 @@ def separate_independent_hours(*, alternate_dispatch=False):
             self.ledger['full_horizon_checks'] += 1
             return [(totals.get(day,0.),gradients.get(day,[0.]*len(alphas)))
                     for day in sorted(set(self.block_by_hour.values()))]
+
+        def full(self, alphas):
+            if self.fallback:
+                return self.fallback.full(alphas)
+            # The hourly separator already checks the full horizon before accepting.
+            return [(shed, gradient, []) for shed, gradient in self.shed(alphas)]
+
+        def activate(self, hours_by_day):
+            if self.fallback:
+                return self.fallback.activate(hours_by_day)
+            return []
 
         def close(self):
             if self.fallback:

@@ -1,0 +1,10 @@
+{
+  "field_id": "L3-1013-crowding-diversified-6292-two",
+  "level": "L3",
+  "seed": 1013,
+  "background": "diversified",
+  "case": "6292-two",
+  "rival_03": "[[\"6292\", 1500]]",
+  "rival_04": "[[\"6292\", 1500]]",
+  "rival_04_battery_mw": 5
+}

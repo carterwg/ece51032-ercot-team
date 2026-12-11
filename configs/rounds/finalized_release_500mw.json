@@ -1,7 +1,7 @@
 {
   "release_version": "team-finalized-500mw",
   "status": "released",
-  "scenario_package": "ercot-connection-game/data/processed/activsg2000_representative_v1",
+  "scenario_package": "configs/scenarios/activsg2000_week1",
   "scoring_rules": "configs/scoring/dispatch_scoring_rules_500mw.json",
   "horizon": 120,
   "time_step_hours": 1,

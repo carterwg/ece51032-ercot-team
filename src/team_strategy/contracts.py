@@ -6,7 +6,7 @@ import math
 from pathlib import Path
 from typing import Protocol
 
-from .settings import FINALIZED_CAPACITY_MW
+from .settings import capacity_limit_for_week
 
 
 @dataclass(frozen=True, order=True)
@@ -69,12 +69,19 @@ class PlanningContext:
     prior_site_ids: frozenset[str] = frozenset()
     candidate_buses: tuple[BusFeatures, ...] = ()
     screening_scenario_fingerprint: str | None = None
+    max_team_connection_capacity_mw: float | None = None
 
     def __post_init__(self) -> None:
         if not math.isfinite(self.connection_budget_mw) or self.connection_budget_mw <= 0:
             raise ValueError("connection budget must be finite and positive")
-        if self.connection_budget_mw > FINALIZED_CAPACITY_MW:
-            raise ValueError(f"connection budget exceeds finalized {FINALIZED_CAPACITY_MW:g} MW cap")
+        round_cap = capacity_limit_for_week(self.round.week)
+        configured_cap = self.max_team_connection_capacity_mw
+        if configured_cap is not None:
+            if not math.isfinite(configured_cap) or not 0 < configured_cap <= round_cap:
+                raise ValueError(f"configured capacity must be positive and at most {round_cap:g} MW")
+            round_cap = configured_cap
+        if self.connection_budget_mw > round_cap:
+            raise ValueError(f"connection budget exceeds finalized {round_cap:g} MW cap")
         if self.candidate_buses:
             if self.screening_scenario_fingerprint != self.scenario_fingerprint:
                 raise ValueError("screening results do not match the scenario fingerprint")

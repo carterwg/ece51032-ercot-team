@@ -10,7 +10,7 @@ from ercot_game.csv_submission import STORAGE_DURATION_HOURS
 
 from ..context import file_fingerprint, scenario_fingerprint
 from ..evaluation.campaign import save_json
-from .battery_s1 import BUS, CAPACITY_MW, FIELDS, RIVAL_STORAGE_SEED, ROOT, challenge_fields, read, rival_storage_fields
+from .battery_s1 import BUS, CAPACITY_MW, RIVAL_STORAGE_SEED, ROOT, challenge_fields, load_fields, read, rival_storage_fields
 from .findings import (checked_bytes, csv_data, link, native_profiles, number, summarize_energy, table,
                        write_note, write_strategy_indexes)
 
@@ -259,7 +259,7 @@ def render_case(entry, destination, field):
 
 
 def report(run, summary, destination):
-    config = read(ROOT/FIELDS)
+    config = load_fields()
     rates = read(ROOT/config['rules_file'])
     base = ROOT/config['scenario_directory']
     identity = read(run/'manifest.json')

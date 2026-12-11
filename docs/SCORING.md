@@ -1,7 +1,7 @@
-# Strategy comparison and risk · finalized 500 MW case
+# Strategy comparison and risk
 
-The finalized limit is **500 MW per team per submission**. The team's comparison
-scale is separate from the instructor's grade formula:
+The team's historical comparison scale uses a **500 MW** budget. It is separate
+from the instructor's grade formula:
 
 ```text
 S = W2S1 + W2S2 + W3S1 + W3S2, in billions of USD
@@ -36,16 +36,14 @@ Comparison anchors remain $49.67B and $73.0525B. The profile is recorded in
 
 ## Active settings
 
-Use [`finalized_release_500mw.json`](../configs/rounds/finalized_release_500mw.json)
-and [`dispatch_scoring_rules_500mw.json`](../configs/scoring/dispatch_scoring_rules_500mw.json).
-They apply the user-confirmed finalized cap while preserving the imported
-instructor engine and the existing economic coefficients. The bundled course
-release predates the capacity finalization.
+The [Week 2 and 3 release](../configs/rounds/week2_release_1500mw.json) uses a
+1,500 MW cap. The team comparison anchors scale by `budget_mw / 500` to
+$149.01B and $219.1575B at the full cap. The instructor's grading reference for
+the current round is $74.51B.
 
-The team context, CLI, and reporting scale reject budgets above 500 MW even if
-an older release is supplied explicitly. Smaller budgets are supported for
-smoke tests; their anchors scale by `budget_mw / 500`. Saved strategy campaigns
-and notebooks contain only the finalized 500 MW case.
+The [historical release](../configs/rounds/finalized_release_500mw.json) uses the
+500 MW rules and archived grid. The saved 500 MW campaigns and notebooks use
+that comparison scale.
 
 ## Risk and frontier
 

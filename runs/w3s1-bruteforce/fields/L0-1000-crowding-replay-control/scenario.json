@@ -1,0 +1,10 @@
+{
+  "field_id": "L0-1000-crowding-replay-control",
+  "level": "L0",
+  "seed": 1000,
+  "background": "replay",
+  "case": "control",
+  "rival_03": "[[\"1079\", 500], [\"3048\", 500], [\"8082\", 500]]",
+  "rival_04": "[[\"1079\", 500], [\"3048\", 500], [\"8082\", 500]]",
+  "rival_04_battery_mw": 5
+}

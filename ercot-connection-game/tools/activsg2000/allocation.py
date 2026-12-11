@@ -63,6 +63,9 @@ class AllocationSite:
     generator_mw: float = 0.0
     storage_power_mw: float = 0.0
     storage_energy_mwh: float = 0.0
+    # Existing awarded sites can participate in dispatch without being cut
+    # or contributing to the objective for new connection requests.
+    fixed_full: bool = False
 
     @property
     def key(self) -> tuple[str, str]:
@@ -586,6 +589,8 @@ class _DayPool:
 
 def grid_weight_mw(site: AllocationSite) -> float:
     """A site's request to the grid, ``C - G``, floored for off-grid sites."""
+    if site.fixed_full:
+        return 0.0
     return max(site.capacity_mw - site.generator_mw, GRID_WEIGHT_FLOOR * site.capacity_mw)
 
 
@@ -608,7 +613,7 @@ def _solve_master(
     highs = Highs()
     highs.setOptionValue("output_flag", False)
     count = len(weights_mw)
-    scale = max(weights_mw)
+    scale = max(weights_mw) or 1.0
     weights = [weight / scale for weight in weights_mw]
     off_grid = list(off_grid) if off_grid is not None else [False] * count
     for weight, fixed in zip(weights, off_grid):
@@ -699,7 +704,7 @@ def allocate_sites(
 def _allocate(sites, requested: float, pool: _DayPool) -> AllocationResult | None:
     capacities = [site.capacity_mw for site in sites]
     weights = [grid_weight_mw(site) for site in sites]
-    off_grid = [is_off_grid(site) for site in sites]
+    off_grid = [site.fixed_full or is_off_grid(site) for site in sites]
     cuts: list[tuple[list[float], float]] = []
     iterations = 0
     max_shed = 0.0
@@ -776,7 +781,7 @@ def _allocate(sites, requested: float, pool: _DayPool) -> AllocationResult | Non
 
     # The master becomes infeasible only when no alpha >= 0 fits, i.e. the
     # base network itself cannot be dispatched.
-    stage_one = solve_stage(None, [0.0] * len(sites))
+    stage_one = solve_stage(None, [1.0 if site.fixed_full else 0.0 for site in sites])
     if stage_one is None:
         return None
     best_total = sum(w * a for w, a in zip(weights, stage_one))

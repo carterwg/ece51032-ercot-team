@@ -1,0 +1,10 @@
+{
+  "field_id": "L2-1017-crowding-diversified-north-1500",
+  "level": "L2",
+  "seed": 1017,
+  "background": "diversified",
+  "case": "north-1500",
+  "rival_03": "[[\"5033\", 500], [\"5179\", 500], [\"5295\", 500]]",
+  "rival_04": "[[\"1079\", 500], [\"3048\", 500], [\"8082\", 500]]",
+  "rival_04_battery_mw": 5
+}

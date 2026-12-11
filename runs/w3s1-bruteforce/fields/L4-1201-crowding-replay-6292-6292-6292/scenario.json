@@ -1,0 +1,11 @@
+{
+  "field_id": "L4-1201-crowding-replay-6292-6292-6292",
+  "target_buses": [
+    "6292",
+    "6292",
+    "6292"
+  ],
+  "rival_mw_each": 1500,
+  "rival_04_battery_mw": 5,
+  "background": "replay"
+}

@@ -1,0 +1,22 @@
+Running 21 evaluations
+anchor-5358-750-7422 E0 L1-305 fail None None None
+single-6161 E0 L1-302 timeout None None None
+hedge-5358-0 E0 C1-302-nbr-5279 timeout None None None
+anchor-5358-750 E0 L1-301 timeout None None None
+anchor-6003-500 E0 L1-301 timeout None None None
+anchor-6003-500 E0 L1-305 timeout None None None
+anchor-5358-750 E0 L1-305 timeout None None None
+anchor-5358-750-7422 E0 C1-305-nbr-6056 fail None None None
+anchor-5358-750-7422 E0 C1-302-nbr-5279 timeout None None None
+single-6161 E0 C1-302-nbr-6292 timeout None None None
+single-6161 E0 C1-302-nbr-6056 timeout None None None
+anchor-5358-750 E0 C1-305-nbr-5279 timeout None None None
+anchor-6003-500 E0 C1-305-nbr-5279 timeout None None None
+anchor-5358-750-7422 E0 C1-305-nbr-5279 timeout None None None
+single-6161 E0 C2-L1-301-two-6161 fail None None None
+anchor-6003-500 E0 C1-305-nbr-6292 timeout None None None
+anchor-5358-750-7422 E0 C1-305-nbr-6292 timeout None None None
+single-6161 E0 C2-L1-313-two-6161 fail None None None
+anchor-6003-500 E0 C1-313-spread-r6 fail None None None
+anchor-5358-750 E0 C1-313-spread-r6 fail None None None
+single-6161 E0 C1-313-spread-r5 fail None None None

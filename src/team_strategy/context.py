@@ -8,7 +8,7 @@ from ercot_game.csv_submission import load_bus_ids
 from ercot_game.scenario_package import require_validated_block
 
 from .contracts import PlanningContext, RoundKey
-from .settings import FINALIZED_CAPACITY_MW
+from .settings import capacity_limit_for_week
 
 
 def file_fingerprint(path: Path) -> str:
@@ -58,7 +58,7 @@ def load_context(
     if round.submission == 1 and "submission_2_base_load" in manifest:
         raise ValueError("Submission 1 must start from the weekly reset base package")
     cap = min(
-        FINALIZED_CAPACITY_MW,
+        capacity_limit_for_week(round.week),
         float(release["max_team_connection_capacity_mw"]),
         float(rules["max_team_connection_capacity_mw"]),
     )
@@ -78,6 +78,7 @@ def load_context(
         rules_fingerprint=file_fingerprint(rules_path),
         bus_ids=load_bus_ids(scenario), horizon=int(manifest["horizon"]),
         seed=seed, prior_site_ids=prior_site_ids,
+        max_team_connection_capacity_mw=cap,
     )
 
 

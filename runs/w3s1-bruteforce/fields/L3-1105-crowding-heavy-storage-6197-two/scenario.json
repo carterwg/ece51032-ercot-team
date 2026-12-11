@@ -1,0 +1,12 @@
+{
+  "field_id": "L3-1105-crowding-heavy-storage-6197-two",
+  "level": "L3",
+  "seed": 1105,
+  "background": "heavy-storage",
+  "case": "6197-two",
+  "rival_one": "rival-07",
+  "rival_one_layout": "[[\"6197\", 1500]]",
+  "rival_two": "rival-08",
+  "rival_two_layout": "[[\"6197\", 1500]]",
+  "rival_two_battery_mw": 5
+}

@@ -1,0 +1,12 @@
+{
+  "field_id": "L0-1100-crowding-heavy-storage-control",
+  "level": "L0",
+  "seed": 1100,
+  "background": "heavy-storage",
+  "case": "control",
+  "rival_one": "rival-07",
+  "rival_one_layout": "[[\"1079\", 500], [\"3048\", 500], [\"8082\", 500]]",
+  "rival_two": "rival-08",
+  "rival_two_layout": "[[\"1079\", 500], [\"3048\", 500], [\"8082\", 500]]",
+  "rival_two_battery_mw": 5
+}

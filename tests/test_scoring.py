@@ -42,8 +42,8 @@ def test_reduced_test_budget_scales_anchors():
 
 
 def test_report_rejects_capacity_above_finalized_cap():
-    with pytest.raises(ValueError, match="500 MW"):
-        ScoreBounds(501)
+    with pytest.raises(ValueError, match="1500 MW"):
+        ScoreBounds(1501)
 
 
 @pytest.mark.parametrize("value", [float("nan"), float("inf"), -float("inf")])

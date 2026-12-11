@@ -44,15 +44,15 @@ def test_invalid_rounds(week, submission):
         RoundKey(week, submission)
 
 
-def test_older_imported_release_cannot_raise_finalized_cap():
+def test_current_imported_release_uses_graded_cap():
     from conftest import COURSE
 
     imported_release = COURSE / "data/teaching/game_release_representative_v1.json"
     context = load_context(release_file=imported_release, round=RoundKey(2, 1), team_id="team-test")
-    assert context.connection_budget_mw == 500
+    assert context.connection_budget_mw == 1500
     with pytest.raises(ValueError, match="finalized cap"):
         load_context(release_file=imported_release, round=RoundKey(2, 1), team_id="team-test",
-                     connection_budget_mw=501)
+                     connection_budget_mw=1501)
 
 
 def test_direct_context_construction_obeys_finalized_cap(context):

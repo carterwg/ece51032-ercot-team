@@ -1,0 +1,175 @@
+field,team_id,strategy,bus_id,connection_mw,generator_mw,storage_power_mw,storage_energy_mwh
+balanced,rival-01,25 small sites,3048,60,6.0,0,0
+balanced,rival-01,25 small sites,5045,60,6.0,0,0
+balanced,rival-01,25 small sites,5179,60,6.0,0,0
+balanced,rival-01,25 small sites,5033,60,6.0,0,0
+balanced,rival-01,25 small sites,5049,60,6.0,0,0
+balanced,rival-01,25 small sites,5236,60,6.0,0,0
+balanced,rival-01,25 small sites,6107,60,6.0,0,0
+balanced,rival-01,25 small sites,5260,60,6.0,0,0
+balanced,rival-01,25 small sites,5015,60,6.0,0,0
+balanced,rival-01,25 small sites,5018,60,6.0,0,0
+balanced,rival-01,25 small sites,5358,60,6.0,0,0
+balanced,rival-01,25 small sites,5047,60,6.0,0,0
+balanced,rival-01,25 small sites,5295,60,6.0,0,0
+balanced,rival-01,25 small sites,5063,60,6.0,0,0
+balanced,rival-01,25 small sites,6210,60,6.0,0,0
+balanced,rival-01,25 small sites,6239,60,6.0,0,0
+balanced,rival-01,25 small sites,6141,60,6.0,0,0
+balanced,rival-01,25 small sites,6003,60,6.0,0,0
+balanced,rival-01,25 small sites,8155,60,6.0,0,0
+balanced,rival-01,25 small sites,2011,60,6.0,0,0
+balanced,rival-01,25 small sites,5360,60,6.0,0,0
+balanced,rival-01,25 small sites,5262,60,6.0,0,0
+balanced,rival-01,25 small sites,5394,60,6.0,0,0
+balanced,rival-01,25 small sites,6334,60,6.0,0,0
+balanced,rival-01,25 small sites,2096,60,6.0,0,0
+balanced,rival-02,two bulk grid sites,5033,750,0,0,0
+balanced,rival-02,two bulk grid sites,6141,750,0,0,0
+balanced,rival-03,five backed sites,5295,300,60.0,0,0
+balanced,rival-03,five backed sites,5260,300,60.0,0,0
+balanced,rival-03,five backed sites,6107,300,60.0,0,0
+balanced,rival-03,five backed sites,6210,300,60.0,0,0
+balanced,rival-03,five backed sites,6239,300,60.0,0,0
+balanced,rival-04,ten mid-size sites,2011,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,5360,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,6003,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,8155,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,5262,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,5394,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,6334,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,2096,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,3088,150,12.0,0,0
+balanced,rival-04,ten mid-size sites,5451,150,12.0,0,0
+balanced,rival-05,three grid-oriented sites,3048,500,20.0,0,0
+balanced,rival-05,three grid-oriented sites,5179,500,20.0,0,0
+balanced,rival-05,three grid-oriented sites,5045,500,20.0,0,0
+balanced,rival-06,five mixed self-supply sites,8126,300,75.0,0,0
+balanced,rival-06,five mixed self-supply sites,6062,300,30.0,0,0
+balanced,rival-06,five mixed self-supply sites,6298,300,150.0,0,0
+balanced,rival-06,five mixed self-supply sites,7414,300,225.0,0,0
+balanced,rival-06,five mixed self-supply sites,7095,300,0,0,0
+balanced,rival-07,two hybrid sites,6003,750,337.5,150,600
+balanced,rival-07,two hybrid sites,8155,750,337.5,150,600
+balanced,rival-08,single high-self-supply site,5033,1500,975.0,0,0
+balanced,rival-09,five alternative sites,6141,300,45.0,0,0
+balanced,rival-09,five alternative sites,8067,300,45.0,0,0
+balanced,rival-09,five alternative sites,3058,300,45.0,0,0
+balanced,rival-09,five alternative sites,2127,300,45.0,0,0
+balanced,rival-09,five alternative sites,6254,300,45.0,0,0
+rank_crowd,rival-01,25 small sites,5033,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5047,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5358,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5179,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,8155,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,6141,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,6239,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,6210,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,6107,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5295,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5260,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5063,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5049,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5236,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,3048,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5045,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5015,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5018,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,6003,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,2011,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5360,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5262,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,5394,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,6334,60,6.0,0,0
+rank_crowd,rival-01,25 small sites,2096,60,6.0,0,0
+rank_crowd,rival-02,two bulk grid sites,5033,750,0,0,0
+rank_crowd,rival-02,two bulk grid sites,6141,750,0,0,0
+rank_crowd,rival-03,five backed sites,5033,300,60.0,0,0
+rank_crowd,rival-03,five backed sites,5047,300,60.0,0,0
+rank_crowd,rival-03,five backed sites,6141,300,60.0,0,0
+rank_crowd,rival-03,five backed sites,5295,300,60.0,0,0
+rank_crowd,rival-03,five backed sites,5260,300,60.0,0,0
+rank_crowd,rival-04,ten mid-size sites,5033,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,6141,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,6003,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,8155,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,2011,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,5360,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,5262,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,5394,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,6107,150,12.0,0,0
+rank_crowd,rival-04,ten mid-size sites,5358,150,12.0,0,0
+rank_crowd,rival-05,three grid-oriented sites,5033,500,20.0,0,0
+rank_crowd,rival-05,three grid-oriented sites,6141,500,20.0,0,0
+rank_crowd,rival-05,three grid-oriented sites,5295,500,20.0,0,0
+rank_crowd,rival-06,five mixed self-supply sites,5033,300,75.0,0,0
+rank_crowd,rival-06,five mixed self-supply sites,6141,300,30.0,0,0
+rank_crowd,rival-06,five mixed self-supply sites,5047,300,150.0,0,0
+rank_crowd,rival-06,five mixed self-supply sites,6003,300,225.0,0,0
+rank_crowd,rival-06,five mixed self-supply sites,8155,300,0,0,0
+rank_crowd,rival-07,two hybrid sites,5033,750,337.5,150,600
+rank_crowd,rival-07,two hybrid sites,6141,750,337.5,150,600
+rank_crowd,rival-08,single high-self-supply site,6141,1500,975.0,0,0
+rank_crowd,rival-09,five alternative sites,5033,300,45.0,0,0
+rank_crowd,rival-09,five alternative sites,6141,300,45.0,0,0
+rank_crowd,rival-09,five alternative sites,2011,300,45.0,0,0
+rank_crowd,rival-09,five alternative sites,5360,300,45.0,0,0
+rank_crowd,rival-09,five alternative sites,6003,300,45.0,0,0
+ptdf_adoption,rival-01,25 small sites,5033,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,2011,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5360,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,6003,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,8155,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5262,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5263,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5394,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,3046,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,6334,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,2096,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,3088,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5451,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5236,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5479,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,2017,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,8112,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,3053,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,6107,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5388,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,6141,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,3048,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5045,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5295,60,6.0,0,0
+ptdf_adoption,rival-01,25 small sites,5260,60,6.0,0,0
+ptdf_adoption,rival-02,two bulk grid sites,2011,750,0,0,0
+ptdf_adoption,rival-02,two bulk grid sites,6003,750,0,0,0
+ptdf_adoption,rival-03,five backed sites,5360,300,60.0,0,0
+ptdf_adoption,rival-03,five backed sites,8155,300,60.0,0,0
+ptdf_adoption,rival-03,five backed sites,5262,300,60.0,0,0
+ptdf_adoption,rival-03,five backed sites,5394,300,60.0,0,0
+ptdf_adoption,rival-03,five backed sites,6334,300,60.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,2127,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,3058,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,5049,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,5358,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,6062,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,6197,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,6254,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,8043,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,8057,150,12.0,0,0
+ptdf_adoption,rival-04,ten mid-size sites,8126,150,12.0,0,0
+ptdf_adoption,rival-05,three grid-oriented sites,2011,500,20.0,0,0
+ptdf_adoption,rival-05,three grid-oriented sites,5360,500,20.0,0,0
+ptdf_adoption,rival-05,three grid-oriented sites,8155,500,20.0,0,0
+ptdf_adoption,rival-06,five mixed self-supply sites,5033,300,75.0,0,0
+ptdf_adoption,rival-06,five mixed self-supply sites,6003,300,30.0,0,0
+ptdf_adoption,rival-06,five mixed self-supply sites,2011,300,150.0,0,0
+ptdf_adoption,rival-06,five mixed self-supply sites,5360,300,225.0,0,0
+ptdf_adoption,rival-06,five mixed self-supply sites,8155,300,0,0,0
+ptdf_adoption,rival-07,two hybrid sites,2011,750,337.5,150,600
+ptdf_adoption,rival-07,two hybrid sites,5360,750,337.5,150,600
+ptdf_adoption,rival-08,single high-self-supply site,6003,1500,975.0,0,0
+ptdf_adoption,rival-09,five alternative sites,8155,300,45.0,0,0
+ptdf_adoption,rival-09,five alternative sites,6003,300,45.0,0,0
+ptdf_adoption,rival-09,five alternative sites,5263,300,45.0,0,0
+ptdf_adoption,rival-09,five alternative sites,5394,300,45.0,0,0
+ptdf_adoption,rival-09,five alternative sites,3053,300,45.0,0,0

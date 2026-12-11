@@ -1,0 +1,25 @@
+Running 24 evaluations
+anchor-6292-1000 E0 L3-541-6292-anchor-6292-1000 ok 1499.9999999996817 1 1721327908.4755056
+anchor-6292-1000 E0 L1-501-anchor-6292-1000 ok 1499.9999999996817 1 1736483695.5796483
+anchor-5358-750 E0 L1-501-anchor-5358-750 ok 1499.9999999996817 1 1733058882.0998194
+three-3048 E0 L1-501-three-3048 ok 1499.9999999996817 1 1726060867.8502104
+three-3048 E0 L3-541-3048-three-3048 ok 1499.9999999996817 1 1715672656.5418296
+anchor-5358-750 E0 L3-541-5358-anchor-5358-750 ok 1499.9999999996817 1 1718461965.6119876
+anchor-6292-1000 E0 L2-531-7209-anchor-6292-1000 timeout None None None
+three-3048 E0 L2-531-7209-three-3048 timeout None None None
+anchor-5358-750 E0 L2-531-7209-anchor-5358-750 ok 1298.7572828680827 1 1467466133.3098397
+anchor-6292-1000 E0 L1-502-anchor-6292-1000 timeout None None None
+three-3048 E0 L1-502-three-3048 timeout None None None
+anchor-5358-750 E0 L1-502-anchor-5358-750 timeout None None None
+anchor-6292-1000 E0 L3-542-6292-anchor-6292-1000 timeout None None None
+three-3048 E0 L3-542-3048-three-3048 timeout None None None
+anchor-5358-750 E0 L3-542-5358-anchor-5358-750 timeout None None None
+anchor-6292-1000 E0 L2-532-7209-anchor-6292-1000 timeout None None None
+three-3048 E0 L2-532-7209-three-3048 timeout None None None
+anchor-5358-750 E0 L2-532-7209-anchor-5358-750 timeout None None None
+anchor-6292-1000 E0 L1-503-anchor-6292-1000 timeout None None None
+three-3048 E0 L1-503-three-3048 timeout None None None
+anchor-5358-750 E0 L1-503-anchor-5358-750 timeout None None None
+anchor-6292-1000 E0 L4-551-6292-anchor-6292-1000 timeout None None None
+three-3048 E0 L4-551-3048-three-3048 timeout None None None
+anchor-5358-750 E0 L4-551-5358-anchor-5358-750 timeout None None None

@@ -1,0 +1,10 @@
+{
+  "field_id": "L2-1018-crowding-replay-south-1500",
+  "level": "L2",
+  "seed": 1018,
+  "background": "replay",
+  "case": "south-1500",
+  "rival_03": "[[\"6003\", 500], [\"6210\", 500], [\"6254\", 500]]",
+  "rival_04": "[[\"1079\", 500], [\"3048\", 500], [\"8082\", 500]]",
+  "rival_04_battery_mw": 5
+}

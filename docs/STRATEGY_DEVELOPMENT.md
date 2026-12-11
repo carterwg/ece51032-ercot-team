@@ -1,9 +1,9 @@
 # Step-by-step strategy development guide
 
-The finalized limit is **500 MW per team per submission**. The CLI defaults to
-`configs/rounds/finalized_release_500mw.json`; batch evaluations must explicitly
-use `configs/scoring/dispatch_scoring_rules_500mw.json`. Instructor code stays
-unchanged.
+The limit for Weeks 2 and 3 is **1,500 MW per team per submission**. For Week 2
+Submission 2, follow the [latest instructor rules](../README.md#current-submission-2-rules).
+Examples below that use `dispatch_scoring_rules_500mw.json` reproduce the team's
+historical 500 MW studies.
 
 Use this workflow for each teammate's idea: develop a strategy, generate a legal
 candidate, evaluate it under competition, compare complete campaigns, and preserve
@@ -247,8 +247,8 @@ team-strategy propose \
 
 Inspect `candidate.csv`, `validation.json`, and `manifest.json`. If you change
 parameters, code, or inputs, generate another run rather than editing a frozen
-candidate CSV. The finalized project limit is 500 MW per submission;
-`--budget-mw` can reduce that budget but cannot override the release cap.
+candidate CSV. The selected release sets the per-submission cap.
+`--budget-mw` can reduce that budget within the release cap.
 
 ## 9. Evaluate the candidate with the instructor tools
 
@@ -286,9 +286,15 @@ storage strategies.
 
 ## 10. Handle Submission 2 and weekly resets
 
-Submission 2 proposes **new sites only** against a base load incorporating the
-corresponding joint Submission 1 dispatch. For a local simulation, build its
-base-load package from that S1 evaluation:
+Submission 2 proposes **new sites only**. The current rules retain Submission
+1's awarded sites, run their private generators at full output, and dispatch
+their batteries alongside Submission 2's batteries. For current Week 2 work,
+use the revised instructor CSV and compatible evaluator linked from the
+[latest rules](../README.md#current-submission-2-rules).
+
+The commands below reproduce the earlier fixed-withdrawal carryover. For that
+historical workflow, build the carried base-load package from the matching S1
+evaluation:
 
 ```bash
 ercot-game-batch base-load \
@@ -363,7 +369,7 @@ score, and the fraction of scenarios below the baseline separate. It identifies
 Pareto trade-offs without assigning a weighted composite score or selecting a
 winner automatically.
 
-For the finalized 500 MW per submission, our comparison scale is:
+For the historical 500 MW per submission study, our comparison scale is:
 
 ```text
 Q(S) = 100 * (S - 49.67) / (73.0525 - 49.67)

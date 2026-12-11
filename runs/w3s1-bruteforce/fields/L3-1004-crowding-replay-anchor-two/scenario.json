@@ -1,0 +1,10 @@
+{
+  "field_id": "L3-1004-crowding-replay-anchor-two",
+  "level": "L3",
+  "seed": 1004,
+  "background": "replay",
+  "case": "anchor-two",
+  "rival_03": "[[\"5358\", 1500]]",
+  "rival_04": "[[\"5358\", 1500]]",
+  "rival_04_battery_mw": 5
+}

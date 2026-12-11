@@ -1,0 +1,13 @@
+{
+  "path": "runs/w3s1-bruteforce/bids/anchor-5358-750__E0/team07_week3_sub1.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "team07",
+  "submission_id": null,
+  "row_count": 3,
+  "bus_count": 3,
+  "generator_count": 0,
+  "storage_count": 0,
+  "site_count": 3,
+  "horizon": null
+}

@@ -1,0 +1,178 @@
+{
+  "week": 2,
+  "submission": 1,
+  "bus": "5033",
+  "connection_request_per_team_mw": 1500,
+  "team_count": 10,
+  "generator_per_team_mw": 0,
+  "representative_hours": 120,
+  "trials": [
+    {
+      "rival_battery_power_mw": 5.5,
+      "rival_battery_mwh": 22.0,
+      "our_battery_power_mw": 83.0,
+      "our_battery_mwh": 332.0,
+      "our_awarded_mw": 1499.8347410901372,
+      "score_usd": 54667637908.047195,
+      "class_awarded_mw": 7912.782843061154,
+      "peak_hour_109": {
+        "period": 109,
+        "grid_import_mw": 7806.277844346555,
+        "charge_mw": 0.0,
+        "discharge_mw": 106.50499871459999
+      },
+      "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_batteries__5033__g0_p83/result.json"
+    },
+    {
+      "rival_battery_power_mw": 5.5,
+      "rival_battery_mwh": 22.0,
+      "our_battery_power_mw": 84.0,
+      "our_battery_mwh": 336.0,
+      "our_awarded_mw": 1499.8349335605242,
+      "score_usd": 54666245077.48297,
+      "class_awarded_mw": 7913.7864237164285,
+      "peak_hour_109": {
+        "period": 109,
+        "grid_import_mw": 7806.277845306829,
+        "charge_mw": 0.0,
+        "discharge_mw": 107.5085784096
+      },
+      "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_batteries__5033__g0_p84/result.json"
+    },
+    {
+      "rival_battery_power_mw": 5.5,
+      "rival_battery_mwh": 22.0,
+      "our_battery_power_mw": 84.3,
+      "our_battery_mwh": 337.2,
+      "our_awarded_mw": 1499.83499034908,
+      "score_usd": 54665827193.52529,
+      "class_awarded_mw": 7914.087496674542,
+      "peak_hour_109": {
+        "period": 109,
+        "grid_import_mw": 7806.277844360043,
+        "charge_mw": 0.0,
+        "discharge_mw": 107.8096523145
+      },
+      "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_batteries__5033__g0_p84.3/result.json"
+    },
+    {
+      "rival_battery_power_mw": 5.5,
+      "rival_battery_mwh": 22.0,
+      "our_battery_power_mw": 84.4,
+      "our_battery_mwh": 337.6,
+      "our_awarded_mw": 1500.0,
+      "score_usd": 54671701447.83969,
+      "class_awarded_mw": 7914.352845543825,
+      "peak_hour_109": {
+        "period": 109,
+        "grid_import_mw": 7806.433551776826,
+        "charge_mw": 0.0,
+        "discharge_mw": 107.919293767
+      },
+      "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_batteries__5033__g0_p84.4/result.json"
+    },
+    {
+      "rival_battery_power_mw": 5.5,
+      "rival_battery_mwh": 22.0,
+      "our_battery_power_mw": 85.0,
+      "our_battery_mwh": 340.0,
+      "our_awarded_mw": 1500.0,
+      "score_usd": 54670861447.83969,
+      "class_awarded_mw": 7914.954847003859,
+      "peak_hour_109": {
+        "period": 109,
+        "grid_import_mw": 7806.433345897759,
+        "charge_mw": 0.0,
+        "discharge_mw": 108.5215011061
+      },
+      "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_batteries__5033__g0_p85/result.json"
+    },
+    {
+      "rival_battery_power_mw": 5.5,
+      "rival_battery_mwh": 22.0,
+      "our_battery_power_mw": 90.0,
+      "our_battery_mwh": 360.0,
+      "our_awarded_mw": 1500.0,
+      "score_usd": 54663861447.83969,
+      "class_awarded_mw": 7919.971904438509,
+      "peak_hour_109": {
+        "period": 109,
+        "grid_import_mw": 7806.43200745571,
+        "charge_mw": 0.0,
+        "discharge_mw": 113.5398969828
+      },
+      "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_batteries__5033__g0_p90/result.json"
+    },
+    {
+      "rival_battery_power_mw": 85,
+      "rival_battery_mwh": 340,
+      "our_battery_power_mw": 85.0,
+      "our_battery_mwh": 340.0,
+      "our_awarded_mw": 808.4030240902505,
+      "score_usd": 29464059816.03528,
+      "class_awarded_mw": 8084.030240902501,
+      "peak_hour_109": {
+        "period": 109,
+        "grid_import_mw": 7805.697179245101,
+        "charge_mw": 45.8095046984,
+        "discharge_mw": 324.1425663558
+      },
+      "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_85mw_batteries__5033__g0_p85/result.json"
+    }
+  ],
+  "smallest_tested_full_award": {
+    "rival_battery_power_mw": 5.5,
+    "rival_battery_mwh": 22.0,
+    "our_battery_power_mw": 84.4,
+    "our_battery_mwh": 337.6,
+    "our_awarded_mw": 1500.0,
+    "score_usd": 54671701447.83969,
+    "class_awarded_mw": 7914.352845543825,
+    "peak_hour_109": {
+      "period": 109,
+      "grid_import_mw": 7806.433551776826,
+      "charge_mw": 0.0,
+      "discharge_mw": 107.919293767
+    },
+    "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_batteries__5033__g0_p84.4/result.json"
+  },
+  "matched_5_5_mw": {
+    "our_awarded_mw": 783.5006200638143,
+    "class_awarded_mw": 7835.006200638143,
+    "our_score_usd": 28614571641.87901
+  },
+  "matched_85_mw": {
+    "rival_battery_power_mw": 85,
+    "rival_battery_mwh": 340,
+    "our_battery_power_mw": 85.0,
+    "our_battery_mwh": 340.0,
+    "our_awarded_mw": 808.4030240902505,
+    "score_usd": 29464059816.03528,
+    "class_awarded_mw": 8084.030240902501,
+    "peak_hour_109": {
+      "period": 109,
+      "grid_import_mw": 7805.697179245101,
+      "charge_mw": 45.8095046984,
+      "discharge_mw": 324.1425663558
+    },
+    "result_path": "runs/week2-5033-battery-counter/all_at_5033_with_85mw_batteries__5033__g0_p85/result.json"
+  },
+  "daily_cycle_class_upper_bound_mw": 8084.839711515543,
+  "daily_cycle_equal_award_upper_bound_mw": 808.4839711515543,
+  "source_hourly_standalone_hosting_capacity": "runs/week2-hosting-candidates.4fB39H/results/hosting_capacity_mw.npy",
+  "evaluator": "instructor-ercot-game-0.3+7a402e7",
+  "scenario_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "rules_sha256": "0373aa6fbc2ea23410c067442a834177aadc4d22cbb4e120f354dbaabdddc1f2",
+  "matched_85_independent_daily_feasibility_check": {
+    "physical_upper_bound_class_mw": 8084.839711515543,
+    "tested_feasible_class_mw": 8084.839611515543,
+    "expected_each_mw": 808.4031227544392,
+    "full_day_shed_mwh": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

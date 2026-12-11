@@ -1,0 +1,4 @@
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+{'award': 1500.0, 'bill': 1748764531.81, 'rank': 2, 'score': 53041096916.03, 'class_award': 11803.461419, 'lmp_by_site': '{"6292": 18.59281, "7209": 20.82504, "6197": 17.91295}', 'award_by_site': '{"6292": 1000.0, "7209": 300.0, "6197": 200.0}', 'cuts': 2, 'status': 'ok'}

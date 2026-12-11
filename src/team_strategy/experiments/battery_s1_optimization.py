@@ -9,7 +9,7 @@ from pathlib import Path
 from ..context import scenario_fingerprint
 from ..evaluation.campaign import save_json
 from .battery_s1 import (
-    BUS, CAPACITY_MW, FIELDS, ROOT, BatteryPlan, challenge_fields, execute, read, rival_storage_fields,
+    BUS, CAPACITY_MW, ROOT, BatteryPlan, challenge_fields, execute, load_fields, read, rival_storage_fields,
 )
 
 OUTPUT = ROOT / 'runs/battery-s1-500mw'
@@ -233,7 +233,7 @@ def main():
     args = parser.parse_args()
     if min(args.jobs, args.slots, args.timeout) < 1:
         parser.error('jobs, slots, and timeout must be positive')
-    config = read(ROOT / FIELDS)
+    config = load_fields()
     if args.screen:
         screen(args.output, config)
         return

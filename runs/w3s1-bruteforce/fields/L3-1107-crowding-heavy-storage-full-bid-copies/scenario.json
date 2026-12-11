@@ -1,0 +1,12 @@
+{
+  "field_id": "L3-1107-crowding-heavy-storage-full-bid-copies",
+  "level": "L3",
+  "seed": 1107,
+  "background": "heavy-storage",
+  "case": "full-bid-copies",
+  "rival_one": "rival-07",
+  "rival_one_layout": "[[\"5358\", 850], [\"6292\", 450], [\"6197\", 200]]",
+  "rival_two": "rival-08",
+  "rival_two_layout": "[[\"5358\", 850], [\"6292\", 450], [\"6197\", 200]]",
+  "rival_two_battery_mw": 5
+}

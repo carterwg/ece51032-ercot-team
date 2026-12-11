@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ece51032-team-strategy"
 version = "0.1.0"
-description = "Team strategy framework around the unchanged ERCOT course evaluator"
+description = "Team strategy framework around the ERCOT course evaluator"
 requires-python = ">=3.11"
 dependencies = ["ercot-game>=0.3,<0.4"]
 

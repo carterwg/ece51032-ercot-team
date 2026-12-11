@@ -1,0 +1,189 @@
+{
+  "week": 2,
+  "submission": 1,
+  "bus": "5033",
+  "teams": 10,
+  "connection_request_per_team_mw": 1500,
+  "battery_per_team": {
+    "power_mw": 5.5,
+    "energy_mwh": 22
+  },
+  "representative_hours": 120,
+  "comparison": {
+    "no_batteries": {
+      "our_awarded_mw": 780.627784437277,
+      "class_awarded_mw": 7806.277844372772,
+      "our_score_usd": 28513658767.76845
+    },
+    "only_our_battery": {
+      "our_awarded_mw": 1499.636951529,
+      "class_awarded_mw": 7811.776513188,
+      "our_score_usd": 54768902394.53
+    },
+    "all_ten_batteries": {
+      "our_awarded_mw": 783.5006200638143,
+      "class_awarded_mw": 7835.006200638143,
+      "our_score_usd": 28614571641.87901
+    }
+  },
+  "class_gain_with_all_ten_batteries_mw": 28.728356265371076,
+  "gain_per_team_with_all_ten_batteries_mw": 2.8728356265372668,
+  "peak_hour_class_dispatch": {
+    "period": 109,
+    "grid_import_mw": 7806.277844569143,
+    "charge_mw": 0.0,
+    "discharge_mw": 28.728356069
+  },
+  "peak_day_class_charge_mwh": 256.0381981971,
+  "peak_day_class_discharge_mwh": 256.0381981971,
+  "peak_day_hourly_dispatch": [
+    {
+      "period": 96,
+      "grid_import_mw": 7825.475795151344,
+      "charge_mw": 8.618506820699999,
+      "discharge_mw": 18.148912307499998
+    },
+    {
+      "period": 97,
+      "grid_import_mw": 7828.954957127744,
+      "charge_mw": 8.3129345241,
+      "discharge_mw": 14.3641780345
+    },
+    {
+      "period": 98,
+      "grid_import_mw": 7824.937217296243,
+      "charge_mw": 6.2561316334,
+      "discharge_mw": 16.3251149753
+    },
+    {
+      "period": 99,
+      "grid_import_mw": 7821.318966062044,
+      "charge_mw": 0.6769434584,
+      "discharge_mw": 14.3641780345
+    },
+    {
+      "period": 100,
+      "grid_import_mw": 7824.609116771843,
+      "charge_mw": 4.644037626599999,
+      "discharge_mw": 15.041121492899999
+    },
+    {
+      "period": 101,
+      "grid_import_mw": 7828.367179792644,
+      "charge_mw": 1.082740511,
+      "discharge_mw": 7.7217613565
+    },
+    {
+      "period": 102,
+      "grid_import_mw": 7833.923460127144,
+      "charge_mw": 0.0,
+      "discharge_mw": 1.082740511
+    },
+    {
+      "period": 103,
+      "grid_import_mw": 7841.300023031144,
+      "charge_mw": 6.293822392999999,
+      "discharge_mw": 0.0
+    },
+    {
+      "period": 104,
+      "grid_import_mw": 7863.734556707143,
+      "charge_mw": 28.728356069,
+      "discharge_mw": 0.0
+    },
+    {
+      "period": 105,
+      "grid_import_mw": 7863.734556707143,
+      "charge_mw": 28.728356069,
+      "discharge_mw": 0.0
+    },
+    {
+      "period": 106,
+      "grid_import_mw": 7863.734556707143,
+      "charge_mw": 28.728356069,
+      "discharge_mw": 0.0
+    },
+    {
+      "period": 107,
+      "grid_import_mw": 7842.384286151444,
+      "charge_mw": 8.070355641499999,
+      "discharge_mw": 0.6922701282
+    },
+    {
+      "period": 108,
+      "grid_import_mw": 7806.277844569143,
+      "charge_mw": 0.0,
+      "discharge_mw": 28.728356069
+    },
+    {
+      "period": 109,
+      "grid_import_mw": 7806.277844569143,
+      "charge_mw": 0.0,
+      "discharge_mw": 28.728356069
+    },
+    {
+      "period": 110,
+      "grid_import_mw": 7806.277844569143,
+      "charge_mw": 0.0,
+      "discharge_mw": 28.728356069
+    },
+    {
+      "period": 111,
+      "grid_import_mw": 7821.351926436343,
+      "charge_mw": 0.0176337045,
+      "discharge_mw": 13.6719079063
+    },
+    {
+      "period": 112,
+      "grid_import_mw": 7863.734556707143,
+      "charge_mw": 28.728356069,
+      "discharge_mw": 0.0
+    },
+    {
+      "period": 113,
+      "grid_import_mw": 7863.734556707143,
+      "charge_mw": 28.728356069,
+      "discharge_mw": 0.0
+    },
+    {
+      "period": 114,
+      "grid_import_mw": 7863.734556707143,
+      "charge_mw": 28.728356069,
+      "discharge_mw": 0.0
+    },
+    {
+      "period": 115,
+      "grid_import_mw": 7841.300023032543,
+      "charge_mw": 14.34654433,
+      "discharge_mw": 8.0527219356
+    },
+    {
+      "period": 116,
+      "grid_import_mw": 7833.7000235006435,
+      "charge_mw": 8.618506820699999,
+      "discharge_mw": 9.9246839582
+    },
+    {
+      "period": 117,
+      "grid_import_mw": 7828.367180448144,
+      "charge_mw": 8.0527219356,
+      "discharge_mw": 14.6917421256
+    },
+    {
+      "period": 118,
+      "grid_import_mw": 7823.1957013157435,
+      "charge_mw": 4.1790127444,
+      "discharge_mw": 15.9895120668
+    },
+    {
+      "period": 119,
+      "grid_import_mw": 7819.722085120144,
+      "charge_mw": 4.4981696392,
+      "discharge_mw": 19.7822851572
+    }
+  ],
+  "evaluator": "instructor-ercot-game-0.3+7a402e7",
+  "scenario_sha256": "ff415fd011f7af7c11774d53b68086ccc94089ae6230ff614d97dea2ebbc33b9",
+  "rules_sha256": "0373aa6fbc2ea23410c067442a834177aadc4d22cbb4e120f354dbaabdddc1f2",
+  "run_evidence": "runs/week2-5033-equal-batteries/all_at_5033_with_batteries__5033__g0_p5.5/result.json"
+}

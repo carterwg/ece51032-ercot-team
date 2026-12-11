@@ -10,7 +10,7 @@ from ercot_game.csv_submission import STORAGE_DURATION_HOURS
 
 from ..context import file_fingerprint, scenario_fingerprint
 from ..evaluation.campaign import save_json
-from .battery_s1 import CAPACITY_MW, FIELDS, ROOT, BatteryPlan, read, rival_storage_fields
+from .battery_s1 import CAPACITY_MW, ROOT, BatteryPlan, load_fields, read, rival_storage_fields
 from .battery_s1_optimization import (
     BENCHMARKS, OUTPUT, THRESHOLD, adversarial_fields, capital_cost, prior_fields, stored_results, validation_fields,
 )
@@ -51,7 +51,7 @@ def verified_finding(raw, field, config, rates, ratings, destination):
 
 
 def report(output, candidates, destination, analysis):
-    config = read(ROOT/FIELDS)
+    config = load_fields()
     rates = read(ROOT/config['rules_file'])
     fields = validation_fields(config)
     by_name = {field['name']: field for field in fields}

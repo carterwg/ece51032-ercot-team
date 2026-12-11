@@ -1,0 +1,22 @@
+{
+  "field_id": "C1-310-spread-r5",
+  "set": "spread-r5",
+  "level": "C1",
+  "seed": 310,
+  "kind": "one-crowd-spread",
+  "background": "L1-310",
+  "rival": [
+    [
+      "5192",
+      500
+    ],
+    [
+      "5132",
+      500
+    ],
+    [
+      "5280",
+      500
+    ]
+  ]
+}
