@@ -1,0 +1,8 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+C2-L0-0-two-5358 joint 1499.9999999996817 1.0
+C2-L1-301-two-5358 joint_projection 1499.9999999996817 1.0
+C2-L1-313-two-5358 joint_projection 1499.9999999996817 1.0

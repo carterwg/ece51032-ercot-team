@@ -1,0 +1,21 @@
+{
+  "status": "full",
+  "bill_usd": 1700211095.2752128,
+  "field": "L3-1015-crowding-diversified-full-bid-copies",
+  "field_sha256": "46db0c0c8a04ae96657ec94c10922d79a3a1d282b24abdc298c1fa9282169b68",
+  "layout": [
+    [
+      "3115",
+      200
+    ],
+    [
+      "5358",
+      400
+    ],
+    [
+      "7209",
+      900
+    ]
+  ],
+  "runtime_s": 38.26651837490499
+}

@@ -1,0 +1,21 @@
+{
+  "status": "full",
+  "bill_usd": 1723716753.341093,
+  "field": "L3-1014-crowding-replay-full-bid-copies",
+  "field_sha256": "587a189e527f68b20a6f225e543823d44a8dc642017b378bd786fadba8364d46",
+  "layout": [
+    [
+      "5358",
+      500
+    ],
+    [
+      "6197",
+      350
+    ],
+    [
+      "7209",
+      650
+    ]
+  ],
+  "runtime_s": 18.984948666999117
+}

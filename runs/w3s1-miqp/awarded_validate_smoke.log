@@ -1,0 +1,37 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{'field': 'L0-0', 'signature': '8641e192a4e306f8213eced84149f44ce59cdfe3b5190dc784c051db00bc7c68', 'source': '/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/rival_awards/fields_awarded/L0-0/awards.json', 'control': 'B', 'expected_usd': 1731582099.7221894, 'replay_usd': 1731724183.2124603, 'relative_error': 8.205414591294779e-05, 'control_status': 'full', 'b_status': 'full', 'b_replay_usd': 1731724183.2124603, 'b_cut': None, 'b_day': None, 'status': 'validated', 'rival_award_mw': 13500.0, 'runtime_s': 71.37533379194792}
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/awarded_workers.py", line 199, in awarded_exact
+    d = _dispatch_plans(ARTIFACT, plans, tuple(range(HOURS)),
+                        storage_boundary_mode=rules().storage_boundary_mode,
+                        storage_wall_time_limit_seconds=180, storage_solver_backend="gurobi")
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/ercot-connection-game/src/ercot_game/batch_evaluation.py", line 1292, in _dispatch_plans
+    dispatch = evaluate_plans_with_prepared_dcopf(
+        artifact_dir, adapter_plans, period_indices=source_periods, **optional
+    )
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/ercot-connection-game/tools/activsg2000/plan_adapter.py", line 507, in evaluate_plans_with_prepared_dcopf
+    return _evaluate_batch_with_central_storage(
+        artifact_dir,
+    ...<12 lines>...
+        storage_boundary_mode=storage_boundary_mode,
+    )
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/ercot-connection-game/tools/activsg2000/plan_adapter.py", line 823, in _evaluate_batch_with_central_storage
+    horizon_result = solve_prepared_horizon_benders(**horizon_kwargs)
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/ercot-connection-game/tools/activsg2000/dcopf.py", line 3932, in solve_prepared_horizon_benders
+    result = solve_dcopf_horizon_benders(
+        periods=compact_periods,
+    ...<13 lines>...
+        storage_cycle_hours=storage_cycle_hours,
+    )
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/ercot-connection-game/tools/activsg2000/dcopf.py", line 2632, in solve_dcopf_horizon_benders
+    return _solve_dcopf_horizon_benders_multi(
+        periods=periods,
+    ...<15 lines>...
+        storage_cycle_hours=storage_cycle_hours,
+    )
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/ercot-connection-game/tools/activsg2000/dcopf.py", line 3327, in _solve_dcopf_horizon_benders_multi
+    master.addRow(lower, upper, len(coefficients), list(coefficients), list(coefficients.values()))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

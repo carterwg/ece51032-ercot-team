@@ -1,0 +1,7 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+team07,w3-s1-0001,5358,650,0,0,0
+team07,w3-s1-0002,6292,325,0,0,0
+team07,w3-s1-0003,6197,225,0,0,0
+team07,w3-s1-0004,6254,125,0,0,0
+team07,w3-s1-0005,6102,100,0,0,0
+team07,w3-s1-0006,7080,75,0,0,0

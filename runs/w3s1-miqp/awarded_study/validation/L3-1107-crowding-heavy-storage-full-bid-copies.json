@@ -1,0 +1,17 @@
+{
+  "field": "L3-1107-crowding-heavy-storage-full-bid-copies",
+  "signature": "053b1602cdb6b7f169de950cf56c02be6baf42f92cd14df28a3b89c458ab7393",
+  "source": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/exact/610d7e82a3f317/L3-1107-crowding-heavy-storage-full-bid-copies.json",
+  "control": "B",
+  "expected_usd": 1735104391.1282427,
+  "replay_usd": 1735381129.1067648,
+  "relative_error": 0.00015949356127334497,
+  "control_status": "full",
+  "b_status": "full",
+  "b_replay_usd": 1735381129.1067648,
+  "b_cut": null,
+  "b_day": null,
+  "status": "validated",
+  "rival_award_mw": 13500,
+  "runtime_s": 31.333739958005026
+}

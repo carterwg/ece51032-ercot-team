@@ -1,0 +1,13 @@
+{
+  "path": "runs/w3s1-miqp/awarded_study/fallback.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "team07",
+  "submission_id": null,
+  "row_count": 6,
+  "bus_count": 6,
+  "generator_count": 0,
+  "storage_count": 0,
+  "site_count": 6,
+  "horizon": 120
+}

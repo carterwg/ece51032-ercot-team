@@ -1,0 +1,147 @@
+exact bc24c8065e0724 L0-0 joint bill=1767.754M rank=2 alpha=1.000000
+exact bc24c8065e0724 L3-1014-crowding-replay-full-bid-copies joint bill=1781.414M rank=3 alpha=1.000000
+exact bc24c8065e0724 L3-1015-crowding-diversified-full-bid-copies joint bill=1778.271M rank=4 alpha=1.000000
+exact 610d7e82a3f317 L3-1015-crowding-diversified-full-bid-copies joint bill=1739.911M rank=1 alpha=1.000000
+exact 610d7e82a3f317 L0-0 joint bill=1731.582M rank=1 alpha=1.000000
+exact 610d7e82a3f317 L3-1014-crowding-replay-full-bid-copies joint bill=1742.209M rank=1 alpha=1.000000
+exact bc24c8065e0724 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1778.072M rank=3 alpha=1.000000
+exact 610d7e82a3f317 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1735.104M rank=1 alpha=1.000000
+exact 31935b99657475 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1749.974M rank=2 alpha=1.000000
+exact 31935b99657475 L0-0 joint bill=1751.867M rank=2 alpha=1.000000
+exact 31935b99657475 L3-1015-crowding-diversified-full-bid-copies joint bill=1757.407M rank=2 alpha=1.000000
+exact 31935b99657475 L3-1014-crowding-replay-full-bid-copies joint bill=1760.346M rank=2 alpha=1.000000
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+exact 30c5c4f8685219 L3-1015-crowding-diversified-full-bid-copies joint bill=1706.179M rank=1 alpha=1.000000
+exact 018d0e07181998 L3-1015-crowding-diversified-full-bid-copies joint bill=1699.326M rank=1 alpha=1.000000
+exact 30c5c4f8685219 L3-1014-crowding-replay-full-bid-copies joint bill=1715.385M rank=1 alpha=1.000000
+exact 018d0e07181998 L3-1014-crowding-replay-full-bid-copies joint bill=1696.833M rank=1 alpha=1.000000
+exact 30c5c4f8685219 L0-0 joint bill=1706.550M rank=1 alpha=1.000000
+exact 018d0e07181998 L0-0 joint bill=1705.573M rank=1 alpha=1.000000
+exact d8e778059bfdf4 L3-1015-crowding-diversified-full-bid-copies joint bill=1912.066M rank=8 alpha=1.000000
+exact 018d0e07181998 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1707.559M rank=1 alpha=1.000000
+exact d8e778059bfdf4 L3-1014-crowding-replay-full-bid-copies joint bill=1908.317M rank=8 alpha=1.000000
+exact d8e778059bfdf4 L0-0 joint bill=1914.847M rank=6 alpha=1.000000
+exact 30c5c4f8685219 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1717.320M rank=1 alpha=1.000000
+exact b9ac3040c70bff L3-1015-crowding-diversified-full-bid-copies joint bill=1883.436M rank=8 alpha=1.000000
+exact b9ac3040c70bff L3-1014-crowding-replay-full-bid-copies joint bill=1860.678M rank=8 alpha=1.000000
+exact b9ac3040c70bff L0-0 joint bill=1866.324M rank=6 alpha=1.000000
+exact d8e778059bfdf4 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1931.363M rank=7 alpha=1.000000
+exact 168bc21eb2fb19 L3-1014-crowding-replay-full-bid-copies joint bill=1694.092M rank=1 alpha=1.000000
+exact 168bc21eb2fb19 L3-1015-crowding-diversified-full-bid-copies joint bill=1697.347M rank=1 alpha=1.000000
+exact b9ac3040c70bff L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1900.928M rank=6 alpha=1.000000
+exact 168bc21eb2fb19 L0-0 joint bill=1701.550M rank=1 alpha=1.000000
+exact 81b18c081ac373 L3-1014-crowding-replay-full-bid-copies joint bill=1874.527M rank=8 alpha=1.000000
+exact 81b18c081ac373 L3-1015-crowding-diversified-full-bid-copies joint bill=1890.027M rank=8 alpha=1.000000
+exact 81b18c081ac373 L0-0 joint bill=1885.461M rank=6 alpha=1.000000
+exact 168bc21eb2fb19 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1705.783M rank=1 alpha=1.000000
+exact ba13505435ae9a L3-1015-crowding-diversified-full-bid-copies joint bill=1687.734M rank=1 alpha=1.000000
+exact ba13505435ae9a L3-1014-crowding-replay-full-bid-copies joint bill=1683.370M rank=1 alpha=1.000000
+exact 81b18c081ac373 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1911.025M rank=6 alpha=1.000000
+exact ba13505435ae9a L0-0 joint bill=1682.926M rank=1 alpha=1.000000
+exact d203a24256cf6e L3-1015-crowding-diversified-full-bid-copies joint bill=1684.345M rank=1 alpha=1.000000
+exact d203a24256cf6e L3-1014-crowding-replay-full-bid-copies joint bill=1685.069M rank=1 alpha=1.000000
+exact ba13505435ae9a L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1692.720M rank=1 alpha=1.000000
+exact d203a24256cf6e L0-0 joint bill=1681.142M rank=1 alpha=1.000000
+exact 9cc36cc701621a L3-1014-crowding-replay-full-bid-copies joint bill=1684.015M rank=1 alpha=1.000000
+exact d203a24256cf6e L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1692.009M rank=1 alpha=1.000000
+exact 9cc36cc701621a L3-1015-crowding-diversified-full-bid-copies joint bill=1683.658M rank=1 alpha=1.000000
+exact 9cc36cc701621a L0-0 joint bill=1680.051M rank=1 alpha=1.000000
+exact 612926de824bc5 L3-1014-crowding-replay-full-bid-copies joint bill=1677.972M rank=1 alpha=1.000000
+exact 612926de824bc5 L3-1015-crowding-diversified-full-bid-copies joint bill=1679.975M rank=1 alpha=1.000000
+exact 9cc36cc701621a L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1691.593M rank=1 alpha=1.000000
+exact 612926de824bc5 L0-0 joint bill=1682.729M rank=1 alpha=1.000000
+exact a21babee587a05 L3-1014-crowding-replay-full-bid-copies joint bill=1680.560M rank=1 alpha=1.000000
+exact a21babee587a05 L3-1015-crowding-diversified-full-bid-copies joint bill=1681.390M rank=1 alpha=1.000000
+exact 612926de824bc5 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1690.087M rank=1 alpha=1.000000
+exact a21babee587a05 L0-0 joint bill=1682.452M rank=1 alpha=1.000000
+exact 1f8525e0a20f40 L3-1014-crowding-replay-full-bid-copies joint bill=1708.756M rank=1 alpha=1.000000
+exact 1f8525e0a20f40 L3-1015-crowding-diversified-full-bid-copies joint bill=1706.571M rank=1 alpha=1.000000
+exact 1f8525e0a20f40 L0-0 joint bill=1710.310M rank=1 alpha=1.000000
+exact a21babee587a05 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1692.022M rank=1 alpha=1.000000
+exact 1f8525e0a20f40 L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1709.178M rank=1 alpha=1.000000
+exact 51b67f6730a67f L3-1015-crowding-diversified-full-bid-copies joint bill=1681.733M rank=1 alpha=1.000000
+exact 51b67f6730a67f L3-1014-crowding-replay-full-bid-copies joint bill=1679.177M rank=1 alpha=1.000000
+exact 22cb27c443f1ff L3-1015-crowding-diversified-full-bid-copies joint bill=1769.301M rank=5 alpha=1.000000
+exact 51b67f6730a67f L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1690.462M rank=1 alpha=1.000000
+exact 22cb27c443f1ff L3-1014-crowding-replay-full-bid-copies joint bill=1683.287M rank=1 alpha=1.000000
+exact 51b67f6730a67f L0-0 joint bill=1688.951M rank=1 alpha=1.000000
+exact 22cb27c443f1ff L0-0 joint bill=1685.622M rank=1 alpha=1.000000
+exact 4c814becbd14ba L3-1015-crowding-diversified-full-bid-copies joint bill=1680.431M rank=1 alpha=1.000000
+exact 4c814becbd14ba L3-1014-crowding-replay-full-bid-copies joint bill=1681.568M rank=1 alpha=1.000000
+exact 4c814becbd14ba L0-0 joint bill=1684.249M rank=1 alpha=1.000000
+exact 22cb27c443f1ff L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1787.967M rank=6 alpha=1.000000
+exact 4c814becbd14ba L3-1107-crowding-heavy-storage-full-bid-copies joint bill=1690.143M rank=1 alpha=1.000000
+iter 1 B-K3-beta0 500MW optimal (('3042', 475), ('5358', 250), ('7209', 775)) improvement=-136052755.2021613 accepted=False
+iter 1 B-K3-beta0.25 500MW optimal (('3042', 500), ('5358', 250), ('7209', 750)) improvement=-182416311.47591352 accepted=False
+iter 1 B-K4-beta0 500MW optimal (('1017', 300), ('3042', 450), ('5358', 250), ('7076', 500)) improvement=37003999.10894489 accepted=True
+iter 1 B-K4-beta0.25 500MW optimal (('1017', 300), ('3042', 500), ('5358', 250), ('7076', 450)) improvement=-153696348.56895614 accepted=False
+iter 1 B-K6-beta0 500MW optimal (('1017', 300), ('1047', 400), ('3042', 200), ('3115', 75), ('5358', 250), ('7076', 275)) improvement=31693907.41602397 accepted=True
+iter 1 B-K6-beta0.25 500MW optimal (('1017', 300), ('1047', 375), ('3042', 175), ('3115', 125), ('5358', 250), ('7076', 275)) improvement=25212191.724178314 accepted=True
+iter 1 B-K15-beta0 500MW optimal (('1017', 300), ('1033', 50), ('1047', 375), ('3042', 200), ('3115', 75), ('5358', 250), ('7076', 250)) improvement=27980593.873215675 accepted=True
+iter 1 B-K15-beta0.25 500MW optimal (('1017', 300), ('1047', 375), ('3042', 175), ('3115', 125), ('5358', 250), ('7076', 275)) improvement=25212191.724178314 accepted=True
+iter 1 rival09-K3-beta0 500MW optimal (('1017', 300), ('1047', 625), ('7076', 575)) improvement=42587833.39465356 accepted=True
+iter 1 rival09-K3-beta0.25 500MW optimal (('1047', 625), ('3042', 300), ('7076', 575)) improvement=68778772.16268921 accepted=True
+iter 1 rival09-K4-beta0 500MW optimal (('1017', 300), ('1047', 625), ('3115', 100), ('7079', 475)) improvement=68325431.32536411 accepted=True
+iter 1 rival09-K4-beta0.25 500MW optimal (('1017', 300), ('1047', 625), ('3115', 125), ('7079', 450)) improvement=64449855.046262026 accepted=True
+iter 1 rival09-K6-beta0 500MW optimal (('1017', 300), ('1033', 75), ('1047', 625), ('3042', 75), ('3115', 75), ('7079', 350)) improvement=70399071.04995656 accepted=True
+iter 1 rival09-K6-beta0.25 500MW optimal (('1017', 300), ('1033', 50), ('1047', 600), ('3042', 50), ('3115', 100), ('7076', 400)) improvement=69721389.20049906 accepted=True
+iter 1 rival09-K15-beta0 500MW optimal (('1017', 300), ('1033', 50), ('1047', 125), ('1048', 500), ('3042', 75), ('3115', 75), ('7079', 300), ('7208', 75)) improvement=71428105.99606133 accepted=True
+iter 1 rival09-K15-beta0.25 500MW optimal (('1017', 300), ('1033', 50), ('1047', 75), ('1048', 500), ('3042', 75), ('3115', 100), ('7079', 400)) improvement=69819688.6273706 accepted=True
+sensitivities L3-1014-crowding-replay-full-bid-copies 22cb27c443f1ff 75 columns in 210.9s (step min/max 100/100)
+sensitivities L3-1014-crowding-replay-full-bid-copies 168bc21eb2fb19 75 columns in 214.8s (step min/max 100/100)
+sensitivities L3-1015-crowding-diversified-full-bid-copies 168bc21eb2fb19 75 columns in 225.6s (step min/max 100/100)
+sensitivities L3-1015-crowding-diversified-full-bid-copies 22cb27c443f1ff 75 columns in 225.6s (step min/max 100/100)
+sensitivities L0-0 22cb27c443f1ff 75 columns in 331.4s (step min/max 100/100)
+sensitivities L0-0 168bc21eb2fb19 75 columns in 411.7s (step min/max 100/100)
+sensitivities L3-1014-crowding-replay-full-bid-copies 30c5c4f8685219 75 columns in 219.1s (step min/max 100/100)
+sensitivities L3-1107-crowding-heavy-storage-full-bid-copies 22cb27c443f1ff 75 columns in 451.7s (step min/max 100/100)
+sensitivities L3-1015-crowding-diversified-full-bid-copies 30c5c4f8685219 75 columns in 229.7s (step min/max 100/100)
+sensitivities L0-0 30c5c4f8685219 75 columns in 426.2s (step min/max 100/100)
+sensitivities L3-1014-crowding-replay-full-bid-copies 018d0e07181998 75 columns in 239.4s (step min/max 100/100)
+sensitivities L3-1107-crowding-heavy-storage-full-bid-copies 168bc21eb2fb19 75 columns in 497.6s (step min/max 100/100)
+sensitivities L3-1015-crowding-diversified-full-bid-copies 018d0e07181998 75 columns in 260.2s (step min/max 100/100)
+sensitivities L3-1107-crowding-heavy-storage-full-bid-copies 30c5c4f8685219 75 columns in 506.9s (step min/max 100/100)
+sensitivities L0-0 018d0e07181998 75 columns in 543.6s (step min/max 100/100)
+sensitivities L3-1014-crowding-replay-full-bid-copies 1f8525e0a20f40 76 columns in 288.7s (step min/max 100/100)
+sensitivities L3-1107-crowding-heavy-storage-full-bid-copies 018d0e07181998 75 columns in 581.7s (step min/max 100/100)
+sensitivities L3-1015-crowding-diversified-full-bid-copies 1f8525e0a20f40 76 columns in 334.3s (step min/max 100/100)
+sensitivities L0-0 1f8525e0a20f40 76 columns in 528.9s (step min/max 100/100)
+sensitivities L3-1014-crowding-replay-full-bid-copies ba13505435ae9a 76 columns in 262.3s (step min/max 100/100)
+sensitivities L3-1107-crowding-heavy-storage-full-bid-copies 1f8525e0a20f40 76 columns in 512.8s (step min/max 100/100)
+sensitivities L3-1015-crowding-diversified-full-bid-copies ba13505435ae9a 76 columns in 272.7s (step min/max 100/100)
+sensitivities L0-0 ba13505435ae9a 76 columns in 471.9s (step min/max 100/100)
+sensitivities L3-1107-crowding-heavy-storage-full-bid-copies ba13505435ae9a 76 columns in 399.6s (step min/max 100/100)

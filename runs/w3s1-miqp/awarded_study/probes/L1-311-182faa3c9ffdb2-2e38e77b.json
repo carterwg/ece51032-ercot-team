@@ -1,0 +1,22 @@
+{
+  "signature": "5da2dd8fad902dc1d18e9b2ba4a805740e2f1867f2efb2f3e8e8b1f8c436495d",
+  "field": "L1-311",
+  "layout": [
+    [
+      "1047",
+      800
+    ],
+    [
+      "5358",
+      575
+    ],
+    [
+      "6197",
+      125
+    ]
+  ],
+  "column_count": 0,
+  "status": "full",
+  "bill_usd": 1729556526.586657,
+  "runtime_s": 38.867523750057444
+}

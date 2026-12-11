@@ -1,0 +1,2427 @@
+2026-12-10T20:08:24.825195Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.linear.app/.well-known/oauth-protected-resource/mcp\", scope=\"read write\"" })
+2026-12-10T20:08:24.834358Z  WARN codex_mcp_startup: MCP server unavailable server_name="linear" reason="authentication required; sign in to the MCP server"
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0-alpha.17
+--------
+workdir: /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+model: gpt-6.2-sol
+provider: openai
+approval: on-request
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a26192-3c1d-71f0-ae8a-26b7bbc06e94
+--------
+user
+Setup facts: worktree /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp (branch w3s1-miqp). Main checkout (read-only) /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team. Python: /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/.venv/bin/python; CLIs in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/.venv/bin/. Read runs/w3s1-bruteforce and runs/w3s1-headtohead from /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/ by absolute path. Main brief: notes/W3S1_bill_MIQP_codex_note.md. Your task is the addendum below.
+
+# Addendum: deterministic per-scenario runs (Saket asked, Dec 10)
+
+Another Codex process is ALREADY running the expected-value study in this worktree
+(code: analysis/week3/w3s1_miqp/, outputs: runs/w3s1-miqp/). Do not stop, restart or
+modify it, and do not edit any existing file under analysis/week3/w3s1_miqp/ or
+runs/w3s1-miqp/ (except inside runs/w3s1-miqp/deterministic/). Import its modules
+read-only and reuse its cached data (screen/, exact/, coefficient files) when present;
+compute what is missing yourself.
+
+- New code: analysis/week3/w3s1_miqp_det/. Outputs: runs/w3s1-miqp/deterministic/.
+- Use at most 3 parallel workers (the other process uses the rest of the 10 cores).
+- Same assumptions A1-A6 and same constraints as the main brief (notes/W3S1_bill_MIQP_codex_note.md).
+
+Tasks:
+1. Per-scenario optimum: for each scenario s (L0-0, the 6 L1 fields, the one-crowd fields),
+   solve the same MIQP with p_s = 1 for that scenario only (c and Q from that scenario's
+   own lambda0/Gamma, not averaged), for K = 3 and K = 6, with the same trust-region
+   exact-check loop (max 2 iterations each). Skip fields infeasible at full award (A1)
+   and list them.
+2. Cross-evaluation: evaluate every per-scenario optimal layout, plus the expected-value
+   winners (from runs/w3s1-miqp/ when available) and finalists A (5358x850/6292x450/6197x200)
+   and B (5358x750/7209x400/6197x350), exactly in every scenario (fast dispatch runs).
+   Build a layout x scenario matrix of bill, rank and regret (bill minus best bill found
+   for that scenario). Save it as CSV.
+3. Report (runs/w3s1-miqp/deterministic/report.md): buses that recur across per-scenario
+   optima; layout with the lowest maximum regret; lowest worst-case bill (minimax); best
+   average bill; how these compare with the expected-value pick and with A and B.
+4. Optional if time allows: minimax-regret MIQP, min z s.t. z >= bill_s(m) - best_s for all s
+   (bill linearized), same constraints.
+5. Gate: any layout you put forward must keep the full award in the three
+   "two rivals on our largest bus" fields on the full course evaluator (timeout 1800 s;
+   a timeout is unresolved, not a cut).
+
+Never upload, never push, never touch submissions/. Stop computing by 8:45 PM US Eastern
+and finish the report by 9:15 PM Eastern; partial results are better than none.
+
+codex
+I’ll read the handoff, the MIQP brief, and the existing run artifacts first, then set up the deterministic study in its own directory without touching the expected-value run.
+exec
+/bin/zsh -lc 'date; git status --short; cat CLOUD_HANDOFF.md notes/W3S1_bill_MIQP_codex_note.md' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+exec
+/bin/zsh -lc 'rg --files --hidden analysis/week3/w3s1_miqp runs/w3s1-miqp "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce" "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead" | head -100' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ succeeded in 254ms:
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/results.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/field_manifest.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/summarize.py
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/cross.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/own.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/headtohead.py
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/requeue.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/summary.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/summary.md
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/requeue_AB.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/pilot_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/promoted_exact_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/equipment_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/baseline_feasibility.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/final_copier_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/refinement_candidates.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/crowding_followup_retry.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/early_candidates.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/baseline_feasibility.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/final_holdout_summary.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/corridor_correlations_120h.npz
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/refinement_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/results.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/hedge_promoted_summary.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/validation_hedges.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_pilot_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/replay_all_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/validation_proxy.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_pilot.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/monolithic_candidates.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/typical_candidates.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_round_b.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_pilot_candidates.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/targeted_candidates.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/corridor_correlations.npz
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_pilot2.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fresh_promoted_summary.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/anchor-5358-750_checker.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_round_a.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/crowding_followup_extreme_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/layouts_120h.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/final_full_rule.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_pilot2.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/validation_proxy_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_round_a.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/layouts.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_round_a_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/validation_proxy.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_pilot.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/final_baseline_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/crowding_followup_retry_timeouts_fields.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_numerics_retry.log
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/proxy_round_b.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/screen_hours.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/round_b_final_summary.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-008.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/seed.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-009.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/scenario.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-001.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-002.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-003.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-007.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-006.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-004.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C2-L1-301-two-6161/team-005.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-008.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/seed.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-009.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/scenario.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-001.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-002.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-003.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-007.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-006.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-004.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-203/team-005.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-008.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/seed.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-009.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/scenario.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-001.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-002.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-003.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-007.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-006.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-004.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/L0-202/team-005.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-008.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/seed.json
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-009.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-001.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-002.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-003.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-007.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-006.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-004.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/fields/L2-531-7209-hedge-5358-100/team-005.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C1-313-spread-r5/team-008.csv
+/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/fields/C1-313-spread-r5/seed.json
+
+ succeeded in 774ms:
+Thu Dec 10 15:08:33 EST 2026
+?? analysis/week3/
+?? notes/W3S1_bill_MIQP_codex_note.md
+?? notes/W3S1_bill_MIQP_deterministic_addendum.md
+# ERCOT team project: cloud handoff
+
+**State recorded:** November 25, 2026. Update this note when new official feedback or a selected submission changes the state below. This document is for a fresh Codex Cloud workspace; it does not assume access to the previous local chat, Mac, `Downloads/`, or uncommitted solver outputs.
+
+## Where to start
+
+- GitHub repository: `carterwg/ece51032-ercot-team`, working branch **`Saket`**. Check the branch and pull its latest commits before running an analysis. The course code in `ercot-connection-game/` is already tracked in this repository.
+- Read [README.md](README.md) for setup, [the post-W1S1 findings](notes/saket_findings_after_w1s1_results.md) for the current analysis, and [the finalized release](configs/rounds/finalized_release_500mw.json) plus [matching rules](configs/scoring/dispatch_scoring_rules_500mw.json) for the team-specific 500 MW cap.
+- [The official evaluation guide](notes/OFFICIAL_EVALUATION.md) explains the carryover, dispatch, and scoring process. Its imported course example still says **1,000 MW**; use our finalized 500 MW release for this project. [The older project-state note](notes/current_state_of_project.md) also contains pre-result and 1,000 MW claims and should not guide a new submission.
+- Treat public results, reconstructed rivals, and modeled counterfactuals as three different evidence levels. A numerical match to public bus totals does not reveal the original private CSVs.
+
+## Actual result and current task
+
+Week 1 is practice and excluded from the final game score. The four scored rounds are Week 2 Submissions 1 and 2 and Week 3 Submissions 1 and 2. Weeks 1–2 do not charge for grid energy; Week 3 does. Within each week, Submission 1 sites become fixed **hourly net grid withdrawal** in the Submission 2 base. They are not scored again in Submission 2; each new submission may request up to 500 MW and must use new site IDs. The system resets to the representative base between weeks.
+
+The instructor's Week 1 Submission 1 (W1S1) announcement says **9 of 10 teams submitted**, every submitting team requested 500 MW, and 4,355.4 of 4,500 MW was allocated. Our private feedback: **rank 3/9**, **$17.930B**, and **500/500 MW** allocated. Our actual site was 500 MW at bus `6141`, generator 97 MW, storage 99 MW / 396 MWh. The original submitted CSV is archived at [our W1S1 CSV](submissions/week1/team07_week1_sub1.csv). Preserve this archive; its historical `team_id` format differs from the `team07` label used by the local reconstruction.
+
+The next immediate decision is **Week 1 Submission 2 (W1S2)**. The class announcement gave **Sunday, November 29, 2026, 11:59 p.m.** as its deadline; verify the live course portal before upload. Submit **only new sites**, with site IDs not used in W1S1. A new site may use the same bus as an earlier one. The announcement says to run `ercot-game-check-csv` on the exact file and confirm `VALID`, then have one team member upload one UTF-8 CSV named `teamXX_week1_sub2.csv`, using `teamXX` in every `team_id` cell. Confirm the exact team ID and portal requirements against the current course instructions; the archived W1S1 CSV is not a template for that ID format.
+
+No final W1S2 CSV is identified in this handoff. Do not mistake a modeled candidate for a selected or uploaded plan.
+
+## What our W1S1 analysis established
+
+The instructor's [public installation CSV](analysis/w1s1_public_reconstruction/new_installations_by_bus_w1s1.csv) and [interactive map](analysis/w1s1_public_reconstruction/grid_map_w1s1.svg) are committed here. The CSV has **post-allocation totals at each bus across all teams**. It contains no team or site IDs. Our [reconstruction](analysis/w1s1_public_reconstruction/results/s1_baseline.json) uses eight inferred rival plans plus ours. It matches the published 4,355.4 MW class total, bus totals to rounding, and the published score order/precision. It is a strong **working hypothesis**, not a unique identification of rival bids. Its modeled generator operating cost for us also differs slightly from the private feedback.
+
+The inferred first-place plan is 25 sites of 20 MW, each with 1 MW local generation. Its modeled score is $18.211B. Our submitted site scored $17.930B. In that reconstructed field, a **500 MW grid-only** request at bus `6141` would have received only **418.914 MW** and scored $15.301B. A C500/G1/no-storage request would have received **499.742 MW** and scored $18.252B. These are jointly reallocated model counterfactuals, not alternate historical results. The [36-case retrospective](analysis/w1s1_public_reconstruction/results/s1_36_case_audit.json) explains why the earlier equipment sizing protected full admission yet spent too much capital for this realized field.
+
+The editable [ten-team S1 runner](analysis/w1s1_public_reconstruction/run_my_ten_team_s1.py) models eight inferred rivals, an imaginary tenth team that copies the 25 × 20 MW inferred leader, and an editable `OUR_SUBMISSION_CSV` string for `team07`. It prints the score, rank, and allocated MW for all ten teams. It is a scenario tool, not a prediction that the absent team will choose that plan.
+
+For W1S2, one conditional simulation carries the **reconstructed** S1 hourly net withdrawals into the base and lets rivals repeat their S1 methods. In that field, only about **99 MW** of new class load is admitted; repeating our G97/P99 S1 plan receives zero. A new single C500/G500/no-storage site at `6141` receives **500 MW** and scores **$17.259B**. See the [repeat field](analysis/w1s1_public_reconstruction/results/s2_repeat.json) and [G500 candidate](analysis/w1s1_public_reconstruction/results/s2_g500_6141.json). This is the strongest completed candidate in that specific repeat-rival field, **not** a proved optimum or guaranteed real W1S2 award. Other later S2 sweeps use different rival assumptions. The [five-site study](analysis/w1s1_public_reconstruction/results/s2_five_site_location_report.md) also found score sensitivity to which site ID is assigned to which bus, so retain the exact CSV mapping when comparing a result.
+
+The W1S1 map exposes average bus LMPs, but Weeks 1–2 do not bill energy. The [post-result note](notes/saket_findings_after_w1s1_results.md) contains a labeled Week-3-style hourly-LMP counterfactual; do not apply a simple map-average LMP as an actual Week 1 charge.
+
+## Repository map
+
+| Path | Purpose |
+| --- | --- |
+| [`analysis/w1s1_public_reconstruction/`](analysis/w1s1_public_reconstruction/) | Committed public files, reconstruction scripts, counterfactual runners, compact result JSON/CSV. |
+| [`analysis/carter_week1_material/bus_screening_metrics.csv`](analysis/carter_week1_material/bus_screening_metrics.csv) | Earlier bus screening; a standalone screen, not a guarantee of multi-team admission or score. |
+| [`analysis/carter_week1_material/hosting_capacity_all_buses.csv`](analysis/carter_week1_material/hosting_capacity_all_buses.csv) | Standalone hosting-capacity estimates on the earlier base. |
+| [`notes/saket_findings_after_w1s1_results.md`](notes/saket_findings_after_w1s1_results.md) | Detailed interpretation, numeric results, caveats, and reproduction commands. |
+| [`configs/rounds/finalized_release_500mw.json`](configs/rounds/finalized_release_500mw.json) | Active team release: 500 MW cap and carryover contract. |
+| [`configs/scoring/dispatch_scoring_rules_500mw.json`](configs/scoring/dispatch_scoring_rules_500mw.json) | Matching score settings. |
+| [`submissions/`](submissions/) | Deliberately selected/archived submission files; inspect before assuming a candidate was submitted. |
+| [`ercot-connection-game/`](ercot-connection-game/) | Full imported instructor evaluator and synthetic scenario package. |
+| [`runs/`](runs/) | Generated raw runs, ignored by Git and absent from a fresh Cloud checkout. |
+
+## Fresh Cloud environment and reproducibility
+
+Use **this GitHub repository and the `Saket` branch** in a Codex Cloud environment. A separate copy of the repo is unnecessary. A named, reusable Cloud environment is useful for work across desktop, web, and mobile; the existing desktop project may also work with the default environment when its GitHub repo is connected. The [official Cloud environment guide](https://learn.chatgpt.com/docs/environments/cloud-environments) describes the setup. During setup, have Codex use Python 3.11 or newer and run the commands below from the team repository root. The environment needs access to the private GitHub repo and Python package installation. It does not need the Mac's Box folder path.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ./ercot-connection-game
+python -m pip install -e '.[test,plot]'
+python -m pytest -q
+```
+
+To rerun the editable ten-team S1 scenario, edit only `OUR_SUBMISSION_CSV` in [the runner](analysis/w1s1_public_reconstruction/run_my_ten_team_s1.py), then run:
+
+```bash
+.venv/bin/python analysis/w1s1_public_reconstruction/run_my_ten_team_s1.py
+```
+
+The [post-result note](notes/saket_findings_after_w1s1_results.md#scope-and-reproduction) has the baseline and W1S2 commands. They regenerate data under ignored `runs/`, which can be compute-intensive. Prefer the committed compact result files for initial reading. The course engine evaluates 120 representative hourly periods (five weighted days), not a single-hour proxy.
+
+For an actual submission, use the exact seven-column header:
+
+```text
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+```
+
+For a four-hour battery, `storage_energy_mwh = 4 × storage_power_mw`; generator capacity cannot exceed connection capacity. The 500 MW limit is on the team's total connection capacity **in that submission**. Validate the final exported file with the course checker and the current team rules, and inspect the CSV itself before upload. Candidate generation or simulation does **not** upload anything to the course portal.
+
+## Working across Cloud tasks
+
+The durable state is Git, not a specific Cloud task's virtual machine. Commit and push any selected CSV, updated interpretation, and compact evidence to `Saket` (or a review branch agreed with the team); check for newer remote changes before pushing. `runs/` and `.venv/` are ignored. Local `Downloads/` files and this chat's screenshots are unavailable in a fresh Cloud task unless committed or reattached. The actual W1S1 feedback values and course announcement from those screenshots are recorded above, while the public CSV/SVG are in Git. Later private instructor feedback or a new official S2 base must be provided to the Cloud task when received. Revisit the original Cloud task to continue its uncommitted work; a new task has its own workspace. See [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud).
+
+Suggested first Cloud prompt:
+
+> Work in `carterwg/ece51032-ercot-team` on branch `Saket`. Read `AGENTS.md` and `CLOUD_HANDOFF.md`, check the latest commit and environment, and summarize the actual W1S1 result versus inferred rivals. Then help evaluate W1S2 candidates using the finalized 500 MW rules and new site IDs. Treat the reconstructed S2 base as conditional until official S2 base data is available. Show the exact CSV and validation result before recommending upload.
+# W3S1: minimum-bill siting as an optimization problem (Codex implementation note)
+
+December 10, 2026. W3S1 is due tonight, 11:59 PM Eastern. Aim to have verified results by about 9:30 PM Eastern.
+
+## 0. Where to work
+- Create a separate worktree from the Saket branch: git worktree add ../ece51032-w3s1-miqp -b w3s1-miqp. Work only there. Don't touch submissions/, runs/w3s1-bruteforce/, runs/w3s1-headtohead/ or the existing notes.
+- Code goes in analysis/week3/w3s1_miqp/ and outputs go in runs/w3s1-miqp/. runs/ is git-ignored, so read inputs from the main checkout by absolute path, or copy what you need.
+- Environment: the repo .venv, Pyomo, and Gurobi (licensed on this Mac).
+- Never upload anything. Finish by writing runs/w3s1-miqp/recommended.csv and a short runs/w3s1-miqp/report.md.
+
+## 1. Assumptions (agreed with Saket)
+1. A1, full award for everyone: alpha_s = 1 for every site of every team. W3S1 starts from a reset grid with enough generation and transfer capability for the class's 15 GW. The allocation step is not modeled; the evaluator reduces to the 120-hour economic DCOPF dispatch.
+2. A2, grid-only: no battery and no generator for us (G = P = E = 0). Our grid purchase equals our awarded load in every hour.
+3. A3, fixed income terms: IT value and site cost are identical for every fully served 1,500 MW team ($92.290B - $37.5B). Our score is a constant minus our ten-year energy bill, and ranking among fully served teams is decided by the bill.
+4. A4, rivals as scenarios: rival bids are exogenous, represented by a finite set of scenarios s in S with weights p_s built from the existing rival fields. They do not react to our bid.
+5. A5, prices change with our load: LMPs are the duals of the hourly DCOPF and move with our load. We linearize that response around a reference point and refine it iteratively against the exact evaluator.
+6. A6, hosting safeguard (soft): keep each site under H_b/1.3, H_b = worst-period standalone hosting lower bound. Report whether this bound is ever active.
+
+## 2. Notation
+- B: candidate buses (section 4), about 60-80. T: the 120 representative hours; w_t = day weight (represented days), sum_t w_t = 8760. A = 7.0236 (ten-year annuity factor at 7%). S: rival scenarios with weights p_s (sum 1).
+- Decisions: m_b >= 0 MW we request at bus b; y_b in {0,1} whether we open a site at b.
+- lambda_{b,t,s}(m): LMP at b, hour t, scenario s given our load m, clipped at 0 as the evaluator does. lambda0 = LMP at reference point m0. Gamma_{b,b',t,s} = d lambda_{b,t,s} / d m_{b'} at m0.
+- U_b = H_b/1.3; L = minimum site size (default 50 MW); K = max number of sites; Delta = size granularity (default 25 MW).
+
+## 3. The optimization problem
+Exact problem (not solved directly): minimize over m,y: sum_s p_s * A * sum_t w_t * sum_b lambda_{b,t,s}(m) * m_b
+subject to sum_b m_b = 1500; L*y_b <= m_b <= U_b*y_b; sum_b y_b <= K; m_b in Delta*Z>=0; y_b binary. lambda(m) is defined by the duals of each hourly DCOPF, so this is a bilevel program (MPEC).
+
+Surrogate solved each iteration (convex MIQP): linearize lambda_{b,t,s}(m) ~ lambda0_{b,t,s} + sum_{b'} Gamma_{b,b',t,s} (m_{b'} - m0_{b'}). Collapse over hours and scenarios:
+c_b = A * sum_s p_s sum_t w_t (lambda0_{b,t,s} - sum_{b'} Gamma_{b,b',t,s} m0_{b'})
+Q_{b,b'} = A * sum_s p_s sum_t w_t Gamma_{b,b',t,s}; Qbar = (Q + Q^T)/2.
+Minimize c^T m + m^T Qbar m + beta * CVaR_0.9(bill_s(m)) subject to the same constraints, plus a trust region |m_b - m0_b| <= R (default R = 500 MW, halved whenever the exact check doesn't improve).
+- Convexity: check Qbar is PSD; if not, clip negative eigenvalues to 0 and log it.
+- Risk term: beta = 0 by default; also run beta = 0.25. CVaR in Rockafellar-Uryasev linear form, per-scenario bill linearized at m0.
+- Granularity: m_b = Delta * n_b, n_b integer.
+
+## 4. Candidate buses B
+Union of: the 40 buses with lowest purchase-weighted LMP at 300 and at 500 MW in runs/w3s1-bruteforce/bus_metrics_final.csv (or bus_metrics_120h.csv) among buses with H_b >= 400; every bus used by a rival that beat us in the head-to-head (rival-09's 15 buses; rival-06: 5236, 1079, 6038; rival-07: 3048, 6161, 7267, 7351; rival-02: 6067, 6030, 6243, 1033); finalists' buses 5358, 6292, 6197, 7209. Cap at 80 buses; drop buses where U_b < L.
+
+## 5. Scenarios S
+Use the exact-field definitions already on disk; keep only fields where the class is fully served (A1).
+- L0: W2S1 replay field L0-0, weight 0.25 (the other four L0 fields are near-copies).
+- L1: the six realistic fields from the head-to-head (seeds 301, 302, 305, 310, 311, 313), total weight 0.45.
+- Crowd: the one-crowd and copier fields from runs/w3s1-headtohead/, total weight 0.30.
+Each scenario is a fixed set of nine rival CSVs; our team slot holds m. If a field triggers allocation at m0, drop it and list it in the report.
+
+## 6. Computing lambda0 and Gamma (finite differences on the exact dispatch)
+Under A1/A2 an evaluator run is just the 120-hour dispatch (~10 s): ercot-game-batch run --week 3 --submission-number 1 --output-mode full; read periods[t].balance_dual_by_bus, clip at 0.
+- Reference run: per scenario, run with m0 and record lambda0 for all b in B.
+- Sensitivity: per candidate b' and scenario, run with m0 + delta*e_b' (delta = 100 MW); Gamma = (lambda+ - lambda0)/delta. About 80 x 10 = 800 runs; run 6-8 in parallel (~20-25 min). If short on time, compute Gamma on L0 plus 3 L1 fields and reuse the average.
+- Keeping 1500 MW total: either subtract delta proportionally from m0's sites or use pure +delta; be consistent and note which.
+- Starting point m0: finalist B (5358x750, 7209x400, 6197x350). Also a second start from rival-09's 15-site layout to check the iteration isn't stuck in one region.
+
+## 7. Iteration (sequential MIQP with trust region)
+1. Solve the MIQP -> m^{k+1}.
+2. Exact check: run the evaluator for m^{k+1} in every scenario; record exact bill, rank, top rival and gap, and alpha (must be 1).
+3. If exact expected bill improved by > $2M: accept, set m0 = m^{k+1}, recompute lambda0, and recompute Gamma for buses within 500 MW of a changed site or in a changed region. Otherwise reject and halve R.
+4. Stop after 4 iterations, when R < 100, or at 8:30 PM Eastern.
+5. Do this for K in {3, 4, 6, 15} and beta in {0, 0.25} (8 runs, parallel where possible).
+
+## 8. Final selection
+- Pool: best layout from each (K, beta) run, plus finalists A and B.
+- Re-score every layout exactly in every scenario. Rank by expected rank points (5/4/3/2/1 by rank quintile among 10 teams), then P(1st), then expected bill.
+- Robustness gate (the one place we step outside A1): run the top 2 layouts in the three "two rivals on our largest bus" fields from the head-to-head; reject any layout that is cut.
+- Write the winner to runs/w3s1-miqp/recommended.csv (team07, site IDs w3-s1-0001..., G/P/E = 0); run ercot-game-check-csv; write runs/w3s1-miqp/report.md with a table of every candidate: buses and MW, exact mean bill, mean rank, P(1st), worst rank, gap to top.
+
+## 9. What to report back
+The final MIQP for the chosen run (c, Qbar, K, beta, active constraints); whether Qbar needed PSD projection and whether any U_b bound was active; the exact-bill trajectory; comparison with A ($1.748B mean bill) and B ($1.733B); any field dropped for violating A1.
+
+exec
+/bin/zsh -lc 'ls -la analysis/week3/w3s1_miqp; ls -la runs/w3s1-miqp; cat notes/W3S1_bill_MIQP_deterministic_addendum.md; cat configs/rounds/finalized_release_500mw.json' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+exec
+/bin/zsh -lc 'head -30 "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/field_manifest.csv"; head -6 "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-headtohead/results.csv"; ls -l "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce"/bus_metrics*; ls "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/.venv/bin"' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ succeeded in 250ms:
+field_id,set,level,seed,detail
+L0-0,L0,L0,0,{}
+L0-200,L0,L0,200,{}
+L0-201,L0,L0,201,{}
+L0-202,L0,L0,202,{}
+L0-203,L0,L0,203,{}
+L1-301,L1,L1,301,{}
+L1-302,L1,L1,302,{}
+L1-305,L1,L1,305,{}
+L1-310,L1,L1,310,{}
+L1-311,L1,L1,311,{}
+L1-313,L1,L1,313,{}
+C1-301-nbr-5279,nbr-5358,C1,301,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-301"", ""rival"": [[""5279"", 1500]]}"
+C1-302-nbr-5279,nbr-5358,C1,302,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-302"", ""rival"": [[""5279"", 1500]]}"
+C1-305-nbr-5279,nbr-5358,C1,305,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-305"", ""rival"": [[""5279"", 1500]]}"
+C1-301-nbr-6292,nbr-6003,C1,301,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-301"", ""rival"": [[""6292"", 1500]]}"
+C1-302-nbr-6292,nbr-6003,C1,302,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-302"", ""rival"": [[""6292"", 1500]]}"
+C1-305-nbr-6292,nbr-6003,C1,305,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-305"", ""rival"": [[""6292"", 1500]]}"
+C1-301-nbr-6056,nbr-6161,C1,301,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-301"", ""rival"": [[""6056"", 1500]]}"
+C1-302-nbr-6056,nbr-6161,C1,302,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-302"", ""rival"": [[""6056"", 1500]]}"
+C1-305-nbr-6056,nbr-6161,C1,305,"{""kind"": ""one-crowd-neighbor"", ""background"": ""L1-305"", ""rival"": [[""6056"", 1500]]}"
+C1-310-spread-r5,spread-r5,C1,310,"{""kind"": ""one-crowd-spread"", ""background"": ""L1-310"", ""rival"": [[""5192"", 500], [""5132"", 500], [""5280"", 500]]}"
+C1-311-spread-r5,spread-r5,C1,311,"{""kind"": ""one-crowd-spread"", ""background"": ""L1-311"", ""rival"": [[""5192"", 500], [""5132"", 500], [""5280"", 500]]}"
+C1-313-spread-r5,spread-r5,C1,313,"{""kind"": ""one-crowd-spread"", ""background"": ""L1-313"", ""rival"": [[""5192"", 500], [""5132"", 500], [""5280"", 500]]}"
+C1-310-spread-r6,spread-r6,C1,310,"{""kind"": ""one-crowd-spread"", ""background"": ""L1-310"", ""rival"": [[""6062"", 500], [""6075"", 500], [""6078"", 500]]}"
+C1-311-spread-r6,spread-r6,C1,311,"{""kind"": ""one-crowd-spread"", ""background"": ""L1-311"", ""rival"": [[""6062"", 500], [""6075"", 500], [""6078"", 500]]}"
+C1-313-spread-r6,spread-r6,C1,313,"{""kind"": ""one-crowd-spread"", ""background"": ""L1-313"", ""rival"": [[""6062"", 500], [""6075"", 500], [""6078"", 500]]}"
+C2-L0-0-two-5358,two-5358,C2,0,"{""kind"": ""two-rivals-largest"", ""background"": ""L0-0"", ""rivals"": [[[""5358"", 1500]], [[""5358"", 1500], ""5 MW / 20 MWh battery""]]}"
+C2-L1-301-two-5358,two-5358,C2,301,"{""kind"": ""two-rivals-largest"", ""background"": ""L1-301"", ""rivals"": [[[""5358"", 1500]], [[""5358"", 1500], ""5 MW / 20 MWh battery""]]}"
+C2-L1-313-two-5358,two-5358,C2,313,"{""kind"": ""two-rivals-largest"", ""background"": ""L1-313"", ""rivals"": [[[""5358"", 1500]], [[""5358"", 1500], ""5 MW / 20 MWh battery""]]}"
+candidate_id,family,modifier,buses,mw_split,field_id,level,seed,our_award_mw,our_alpha_min,our_energy_cost,our_capex,our_score,our_rank,top_score,top_team,score_gap_to_top,class_award_mw,our_lmp_purchase_weighted,our_lmp_by_site,region_load_added_mw,runtime_s,status,detail
+hedge-5358-0,F6,E0,5358 6292 6197,850 450 200,L0-0,L0,0,1499.9999999996817,1,1767753759.3729692,37500000000.0,53022107688.46672,2,53034287325.200485,rival-09,12179636.733764648,14999.999999996817,19.154365730325214,"{""5358"": 19.276187, ""6292"": 19.123014, ""6197"": 18.707164}","{""1"": 1169.907, ""2"": 800.0, ""3"": 1435.459, ""4"": 180.0, ""5"": 4907.4936, ""6"": 3682.2434, ""7"": 894.897, ""8"": 1930.0}",83.88,ok,reused from w3s1-bruteforce
+hedge-5358-0,F6,E0,5358 6292 6197,850 450 200,L0-202,L0,202,1499.9999999996817,1,1766890996.5699015,37500000000.0,53022970451.26979,2,53035360412.23514,rival-09,12389960.96534729,14999.999999996817,19.14501732748299,"{""5358"": 19.278669, ""6292"": 19.074256, ""6197"": 18.736212}","{""1"": 1069.907, ""2"": 1075.0, ""3"": 1035.459, ""4"": 180.0, ""5"": 4782.4936, ""6"": 3657.2434, ""7"": 894.897, ""8"": 2305.0}",49.86,ok,reused from w3s1-bruteforce
+hedge-5358-0,F6,E0,5358 6292 6197,850 450 200,L0-200,L0,200,1499.9999999996817,1,1767042554.9503422,37500000000.0,53022818892.88934,2,53034069966.10928,rival-09,11251073.219940186,14999.999999996817,19.146659527157613,"{""5358"": 19.27273, ""6292"": 19.105624, ""6197"": 18.703191}","{""1"": 1169.907, ""2"": 800.0, ""3"": 1435.459, ""4"": 180.0, ""5"": 4907.4936, ""6"": 3682.2434, ""7"": 894.897, ""8"": 1930.0}",50.31,ok,reused from w3s1-bruteforce
+hedge-5358-0,F6,E0,5358 6292 6197,850 450 200,L0-201,L0,201,1499.9999999996817,1,1762322919.855027,37500000000.0,53027538527.984665,2,53034743293.66199,rival-09,7204765.677322388,14999.999999996817,19.09552026850803,"{""5358"": 19.20901, ""6292"": 19.009964, ""6197"": 18.80569}","{""1"": 1169.907, ""2"": 800.0, ""3"": 1435.459, ""4"": 430.0, ""5"": 4907.4936, ""6"": 3432.2434, ""7"": 894.897, ""8"": 1930.0}",50.38,ok,reused from w3s1-bruteforce
+hedge-5358-0,F6,E0,5358 6292 6197,850 450 200,L0-203,L0,203,1499.9999999996817,1,1770523765.9863598,37500000000.0,53019337681.85333,2,53031119174.26161,rival-09,11781492.408279419,14999.999999996817,19.184379933076578,"{""5358"": 19.328228, ""6292"": 19.132853, ""6197"": 18.68896}","{""1"": 1169.907, ""2"": 1175.0, ""3"": 1510.459, ""4"": 180.0, ""5"": 4682.4936, ""6"": 3607.2434, ""7"": 894.897, ""8"": 1780.0}",32.99,ok,reused from w3s1-bruteforce
+-rw-r--r--@ 1 vardhans  staff   78937 Dec  9 02:01 /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/bus_metrics.csv
+-rw-r--r--@ 1 vardhans  staff  139113 Dec  9 02:23 /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/bus_metrics_120h.csv
+-rw-r--r--@ 1 vardhans  staff  219552 Dec  9 02:23 /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-ercot-team/runs/w3s1-bruteforce/bus_metrics_final.csv
+Activate.ps1
+activate
+activate.csh
+activate.fish
+ercot-game-batch
+ercot-game-check-csv
+ercot-game-grid-map
+ercot-game-hosting-capacity
+ercot-game-preview
+f2py
+fonttools
+numpy-config
+pip
+pip3
+pip3.14
+py.test
+pyftmerge
+pyftsubset
+pygmentize
+pytest
+python
+python3
+python3.14
+team-strategy
+ttx
+𝜋thon
+
+ succeeded in 418ms:
+total 120
+drwxr-xr-x@  9 vardhans  staff    288 Dec 10 15:07 .
+drwxr-xr-x@ 12 vardhans  staff    384 Dec 10 15:07 ..
+-rw-r--r--@  1 vardhans  staff   1097 Dec 10 15:05 README.md
+-rw-r--r--@  1 vardhans  staff  16514 Dec 10 15:07 campaign.py
+-rw-r--r--@  1 vardhans  staff   7032 Dec 10 15:03 dispatch.py
+-rw-r--r--@  1 vardhans  staff   5447 Dec 10 15:03 inputs.py
+-rw-r--r--@  1 vardhans  staff   6558 Dec 10 15:04 jobs.py
+-rw-r--r--@  1 vardhans  staff   5256 Dec 10 15:06 model.py
+-rw-r--r--@  1 vardhans  staff   1542 Dec 10 15:04 probe.py
+total 704
+drwxr-xr-x@ 11 vardhans  staff     352 Dec 10 15:08 .
+drwxr-xr-x@  4 vardhans  staff     128 Dec 10 15:08 ..
+-rw-r--r--@  1 vardhans  staff    3418 Dec 10 15:07 baseline.log
+drwxr-xr-x@  5 vardhans  staff     160 Dec 10 15:06 bids
+-rw-r--r--@  1 vardhans  staff  317539 Dec 10 15:07 codex.log
+-rw-r--r--@  1 vardhans  staff       0 Dec 10 15:01 codex_last_message.md
+-rw-r--r--@  1 vardhans  staff    9737 Dec 10 15:01 codex_prompt.md
+drwxr-xr-x@  5 vardhans  staff     160 Dec 10 15:08 deterministic
+drwxr-xr-x@  5 vardhans  staff     160 Dec 10 15:07 exact
+-rw-r--r--@  1 vardhans  staff    9248 Dec 10 15:05 probe.log
+drwxr-xr-x@ 31 vardhans  staff     992 Dec 10 15:05 screen
+# Addendum: deterministic per-scenario runs (Saket asked, Dec 10)
+
+Another Codex process is ALREADY running the expected-value study in this worktree
+(code: analysis/week3/w3s1_miqp/, outputs: runs/w3s1-miqp/). Do not stop, restart or
+modify it, and do not edit any existing file under analysis/week3/w3s1_miqp/ or
+runs/w3s1-miqp/ (except inside runs/w3s1-miqp/deterministic/). Import its modules
+read-only and reuse its cached data (screen/, exact/, coefficient files) when present;
+compute what is missing yourself.
+
+- New code: analysis/week3/w3s1_miqp_det/. Outputs: runs/w3s1-miqp/deterministic/.
+- Use at most 3 parallel workers (the other process uses the rest of the 10 cores).
+- Same assumptions A1-A6 and same constraints as the main brief (notes/W3S1_bill_MIQP_codex_note.md).
+
+Tasks:
+1. Per-scenario optimum: for each scenario s (L0-0, the 6 L1 fields, the one-crowd fields),
+   solve the same MIQP with p_s = 1 for that scenario only (c and Q from that scenario's
+   own lambda0/Gamma, not averaged), for K = 3 and K = 6, with the same trust-region
+   exact-check loop (max 2 iterations each). Skip fields infeasible at full award (A1)
+   and list them.
+2. Cross-evaluation: evaluate every per-scenario optimal layout, plus the expected-value
+   winners (from runs/w3s1-miqp/ when available) and finalists A (5358x850/6292x450/6197x200)
+   and B (5358x750/7209x400/6197x350), exactly in every scenario (fast dispatch runs).
+   Build a layout x scenario matrix of bill, rank and regret (bill minus best bill found
+   for that scenario). Save it as CSV.
+3. Report (runs/w3s1-miqp/deterministic/report.md): buses that recur across per-scenario
+   optima; layout with the lowest maximum regret; lowest worst-case bill (minimax); best
+   average bill; how these compare with the expected-value pick and with A and B.
+4. Optional if time allows: minimax-regret MIQP, min z s.t. z >= bill_s(m) - best_s for all s
+   (bill linearized), same constraints.
+5. Gate: any layout you put forward must keep the full award in the three
+   "two rivals on our largest bus" fields on the full course evaluator (timeout 1800 s;
+   a timeout is unresolved, not a cut).
+
+Never upload, never push, never touch submissions/. Stop computing by 8:45 PM US Eastern
+and finish the report by 9:15 PM Eastern; partial results are better than none.
+{
+  "release_version": "team-finalized-500mw",
+  "status": "released",
+  "scenario_package": "ercot-connection-game/data/processed/activsg2000_representative_v1",
+  "scoring_rules": "configs/scoring/dispatch_scoring_rules_500mw.json",
+  "horizon": 120,
+  "time_step_hours": 1,
+  "representative_days": 5,
+  "planning_horizon_years": 10,
+  "storage_boundary_mode": "daily_exact_cycle",
+  "max_generator_to_connection_ratio": 1.0,
+  "max_team_connection_capacity_mw": 500.0,
+  "generator_capital_cost_per_mw": 2000000.0,
+  "preview_stride": 1,
+  "solver_backend": "auto",
+  "submission_contract": "site_level_csv_no_time_series_rows",
+  "source_dataset": "ACTIVSg2000-derived representative days of the 2028 scenario year",
+  "weeks": [
+    {
+      "week_id": "week-1",
+      "feedback_only": true,
+      "energy_cost_enabled": false,
+      "submissions": [
+        "week-1-submission-1",
+        "week-1-submission-2"
+      ]
+    },
+    {
+      "week_id": "week-2",
+      "feedback_only": false,
+      "energy_cost_enabled": false,
+      "submissions": [
+        "week-2-submission-1",
+        "week-2-submission-2"
+      ]
+    },
+    {
+      "week_id": "week-3",
+      "feedback_only": false,
+      "energy_cost_enabled": true,
+      "submissions": [
+        "week-3-submission-1",
+        "week-3-submission-2"
+      ]
+    }
+  ],
+  "submission_2": {
+    "base_load": "representative base load plus the hourly net grid withdrawal of every Submission 1 site of every team (site load served minus its private generation and battery net discharge)",
+    "submission_1_sites": "fixed base load; not re-evaluated, re-scored, re-projected or re-dispatched",
+    "csv_contents": "new sites only; a site_id may not repeat one of the same team's Submission 1 site_ids",
+    "scoring": "Submission 1 sites keep their Submission 1 ten-year value"
+  },
+  "final_score": "week-2 submission 1 + week-2 submission 2 + week-3 submission 1 + week-3 submission 2",
+  "validation": {
+    "required_before_release": [
+      "all 120 representative periods pass single-period DCOPF validation",
+      "official eight-team benchmark completes for a Submission 1 and a Submission 2 with carried base load"
+    ]
+  },
+  "capacity_source": "Updated project description: 500 MW per submission, confirmed by the team."
+}
+
+exec
+/bin/zsh -lc 'cat analysis/week3/w3s1_miqp/{inputs,dispatch,jobs,model}.py' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+exec
+/bin/zsh -lc 'cat analysis/week3/w3s1_miqp/campaign.py; ls -la runs/w3s1-miqp/deterministic; ls runs/w3s1-miqp/screen; cat runs/w3s1-miqp/baseline.log' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ succeeded in 95ms:
+"""Read-only inputs and output locations for the W3S1 study."""
+import csv
+import json
+import os
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+MAIN = Path(os.environ.get("W3S1_MAIN", ROOT.parent / "ece51032-ercot-team")).resolve()
+OUT = ROOT / "runs/w3s1-miqp"
+BRUTE = MAIN / "runs/w3s1-bruteforce"
+HEAD = MAIN / "runs/w3s1-headtohead"
+GAME = ROOT / "ercot-connection-game"
+RELEASE = GAME / "data/teaching/game_release_representative_v1.json"
+RULES = GAME / "data/teaching/dispatch_scoring_rules_representative_v1.json"
+TEAM_RELEASE = ROOT / "configs/rounds/finalized_release_500mw.json"
+TEAM_RULES = ROOT / "configs/scoring/dispatch_scoring_rules_500mw.json"
+ARTIFACT = GAME / json.loads(RELEASE.read_text())["scenario_package"]
+HOURS, TOTAL, DELTA, MIN_SITE = 120, 1500, 25, 50
+TEAM = "team07"
+A = (("5358", 850), ("6292", 450), ("6197", 200))
+B = (("5358", 750), ("7209", 400), ("6197", 350))
+HEADER = ("team_id", "site_id", "bus_id", "connection_capacity_mw", "generator_capacity_mw",
+          "storage_power_mw", "storage_energy_mwh")
+
+
+def read_csv(path):
+    with path.open(newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
+def layout_key(layout):
+    return tuple(sorted((str(b), int(m)) for b, m in layout if m))
+
+
+def write_bid(path, layout):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(HEADER)
+        for i, (bus, mw) in enumerate(sorted(layout, key=lambda pair: (-pair[1], pair[0])), 1):
+            writer.writerow((TEAM, f"w3-s1-{i:04d}", bus, mw, 0, 0, 0))
+
+
+def fields():
+    """All specified fixed fields, with prospective weights before the A1 screen."""
+    manifest = read_csv(HEAD / "field_manifest.csv")
+    l1_ids = {f"L1-{seed}" for seed in (301, 302, 305, 310, 311, 313)}
+    selected = [(row["field_id"], row["level"], HEAD / "fields" / row["field_id"])
+                for row in manifest if row["field_id"] == "L0-0"
+                or row["field_id"] in l1_ids or row["level"] == "C1"]
+    # No copier folder in the head-to-head manifest. The immediately preceding
+    # campaign has these unchanged, explicit full-bid-copy definitions.
+    selected += [(p.name, "C1", p) for p in sorted((BRUTE / "fields").glob("*full-bid-copies"))]
+    counts = Counter(group for _, group, _ in selected)
+    assert counts["L0"] == 1 and counts["L1"] == 6 and counts["C1"] >= 15
+    mass = {"L0": .25, "L1": .45, "C1": .30}
+    return {name: dict(group=group, path=path, prior=mass[group] / counts[group])
+            for name, group, path in selected}
+
+
+def rival_files(field):
+    files = sorted(field.glob("team-*.csv"))
+    if len(files) != 9:
+        raise ValueError(f"{field}: expected nine rival CSVs, got {len(files)}")
+    return files
+
+
+def rival_start():
+    totals = Counter()
+    for path in rival_files(HEAD / "fields/L0-0"):
+        for row in read_csv(path):
+            if row["team_id"] == "rival-09":
+                totals[row["bus_id"]] += int(float(row["connection_capacity_mw"]))
+    assert len(totals) == 15 and totals.total() == TOTAL
+    return layout_key(totals.items())
+
+
+def candidate_buses():
+    rows = read_csv(BRUTE / "bus_metrics_final.csv")
+    hosting = {r["bus_id"]: float(r["hosting_mw"]) for r in rows if r["hosting_mw"]}
+    required = (set(dict(A + B)) | set(dict(rival_start()))
+                | set("5236 1079 6038 3048 6161 7267 7351 6067 6030 6243 1033".split()))
+    missing = required.difference(hosting)
+    if missing:
+        raise ValueError(f"missing hosting data: {sorted(missing)}")
+    by_size = []
+    for size in (300, 500):
+        col = f"lmp_{size}"
+        ranked = sorted((float(r[col]), r["bus_id"]) for r in rows
+                        if hosting.get(r["bus_id"], 0) >= 400 and r[col]
+                        and int(r[f"feasible_hours_{size}"]) == HOURS)
+        by_size.append([b for _, b in ranked[:40]])
+    # Preserve the mandatory buses and give both price lists equal priority.
+    order = dict.fromkeys(sorted(required))
+    for pair in zip(*by_size, strict=True):
+        order.update(dict.fromkeys(pair))
+    # Remove subminimum buses before truncating to preserve capacity for usable buses.
+    eligible = [b for b in order if hosting[b] / 1.3 >= MIN_SITE]
+    buses = sorted(eligible[:80])
+    return buses, {b: hosting[b] for b in buses}, {
+        "mandatory": sorted(required), "price_300": by_size[0], "price_500": by_size[1],
+        "below_minimum": [b for b in order if hosting[b] / 1.3 < MIN_SITE],
+        "cap_exclusions": eligible[80:],
+    }
+
+
+def gate_field(anchor, bg):
+    """Reuse an on-disk head-to-head gate, or retarget its exact rival CSVs."""
+    exact = HEAD / "fields" / f"C2-{bg}-two-{anchor}"
+    if exact.is_dir():
+        return exact
+    template = HEAD / "fields" / f"C2-{bg}-two-5358"
+    path = OUT / "gate_fields" / f"C2-{bg}-two-{anchor}"
+    path.mkdir(parents=True, exist_ok=True)
+    for rival in rival_files(template):
+        rows = read_csv(rival)
+        if rows[0]["team_id"] in {"rival-08", "rival-09"}:
+            assert len(rows) == 1 and rows[0]["bus_id"] == "5358"
+            rows[0]["bus_id"] = anchor
+        with (path / rival.name).open("w", newline="") as stream:
+            writer = csv.DictWriter(stream, fieldnames=HEADER)
+            writer.writeheader()
+            writer.writerows(rows)
+    return path
+"""Exact full-award DCOPF with reusable daily RHS updates.
+
+The course's monolithic model constructs every constraint. We transfer its
+matrix unchanged to Gurobi and update only Team 07's nodal demand. Allocation
+and scorer attribution are deliberately left to the independent batch API.
+"""
+from collections import Counter
+from dataclasses import replace
+from functools import cached_property, lru_cache
+from pathlib import Path
+
+import gurobipy as gp
+import numpy as np
+from scipy.sparse import csc_matrix, csr_matrix
+
+from ercot_game.batch_evaluation import collect_csv_submissions, load_scoring_rules
+from tools.activsg2000 import dcopf
+from tools.activsg2000.plan_adapter import normalize_plan_for_adapter, _student_generators
+from .inputs import ARTIFACT, RULES, HOURS, TOTAL, rival_files
+
+
+@lru_cache(maxsize=1)
+def rules():
+    return load_scoring_rules(RULES, artifact_dir=ARTIFACT, horizon=HOURS)
+
+
+class FullAwardInfeasible(ValueError):
+    def __init__(self, day):
+        self.day = day
+        super().__init__(f"representative day {day + 1} is infeasible at full award")
+
+
+class DailyLP:
+    def __init__(self, prepared, assets, loads, buses, day, env):
+        self.day = day
+        periods = [(b, g, lines) for b, g, lines, _ in prepared]
+        fixed = [inj for _, _, _, inj in prepared]
+        state = dcopf.solve_dcopf_horizon(
+            periods=periods, storage_assets=assets, fixed_injection_mw_by_period=fixed,
+            owner_load_mw_by_team={team: (load,) * 24 for team, load in loads.items()},
+            base_mva=100, terminal_soc_policy="exact_half", _return_model=True,
+        )
+        lp = state._highs.getLp()
+        sp = lp.a_matrix_
+        values = (sp.value_, sp.index_, sp.start_)
+        shape = (lp.num_row_, lp.num_col_)
+        if str(sp.format_) == "MatrixFormat.kColwise":
+            matrix = csc_matrix(values, shape=shape).tocsr()
+        else:
+            matrix = csr_matrix(values, shape=shape)
+        model = self.model = gp.Model(env=env)
+        model.Params.Threads = 1
+        model.Params.DualReductions = 0
+        model.Params.Method = 2
+        model.Params.TimeLimit = 180
+        model.Params.FeasibilityTol = 1e-8
+        model.Params.OptimalityTol = 1e-8
+        x = model.addMVar(lp.num_col_, lb=lp.col_lower_, ub=lp.col_upper_, obj=lp.col_cost_)
+        lower, upper = np.asarray(lp.row_lower_), np.asarray(lp.row_upper_)
+        eq = np.flatnonzero(lower == upper)
+        le = np.flatnonzero((lower != upper) & np.isfinite(upper))
+        ge = np.flatnonzero((lower != upper) & np.isfinite(lower))
+        equality = model.addMConstr(matrix[eq], x, "=", upper[eq])
+        model.addMConstr(matrix[le], x, "<", upper[le])
+        model.addMConstr(matrix[ge], x, ">", lower[ge])
+        model.update()
+        index = np.searchsorted(eq, [[state._balance_row_indices[t, b] for b in buses] for t in range(24)])
+        self.rows = equality[index.ravel()].tolist()
+        self.base = upper[eq[index]].copy()
+        self.previous = None
+
+    def solve(self, mw):
+        if self.previous is None:
+            updates = np.arange(len(mw))
+        else:
+            updates = np.flatnonzero(mw != self.previous)
+        if len(updates):
+            indices = (np.arange(24)[:, None] * len(mw) + updates).ravel()
+            self.model.setAttr("RHS", [self.rows[i] for i in indices], (self.base[:, updates] + mw[updates]).ravel())
+        self.previous = mw.copy()
+        self.model.optimize()
+        status = self.model.Status
+        if status == gp.GRB.INFEASIBLE:
+            self.model.Params.Method = 1
+            raise FullAwardInfeasible(self.day)
+        if status != gp.GRB.OPTIMAL:
+            raise RuntimeError(f"day {self.day + 1}: Gurobi status {status}")
+        self.model.Params.Method = 1  # warm-start the basis after the initial crossover
+        pi = np.array(self.model.getAttr("Pi", self.rows)).reshape(24, len(mw))
+        return np.clip(pi, 0, rules().energy_price_cap_per_mwh)
+
+
+class FieldDispatch:
+    def __init__(self, path: Path, buses):
+        rival_files(path)
+        collection = collect_csv_submissions(
+            path, horizon=HOURS, default_generator_cost_per_mwh=rules().default_generator_cost_per_mwh,
+            max_generator_to_connection_ratio=rules().max_generator_to_connection_ratio,
+            max_team_connection_capacity_mw=TOTAL,
+        )
+        if len(collection.accepted) != 9 or collection.rejected:
+            raise ValueError(f"invalid rival inputs at {path}: {collection.rejected}")
+        self.buses = buses
+        self.loads, self.assets = {}, []
+        self.gen = []
+        for record in sorted(collection.accepted, key=lambda r: r.team_id):
+            plan = normalize_plan_for_adapter(record.submission.plan, horizon=HOURS)
+            connections = {c.connection_id: c for c in plan.connections}
+            load = Counter()
+            for c in plan.connections:
+                if c.profile and any(abs(v - 1) > 1e-12 for v in c.profile):
+                    raise ValueError("expected flat site CSV loads")
+                load[c.bus_id] += c.capacity_mw
+            if abs(load.total() - TOTAL) > 1e-5:
+                raise ValueError(f"expected {TOTAL} MW for {plan.team_id}")
+            self.loads[plan.team_id] = load
+            self.gen.extend(_student_generators(
+                sorted(plan.generators, key=lambda g: g.generator_id), connections, load,
+                id_prefix=(plan.team_id,),
+            ))
+            for s in plan.storages:
+                self.assets.append(dcopf.StorageDispatchAsset(
+                    storage_id=f"{plan.team_id}:{s.storage_id}", team_id=plan.team_id,
+                    bus_id=connections[s.connection_id].bus_id, power_mw=s.power_mw,
+                    energy_mwh=s.energy_mwh, initial_soc_mwh=s.energy_mwh / 2,
+                ))
+        self.demand = sum(self.loads.values(), Counter())
+        self.days = {}
+        self.env = gp.Env(empty=True)
+        self.env.setParam("OutputFlag", 0)
+        self.env.start()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, value, traceback):
+        for lp in self.days.values():
+            lp.model.dispose()
+        self.env.dispose()
+
+    @cached_property
+    def artifact(self):
+        return dcopf.load_prepared_artifact(ARTIFACT)
+
+    def _day(self, day):
+        if day not in self.days:
+            prepared = [dcopf._prepared_period_inputs(
+                ARTIFACT, self.artifact, period_index=t, additional_demand_mw_by_bus=self.demand,
+                additional_generators=tuple(self.gen), validate_artifact=False,
+            ) for t in range(day * 24, (day + 1) * 24)]
+            self.days[day] = DailyLP(prepared, self.assets, self.loads, self.buses, day, self.env)
+        return self.days[day]
+
+    def solve(self, mw):
+        values = [None] * 5
+        for day in (4, 1, 0, 2, 3):  # stress day first, return in chronological order
+            values[day] = self._day(day).solve(mw)
+        return np.concatenate(values)
+"""Process-isolated jobs, with reproducible on-disk records."""
+import hashlib
+import json
+import os
+from dataclasses import asdict
+from pathlib import Path
+from time import monotonic
+
+import numpy as np
+
+from .dispatch import FieldDispatch, FullAwardInfeasible, rules
+from .inputs import ARTIFACT, HOURS, OUT, TEAM, layout_key, rival_files, write_bid
+
+
+def save_json(path, object_):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + f".{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(object_, indent=2, allow_nan=False) + "\n")
+    tmp.replace(path)
+
+
+def save_npz(path, **arrays):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(f".{os.getpid()}.tmp.npz")
+    np.savez_compressed(tmp, **arrays)
+    tmp.replace(path)
+
+
+def key(layout):
+    return hashlib.sha256(repr(layout_key(layout)).encode()).hexdigest()[:14]
+
+
+def vector(layout, buses):
+    by_bus = dict(layout)
+    return np.array([by_bus.get(b, 0) for b in buses], dtype=float)
+
+
+def field_hash(path):
+    return hashlib.sha256(b"".join(f.read_bytes() for f in rival_files(path))).hexdigest()
+
+
+def screen(job):
+    name, path, layout, buses = job
+    trace = OUT / "screen" / f"{name}-{key(layout)}.json"
+    signature = field_hash(path)
+    if trace.exists():
+        cached = json.loads(trace.read_text())
+        if cached["field_sha256"] == signature:
+            return cached
+    start = monotonic()
+    m = vector(layout, buses)
+    try:
+        with FieldDispatch(path, buses) as dispatch:
+            lm = dispatch.solve(m)
+        bill = float(np.asarray(rules().period_weight_hours) @ lm @ m)
+        result = dict(status="full", bill_usd=bill)
+        save_npz(trace.with_suffix(".npz"), buses=buses, raw_order_prices=lm)
+    except FullAwardInfeasible as exc:
+        result = dict(status="infeasible", proof=str(exc), day=exc.day + 1)
+    result.update(field=name, field_sha256=signature, layout=layout, runtime_s=monotonic()-start)
+    save_json(trace, result)
+    return result
+
+
+def sensitivities(job):
+    name, path, layout, buses, columns = job
+    cache = OUT / "sensitivities" / f"{name}-{key(layout)}.npz"
+    if cache.exists():
+        with np.load(cache) as array:
+            if (tuple(array["buses"]) == tuple(buses) and tuple(array["columns"]) == tuple(columns)
+                    and str(array["field_sha256"]) == field_hash(path)):
+                return str(cache)
+    start = monotonic()
+    m = vector(layout, buses)
+    gamma = np.zeros((HOURS, len(buses), len(columns)))
+    steps = np.zeros(len(columns))
+    with FieldDispatch(path, buses) as dispatch:
+        prices = dispatch.solve(m)
+        for j, i in enumerate(columns):
+            for step in (100, 50, 25, 10):
+                perturbed = m.copy()
+                perturbed[i] += step
+                try:
+                    plus = dispatch.solve(perturbed)
+                except FullAwardInfeasible:
+                    continue
+                gamma[:, :, j] = (plus - prices) / step
+                steps[j] = step
+                break
+            if not steps[j]:
+                print(f"missing derivative {name} {buses[i]}: all positive steps infeasible", flush=True)
+    save_npz(cache, buses=buses, columns=columns, prices=prices, gamma=gamma, steps=steps,
+             layout_mw=m, field_sha256=field_hash(path))
+    print(f"sensitivities {name} {key(layout)} {len(columns)} columns in {monotonic()-start:.1f}s "
+          f"(step min/max {steps.min() if len(steps) else 0:g}/{steps.max() if len(steps) else 0:g})", flush=True)
+    return str(cache)
+
+
+def official(job):
+    name, path, layout, buses = job
+    from ercot_game.batch_evaluation import evaluate_csv_batch
+    trace = OUT / "exact" / key(layout) / f"{name}.json"
+    signature = field_hash(path)
+    if trace.exists():
+        cached = json.loads(trace.read_text())
+        if cached["field_sha256"] == signature:
+            return cached
+    bid = OUT / "bids" / key(layout) / "team07_week3_sub1.csv"
+    # Parent prewrites this file before launching concurrent jobs.
+    if not bid.exists():
+        raise FileNotFoundError(bid)
+    start = monotonic()
+    batch = evaluate_csv_batch(
+        [bid, *rival_files(path)], artifact_dir=ARTIFACT, horizon=HOURS, rules=rules(),
+        submission_number=1, energy_cost_enabled=True, storage_solver_backend="gurobi",
+        storage_solver_threads=1,
+    )
+    if (len(batch.team_scores) != 10 or batch.rejected_submissions or batch.dispatch is None
+            or batch.competition_scope not in {"joint", "joint_projection"}
+            or not all(s.feasible for s in batch.team_scores)):
+        raise RuntimeError(f"{name} {layout}: {batch.competition_scope}, {batch.failure_reason}, "
+                           f"rejected={batch.rejected_submissions}")
+    our = next(s for s in batch.team_scores if s.team_id == TEAM)
+    rival = max((s for s in batch.team_scores if s.team_id != TEAM), key=lambda s: s.score)
+    top = batch.team_scores[0]
+    proj = batch.projection_diagnostics
+    fractions = proj.site_fraction_by_team if proj else {}
+    our_alpha = min(fractions.get(TEAM, {}).values(), default=1.0)
+    class_alpha = min((a for v in fractions.values() for a in v.values()), default=1.0)
+    bought = our.served_load_mwh / 8760
+    result = dict(field=name, field_sha256=signature, layout=layout, scope=batch.competition_scope,
+                  bill_usd=our.energy_cost, score_usd=our.score, rank=our.rank,
+                  class_award_mw=sum(s.served_load_mwh for s in batch.team_scores)/8760,
+                  award_mw=bought, alpha=our_alpha, class_alpha=class_alpha,
+                  top_rival=rival.team_id, top_rival_score_usd=rival.score,
+                  margin_to_rival_usd=our.score-rival.score, gap_to_top_usd=max(0., top.score-our.score),
+                  runtime_s=monotonic()-start, teams=[asdict(s) for s in batch.team_scores])
+    if batch.competition_scope == "joint":
+        periods = sorted(batch.dispatch.periods, key=lambda p: p.period_index)
+        prices = np.array([[p.dcopf.balance_dual_by_bus[b] for b in buses] for p in periods])
+        prices = np.clip(prices, 0, rules().energy_price_cap_per_mwh)
+        bill = np.asarray(rules().period_weight_hours) @ prices @ vector(layout, buses)
+        if abs(bill-our.energy_cost) > 10:
+            raise RuntimeError(f"{name} {layout}: $10+ LMP bill mismatch {bill-our.energy_cost:,.0f}")
+        save_npz(trace.with_suffix(".npz"), prices=prices, buses=buses)
+    save_json(trace, result)
+    return result
+"""Convex finite-difference MIQP in $M, with linearized scenario CVaR."""
+from dataclasses import dataclass
+import math
+
+import gurobipy as gp
+import numpy as np
+
+from .inputs import DELTA, MIN_SITE, TOTAL
+
+USD_PER_MILLION = 1e6
+
+
+@dataclass(frozen=True)
+class Surrogate:
+    prices: np.ndarray  # discounted annual sum [scenario, bus], in $M / MW
+    response: np.ndarray  # discounted annual sum [scenario, price bus, load bus], $M / MW^2
+    weights: np.ndarray
+    reference: np.ndarray
+
+    def coefficients(self):
+        linear = self.weights @ (self.prices - self.response @ self.reference)
+        raw = np.tensordot(self.weights, self.response, axes=1)
+        symmetric = (raw + raw.T) / 2
+        eigenvalues, basis = np.linalg.eigh(symmetric)
+        psd = (basis * np.maximum(eigenvalues, 0)) @ basis.T
+        return linear, psd, symmetric, eigenvalues
+
+    def scenario_affine(self):
+        """First-order Taylor approximation to each bill at the reference."""
+        ref_bill = self.prices @ self.reference
+        gradient = self.prices + self.response.transpose(0, 2, 1) @ self.reference
+        return ref_bill, gradient
+
+
+def active_constraints(m, reference, hosting, buses, k, radius):
+    units = np.floor(np.array([hosting[b] for b in buses]) / 1.3 / DELTA + 1e-9)
+    return dict(total_mw=int(m.sum()), sites=int(np.count_nonzero(m)), site_cap_active=bool(np.count_nonzero(m) == k),
+                min_site=[b for b, x in zip(buses, m) if x == MIN_SITE],
+                hosting_grid_cap=[b for b, x, n in zip(buses, m, units) if x > 0 and x == n * DELTA],
+                hosting_continuous_cap=[b for b, x in zip(buses, m) if x > 0 and abs(x-hosting[b]/1.3) < 1e-6],
+                trust_bound=[b for b, x, ref in zip(buses, m, reference) if abs(x-ref) == radius])
+
+
+def solve(surrogate, hosting, buses, k, beta, radius, *, time_limit=50):
+    c, q, raw, eig = surrogate.coefficients()
+    ref = surrogate.reference
+    upper = np.floor(np.array([hosting[b] for b in buses]) / 1.3 / DELTA + 1e-9).astype(int)
+    lower_band = np.maximum(0, np.ceil((ref-radius)/DELTA)).astype(int)
+    upper_band = np.minimum.reduce([upper, np.floor((ref+radius)/DELTA).astype(int),
+                                    np.full(len(buses), TOTAL//DELTA)])
+    # Collapse obvious infeasibilities before creating a model.
+    if (np.any(lower_band > upper_band) or lower_band.sum() > TOTAL//DELTA
+            or np.sort(upper_band)[-k:].sum() < TOTAL//DELTA
+            or np.count_nonzero(lower_band) > k):
+        return None, dict(status="infeasible_bounds")
+    ref_bill, gradient = surrogate.scenario_affine()
+    with gp.Env(empty=True) as env:
+        env.setParam("OutputFlag", 0)
+        env.start()
+        with gp.Model("w3s1_miqp", env=env) as model:
+            model.Params.Threads = 1
+            model.Params.TimeLimit = max(0.01, time_limit)
+            model.Params.MIPGap = 1e-4
+            model.Params.NonConvex = 0
+            n = model.addMVar(len(buses), vtype=gp.GRB.INTEGER, lb=lower_band, ub=upper_band, name="units")
+            y = model.addMVar(len(buses), vtype=gp.GRB.BINARY, name="open")
+            m = DELTA * n
+            model.addConstr(n.sum() == TOTAL//DELTA, name="team_cap")
+            model.addConstr(y.sum() <= k, name="site_cap")
+            model.addConstr(n >= math.ceil(MIN_SITE/DELTA) * y, name="min_size")
+            model.addConstr(n <= upper * y, name="hosting")
+            expr = c @ m + n @ (q * DELTA**2) @ n
+            if beta > 0:
+                eta = model.addVar(lb=-gp.GRB.INFINITY, name="VaR")
+                z = model.addMVar(len(ref_bill), lb=0, name="excess")
+                model.addConstr(z >= ref_bill + gradient @ (m-ref) - eta, name="risk")
+                expr += beta * (eta + 10 * (surrogate.weights @ z))
+            model.setObjective(expr)
+            if (np.count_nonzero(ref) <= k and np.all(ref/DELTA <= upper_band)
+                    and np.all(ref/DELTA >= lower_band)
+                    and np.all((ref == 0) | (ref >= MIN_SITE))):
+                n.Start = ref/DELTA
+                y.Start = (ref > 0).astype(float)
+            model.optimize()
+            status = {gp.GRB.OPTIMAL: "optimal", gp.GRB.INFEASIBLE: "infeasible",
+                      gp.GRB.TIME_LIMIT: "time_limit"}.get(model.Status, str(model.Status))
+            meta = dict(status=status, runtime_s=model.Runtime, min_eigenvalue=float(eig[0]),
+                        negative_eigenvalues=int(np.count_nonzero(eig < -1e-10)),
+                        psd_correction_frobenius=float(np.linalg.norm(q-raw)),
+                        total_variables=model.NumVars)
+            if not model.SolCount:
+                return None, meta
+            candidate = np.rint(n.X).astype(int) * DELTA
+            assert (candidate.sum() == TOTAL and np.count_nonzero(candidate) <= k
+                    and np.all(candidate <= upper*DELTA) and np.all(abs(candidate-ref) <= radius+1e-6)
+                    and np.all((candidate == 0) | (candidate >= MIN_SITE)))
+            meta.update(objective_million=model.ObjVal, bound_million=model.ObjBound, mip_gap=model.MIPGap,
+                        active=active_constraints(candidate, ref, hosting, buses, k, radius))
+            return candidate, meta
+
+ succeeded in 96ms:
+"""Run the full-award sequential MIQP study and exact course verification."""
+import argparse
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from dataclasses import dataclass
+from datetime import datetime, time
+import json
+import multiprocessing as mp
+from pathlib import Path
+import sys
+from zoneinfo import ZoneInfo
+
+import numpy as np
+
+from .dispatch import rules
+from .inputs import A, B, OUT, TOTAL, candidate_buses, fields, gate_field, layout_key, read_csv, rival_start, write_bid, BRUTE
+from .jobs import key, official, save_json, save_npz, screen, sensitivities, vector
+from .model import USD_PER_MILLION, Surrogate, solve
+from .report import report, verify
+
+ET = ZoneInfo("America/Indiana/Indianapolis")
+
+
+def exact_full(row):
+    return (row["scope"] == "joint" and row["class_award_mw"] >= 10*TOTAL-.01
+            and row["class_alpha"] >= 1-1e-6)
+
+
+def passing_gate(row):
+    return row["award_mw"] >= TOTAL-.01 and row["alpha"] >= 1-1e-6
+
+
+def rank_points(rank):
+    if not 1 <= rank <= 10:
+        raise ValueError(f"invalid ten-team rank: {rank}")
+    return 5 - (rank-1)//2
+
+
+def summarize(layout, rows, weights):
+    missing = sorted(set(weights)-set(rows))
+    if missing:
+        return dict(key=key(layout), layout=layout, missing=missing, a1=False)
+    weighted = lambda feature: sum(p*feature(rows[s]) for s, p in weights.items())
+    return dict(key=key(layout), layout=layout, missing=[], a1=all(exact_full(r) for r in rows.values()),
+                bill_usd=weighted(lambda r: r["bill_usd"]), rank=weighted(lambda r: r["rank"]),
+                first=weighted(lambda r: r["rank"] == 1), points=weighted(lambda r: rank_points(r["rank"])),
+                worst=max(r["rank"] for r in rows.values()), gap_usd=weighted(lambda r: r["gap_to_top_usd"]),
+                worst_gap_usd=max(r["gap_to_top_usd"] for r in rows.values()),
+                alpha=min(r["alpha"] for r in rows.values()), class_alpha=min(r["class_alpha"] for r in rows.values()))
+
+
+@dataclass
+class Track:
+    start: str
+    k: int
+    beta: float
+    reference: tuple
+    radius: int = 500
+    best: tuple | None = None
+    model: str | None = None
+    done: bool = False
+
+    @property
+    def label(self):
+        return f"{self.start}-K{self.k}-beta{self.beta:g}"
+
+
+def solve_job(job):
+    return solve(*job[0], **job[1])
+
+
+class Campaign:
+    def __init__(self, workers, iteration_limit, deadline):
+        self.buses, self.hosting, self.selection = candidate_buses()
+        rows = read_csv(BRUTE / "bus_metrics_final.csv")
+        self.area = {r["bus_id"]: r["area"] for r in rows}
+        self.fields = fields()
+        self.workers, self.iteration_limit, self.deadline = workers, iteration_limit, deadline
+        self.price_hours = np.asarray(rules().period_weight_hours) / USD_PER_MILLION
+        self.weights, self.screens, self.exact, self.responses, self.trajectory = {}, {}, {}, {}, []
+        self.errors = []
+        self.phase = "full-award screen"
+        self.pool_candidates, self.gate_results = {}, {}
+        self.winner = None
+        self.checker = None
+
+    def jobs(self, pool, function, items):
+        futures = {pool.submit(function, item): label for label, item in items.items()}
+        found = {}
+        for f in as_completed(futures):
+            label = futures[f]
+            try:
+                found[label] = f.result()
+            except Exception as exc:
+                message = f"{function.__name__} {label}: {type(exc).__name__}: {exc}"
+                self.errors.append(message)
+                print(message, flush=True)
+        return found
+
+    def checkpoint(self):
+        save_json(OUT/"campaign.json", dict(
+            phase=self.phase, candidate_buses=self.buses, hosting=self.hosting, bus_selection=self.selection,
+            screening=self.screens, prior_weights={s:d["prior"] for s,d in self.fields.items()},
+            weights=self.weights, trajectory=self.trajectory, errors=self.errors, pool=self.pool_candidates,
+            exact={key(layout): summarize(layout, rows, self.weights) for layout, rows in self.exact.items()} if self.weights else {},
+            gate=self.gate_results, winner=self.winner, checker=self.checker,
+        ))
+        report(OUT/"campaign.json", OUT/"report.md")
+
+    def run_exact(self, pool, layouts):
+        items = {}
+        for layout in dict.fromkeys(map(layout_key, layouts)):
+            if layout not in self.exact:
+                self.exact[layout] = {}
+            write_bid(OUT/"bids"/key(layout)/"team07_week3_sub1.csv", layout)
+            for name in self.weights:
+                if name not in self.exact[layout]:
+                    items[layout, name] = (name, self.fields[name]["path"], layout, self.buses)
+        for (layout, name), result in self.jobs(pool, official, items).items():
+            self.exact[layout][name] = result
+            print(f"exact {key(layout)} {name} {result['scope']} bill={result['bill_usd']/1e6:.3f}M "
+                  f"rank={result['rank']} alpha={result['alpha']:.6f}", flush=True)
+
+    def stats(self, layout):
+        return summarize(layout, self.exact.get(layout, {}), self.weights)
+
+    def continue_optimizing(self):
+        return datetime.now(ET).time() < self.deadline
+
+    def coefficients(self, pool, requests):
+        """Refresh all initial columns, then refresh changed-area columns."""
+        data = {}
+        for layout, parent in requests.items():
+            if layout in self.responses:
+                continue
+            if parent is None or parent not in self.responses:
+                columns = tuple(range(len(self.buses)))
+                response = np.zeros((len(self.weights), len(self.buses), len(self.buses)))
+            else:
+                before, after = dict(parent), dict(layout)
+                changed = {b for b in set(before) | set(after) if before.get(b, 0) != after.get(b, 0)}
+                regions = {self.area[b] for b in changed}
+                columns = tuple(i for i, b in enumerate(self.buses) if self.area[b] in regions)
+                response = self.responses[parent].response.copy()
+            data[layout] = (columns, response, [])
+        inputs = {(layout, name): (name, self.fields[name]["path"], layout, self.buses, columns)
+                  for layout, (columns, _, _) in data.items() for name in self.weights}
+        results = self.jobs(pool, sensitivities, inputs)
+        for layout, (columns, response, steps) in data.items():
+            prices = []
+            for j, name in enumerate(self.weights):
+                if (layout, name) not in results:
+                    break
+                with np.load(results[layout, name]) as probe:
+                    step = probe["steps"]
+                    new_response = np.einsum("t,tij->ij", self.price_hours, probe["gamma"])
+                    for i, col in enumerate(columns):
+                        # On refresh, preserve the previous column if none of
+                        # the feasible forward steps can estimate a new one.
+                        if step[i] > 0:
+                            response[j, :, col] = new_response[:, i]
+                    steps.append(dict(zip((self.buses[i] for i in columns), step.tolist())))
+                path = OUT/"exact"/key(layout)/f"{name}.npz"
+                with np.load(path) as exact:
+                    if tuple(exact["buses"]) != tuple(self.buses):
+                        raise RuntimeError(f"inconsistent saved bus ordering for {name} {layout}")
+                    prices.append(self.price_hours @ exact["prices"])
+            if len(prices) != len(self.weights):
+                continue
+            self.responses[layout] = Surrogate(np.array(prices), response, np.array(list(self.weights.values())),
+                                               vector(layout, self.buses))
+            save_json(OUT/"sensitivities"/f"ref-{key(layout)}.json",
+                      dict(layout=layout, previous=parent, fields=list(self.weights),
+                           refreshed_buses=[self.buses[i] for i in columns], step_mw=steps))
+
+    def save_model(self, track, iteration):
+        surrogate = self.responses[track.reference]
+        c, q, raw, eigenvalues = surrogate.coefficients()
+        ref_bill, g = surrogate.scenario_affine()
+        model_id = f"{track.label}-i{iteration}"
+        save_npz(OUT/"models"/f"{model_id}.npz", buses=self.buses, fields=list(self.weights),
+                 c_million_per_mw=c, Qbar_psd_million_per_mw2=q, Qbar_raw_million_per_mw2=raw,
+                 raw_eigenvalues_million_per_mw2=eigenvalues, scenario_affine_gradient_million_per_mw=g,
+                 scenario_reference_bill_million=ref_bill, annual_pv_prices_million_per_mw=surrogate.prices,
+                 scenario_response_million_per_mw2=surrogate.response, weights=surrogate.weights,
+                 reference_mw=surrogate.reference, k=track.k, beta=track.beta, radius_mw=track.radius,
+                 hosting_upper_mw=[self.hosting[b]/1.3 for b in self.buses])
+        return model_id
+
+    def iterate(self, pool, tracks):
+        refresh = {track.reference: None for track in tracks}
+        for iteration in range(1, self.iteration_limit+1):
+            live = [t for t in tracks if not t.done and t.radius >= 100]
+            if not live or not self.continue_optimizing():
+                break
+            self.phase = f"iteration {iteration} sensitivity refresh"
+            self.checkpoint()
+            self.coefficients(pool, {t.reference: refresh.get(t.reference) for t in live})
+            if not self.continue_optimizing():
+                break
+            self.phase = f"iteration {iteration} MIQP"
+            self.checkpoint()
+            requests = {}
+            for t in live:
+                if t.reference not in self.responses:
+                    t.done = True
+                    self.errors.append(f"missing sensitivity model for {t.label} at iteration {iteration}")
+                    continue
+                mid = self.save_model(t, iteration)
+                requests[t.label] = ((self.responses[t.reference], self.hosting, self.buses, t.k, t.beta, t.radius),
+                                     {"time_limit": 60})
+            solves = self.jobs(pool, solve_job, requests)
+            proposals = {label: layout_key(zip(self.buses, mw)) for label, (mw, _) in solves.items() if mw is not None}
+            self.phase = f"iteration {iteration} exact check"
+            self.checkpoint()
+            self.run_exact(pool, proposals.values())
+            for t in live:
+                if t.label not in solves:
+                    t.done = True
+                    continue
+                _, meta = solves[t.label]
+                other = proposals.get(t.label)
+                previous = self.stats(t.reference)
+                result = self.stats(other) if other else None
+                improvement = previous["bill_usd"] - result["bill_usd"] if result and result["a1"] else None
+                accepted = improvement is not None and improvement > 2e6
+                model_id = f"{t.label}-i{iteration}"
+                log = dict(track=t.label, start=t.start, k=t.k, beta=t.beta, iteration=iteration,
+                           radius=t.radius, reference=t.reference, reference_bill_usd=previous["bill_usd"],
+                           proposal=other, exact=result, improvement_usd=improvement, accepted=accepted,
+                           model=model_id, solver=meta)
+                self.trajectory.append(log)
+                if accepted:
+                    refresh.setdefault(other, t.reference)
+                    t.reference = t.best = other
+                    t.model = model_id
+                else:
+                    t.radius //= 2
+                    if t.radius < 100 or meta["status"] == "infeasible_bounds" and t.best is None:
+                        t.done = True
+                print(f"iter {iteration} {t.label} {log['radius']}MW {meta['status']} "
+                      f"{other} {improvement=} {accepted=}", flush=True)
+            self.checkpoint()
+
+    def final_selection(self, pool, tracks):
+        self.phase = "exact selection and robustness gate"
+        layouts = {layout_key(A): ["A"], layout_key(B): ["B"]}
+        for k in (3, 4, 6, 15):
+            for beta in (0., .25):
+                eligible = [t for t in tracks if (t.k, t.beta) == (k, beta) and t.best is not None]
+                if not eligible:
+                    continue
+                t = min(eligible, key=lambda t: self.stats(t.best)["bill_usd"])
+                layouts.setdefault(t.best, []).append(t.model or t.label)
+        self.run_exact(pool, layouts)
+        ordered = sorted(((self.stats(layout), names) for layout, names in layouts.items()),
+                         key=lambda t: (not t[0]["a1"], -t[0].get("points", 0), -t[0].get("first", 0),
+                                        t[0].get("bill_usd", float("inf")), t[0]["key"]))
+        self.pool_candidates = {stats["key"]: dict(stats, sources=names) for stats, names in ordered}
+        self.checkpoint()
+        items = {}
+        top = [layout_key(row["layout"]) for row, _ in ordered if row["a1"]][:2]
+        for layout in top:
+            anchor = min(layout, key=lambda v: (-v[1], v[0]))[0]
+            for background in ("L0-0", "L1-301", "L1-313"):
+                path = gate_field(anchor, background)
+                items[key(layout), path.name] = (path.name, path, layout, self.buses)
+        results = self.jobs(pool, official, items)
+        for layout in top:
+            instance = key(layout)
+            rows = {name: results.get((k, name)) for k, name in items if k == instance}
+            passed = all(row is not None and passing_gate(row) for row in rows.values())
+            self.gate_results[instance] = dict(passed=passed, fields=rows)
+            if passed and self.winner is None:
+                self.winner = instance
+        if self.winner:
+            layout = self.pool_candidates[self.winner]["layout"]
+            write_bid(OUT/"recommended.csv", layout)
+            self.checker = verify(OUT/"recommended.csv")
+        self.phase = "finished"
+        self.checkpoint()
+
+    def run(self, mode):
+        with ProcessPoolExecutor(self.workers, mp_context=mp.get_context("spawn")) as pool:
+            self.screens = self.jobs(pool, screen, {n: (n,d["path"],B,self.buses) for n,d in self.fields.items()})
+            eligible = [n for n in self.fields if self.screens.get(n, {}).get("status") == "full"]
+            mass = sum(self.fields[n]["prior"] for n in eligible)
+            self.weights = {n: self.fields[n]["prior"]/mass for n in eligible} if mass else {}
+            self.checkpoint()
+            if not self.weights or len(self.screens) != len(self.fields):
+                raise RuntimeError("incomplete A1 scenario screen")
+            self.phase = "reference exact checks"
+            self.run_exact(pool, (A, B, rival_start()))
+            self.checkpoint()
+            for initial in (B,):
+                if not self.stats(layout_key(initial))["a1"]:
+                    raise RuntimeError(f"initial reference not fully served on official evaluator: {initial}")
+            tracks = []
+            for label, initial in (("B", layout_key(B)), ("rival09", rival_start())):
+                if not self.stats(initial)["a1"]:
+                    self.errors.append(f"{label} start is not fully served in all retained fields")
+                    continue
+                for k in (3, 4, 6, 15):
+                    for beta in (0., .25):
+                        tracks.append(Track(label,k,beta,initial,best=initial if len(initial)<=k else None))
+            if mode != "baseline":
+                self.iterate(pool, tracks)
+            self.final_selection(pool, tracks)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--iterations", type=int, choices=range(1,5), default=4)
+    parser.add_argument("--deadline", type=time.fromisoformat, default=time(20,30))
+    parser.add_argument("--mode", choices=("full", "baseline"), default="full")
+    args = parser.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    campaign = Campaign(args.workers, args.iterations, args.deadline)
+    try:
+        campaign.run(args.mode)
+    except Exception as exc:
+        campaign.errors.append(f"{type(exc).__name__}: {exc}")
+        campaign.checkpoint()
+        raise
+
+
+if __name__ == "__main__":
+    main()
+total 120
+drwxr-xr-x@  5 vardhans  staff    160 Dec 10 15:08 .
+drwxr-xr-x@ 11 vardhans  staff    352 Dec 10 15:08 ..
+-rw-r--r--@  1 vardhans  staff  53348 Dec 10 15:08 codex.log
+-rw-r--r--@  1 vardhans  staff      0 Dec 10 15:08 codex_last_message.md
+-rw-r--r--@  1 vardhans  staff   3142 Dec 10 15:08 codex_prompt.md
+C1-301-nbr-5279-610d7e82a3f317.json
+C1-301-nbr-6056-610d7e82a3f317.json
+C1-301-nbr-6292-610d7e82a3f317.json
+C1-302-nbr-5279-610d7e82a3f317.json
+C1-302-nbr-6056-610d7e82a3f317.json
+C1-302-nbr-6292-610d7e82a3f317.json
+C1-305-nbr-5279-610d7e82a3f317.json
+C1-305-nbr-6056-610d7e82a3f317.json
+C1-305-nbr-6292-610d7e82a3f317.json
+C1-310-spread-r5-610d7e82a3f317.json
+C1-310-spread-r6-610d7e82a3f317.json
+C1-311-spread-r5-610d7e82a3f317.json
+C1-311-spread-r6-610d7e82a3f317.json
+C1-313-spread-r5-610d7e82a3f317.json
+C1-313-spread-r6-610d7e82a3f317.json
+L0-0-610d7e82a3f317.json
+L0-0-610d7e82a3f317.npz
+L1-301-610d7e82a3f317.json
+L1-302-610d7e82a3f317.json
+L1-305-610d7e82a3f317.json
+L1-310-610d7e82a3f317.json
+L1-311-610d7e82a3f317.json
+L1-313-610d7e82a3f317.json
+L3-1014-crowding-replay-full-bid-copies-610d7e82a3f317.json
+L3-1014-crowding-replay-full-bid-copies-610d7e82a3f317.npz
+L3-1015-crowding-diversified-full-bid-copies-610d7e82a3f317.json
+L3-1015-crowding-diversified-full-bid-copies-610d7e82a3f317.npz
+L3-1107-crowding-heavy-storage-full-bid-copies-610d7e82a3f317.json
+L3-1107-crowding-heavy-storage-full-bid-copies-610d7e82a3f317.npz
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+Set parameter Username
+Set parameter LicenseID to value 2777181
+Academic license - for non-commercial use only - expires 2027-02-10
+L3-1015-crowding-diversified-full-bid-copies (('5358', 850), ('6292', 450), ('6197', 200)) joint 1778271163.87761 4 10.45635570900049
+L3-1014-crowding-replay-full-bid-copies (('5358', 850), ('6292', 450), ('6197', 200)) joint 1781413944.3050277 3 13.691941041965038
+L3-1107-crowding-heavy-storage-full-bid-copies (('5358', 850), ('6292', 450), ('6197', 200)) joint 1778072040.4019141 3 20.304507708991878
+L0-0 (('5358', 850), ('6292', 450), ('6197', 200)) joint 1767753759.3729692 2 23.210496083949693
+L3-1014-crowding-replay-full-bid-copies (('5358', 750), ('7209', 400), ('6197', 350)) joint 1742209066.9895132 1 14.47725283401087
+L0-0 (('5358', 750), ('7209', 400), ('6197', 350)) joint 1731582099.7221894 1 21.23680545797106
+L3-1015-crowding-diversified-full-bid-copies (('5358', 750), ('7209', 400), ('6197', 350)) joint 1739911210.8676112 1 12.666513375006616
+L3-1015-crowding-diversified-full-bid-copies (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1757407231.4528654 2 10.42217866703868
+L3-1107-crowding-heavy-storage-full-bid-copies (('5358', 750), ('7209', 400), ('6197', 350)) joint 1735104391.1282427 1 21.8589336250443
+L3-1014-crowding-replay-full-bid-copies (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1760346132.117823 2 13.704485249938443
+L0-0 (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1751866880.3447044 2 27.105130042065866
+L3-1107-crowding-heavy-storage-full-bid-copies (('1033', 50), ('1047', 125), ('3018', 50), ('3041', 275), ('3082', 50), ('6102', 50), ('6197', 100), ('6254', 100), ('7018', 100), ('7042', 100), ('7076', 100), ('7186', 50), ('8057', 100), ('8067', 100), ('8071', 150)) joint 1749973916.3689706 2 31.271199584007263
+
+exec
+/bin/zsh -lc "ps -axo pid,ppid,etime,%cpu,rss,command | rg 'miqp|multiprocessing' | cut -c 1-220; git log -5 --oneline; rg -n 'score|annuity' ercot-connection-game/src/ercot_game/scoring.py" in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+exec
+/bin/zsh -lc 'diff -u configs/scoring/dispatch_scoring_rules_500mw.json ercot-connection-game/data/teaching/dispatch_scoring_rules_representative_v1.json; cat analysis/week3/w3s1_miqp/model.py; cat runs/w3s1-miqp/screen/L1-301*.json; ls runs/w3s1-miqp/exact' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ exited 2 in 237ms:
+zsh:1: operation not permitted: ps
+8ca3e9b Add post Week 2 Submission 2 analysis
+0d3eeb1 Merge commit '16878023007d9a262f115b13290a1ae277056b0d' into Saket
+1687802 Squashed 'ercot-connection-game/' changes from b3b04c8..7a402e7
+adc95b0 Add Codex Cloud handoff for ERCOT team strategy
+307c69a Merge remote Saket updates before publishing W1S1 work
+rg: ercot-connection-game/src/ercot_game/scoring.py: IO error for operation on ercot-connection-game/src/ercot_game/scoring.py: No such file or directory (os error 2)
+
+ succeeded in 403ms:
+--- configs/scoring/dispatch_scoring_rules_500mw.json	2026-12-10 15:00:52
++++ ercot-connection-game/data/teaching/dispatch_scoring_rules_representative_v1.json	2026-12-10 15:00:52
+@@ -1,5 +1,5 @@
+ {
+-  "rules_version": "dispatch-scoring-finalized-500mw",
++  "rules_version": "dispatch-scoring-representative-v1",
+   "status": "released",
+   "description": "Ten-year present-value scoring rules for the ACTIVSg2000 representative-day package (5 days x 24 one-hour periods). Each energy-based term of period t is weighted by period_weight_hours[t] = time_step_hours x day weight x present_value_annuity_factor; capital costs are charged once, undiscounted. Energy purchases (when enabled for the week) settle at joint-dispatch LMPs; these are instructional model outputs, not an ERCOT price forecast.",
+   "scenario_package": "activsg2000-representative-v1",
+@@ -381,7 +381,7 @@
+     7.023581541
+   ],
+   "max_generator_to_connection_ratio": 1.0,
+-  "max_team_connection_capacity_mw": 500.0,
++  "max_team_connection_capacity_mw": 1500.0,
+   "generator_capital_cost_per_mw": 2000000.0,
+   "site_cost_per_mw": 25000000.0,
+   "infeasible_score": 0.0,
+@@ -437,6 +437,8 @@
+     "basis": "rounded 2028 moderate four-hour projection from NREL's 2023 utility-scale battery cost update",
+     "evaluator_mapping": "Storage operating cost is not charged; one exact daily cycle per representative day, starting and ending at half energy."
+   },
+-  "allocation_rule": "When the submitted plans do not fit the grid together, every site i gets a fraction alpha_i in [0, 1] that scales its connection, generator and storage capacities. The fractions maximize the total served connection capacity sum_i alpha_i C_i over the 120 periods (storage cycling daily); ties are broken by minimizing sum_i C_i (1 - alpha_i)^2, which makes the allocation unique. There is no minimum allocation. Capital is charged on the allocated capacities.",
+-  "max_team_connection_capacity_basis": "Finalized project capacity: 500 MW per team per submission."
++  "allocation_rule": "When the submitted plans do not fit the grid together, every site i gets a fraction alpha_i in [0, 1] that scales its connection, generator and storage capacities. A site's generator is behind the meter, so the site asks the grid for w_i = C_i - G_i (storage is dispatched by the grid and is not subtracted). The fractions maximize the total grid request served, sum_i alpha_i w_i, over the 120 periods (storage cycling daily); ties are broken by minimizing sum_i w_i (1 - alpha_i)^2, which makes the allocation unique and gives sites that tie the same fraction. A site with G_i = C_i asks nothing of the grid and is always served in full. There is no minimum allocation. Capital is charged on the allocated capacities.",
++  "max_team_connection_capacity_basis": "Each team may request at most 1,500 MW of connection capacity in total per submission. With every generator available and branch limits at 90% (package revision 2) the peak-hour generation reserve is about 18.1 GW, so ten teams at the cap (15 GW) stay below it and transmission lines, not generation, decide who is cut. The reference plan for absolute points is 1,500 MW run off the grid (G = C).",
++  "energy_price_cap_per_mwh": 5000.0,
++  "energy_price_cap_basis": "Grid purchases are settled at the bus LMP floored at $0 and capped at $5,000/MWh. A congested line can push a bus's LMP far above any generator offer; ERCOT caps settlement prices at $5,000/MWh."
+ }
+"""Convex finite-difference MIQP in $M, with linearized scenario CVaR."""
+from dataclasses import dataclass
+import math
+
+import gurobipy as gp
+import numpy as np
+
+from .inputs import DELTA, MIN_SITE, TOTAL
+
+USD_PER_MILLION = 1e6
+
+
+@dataclass(frozen=True)
+class Surrogate:
+    prices: np.ndarray  # discounted annual sum [scenario, bus], in $M / MW
+    response: np.ndarray  # discounted annual sum [scenario, price bus, load bus], $M / MW^2
+    weights: np.ndarray
+    reference: np.ndarray
+
+    def coefficients(self):
+        linear = self.weights @ (self.prices - self.response @ self.reference)
+        raw = np.tensordot(self.weights, self.response, axes=1)
+        symmetric = (raw + raw.T) / 2
+        eigenvalues, basis = np.linalg.eigh(symmetric)
+        psd = (basis * np.maximum(eigenvalues, 0)) @ basis.T
+        return linear, psd, symmetric, eigenvalues
+
+    def scenario_affine(self):
+        """First-order Taylor approximation to each bill at the reference."""
+        ref_bill = self.prices @ self.reference
+        gradient = self.prices + self.response.transpose(0, 2, 1) @ self.reference
+        return ref_bill, gradient
+
+
+def active_constraints(m, reference, hosting, buses, k, radius):
+    units = np.floor(np.array([hosting[b] for b in buses]) / 1.3 / DELTA + 1e-9)
+    return dict(total_mw=int(m.sum()), sites=int(np.count_nonzero(m)), site_cap_active=bool(np.count_nonzero(m) == k),
+                min_site=[b for b, x in zip(buses, m) if x == MIN_SITE],
+                hosting_grid_cap=[b for b, x, n in zip(buses, m, units) if x > 0 and x == n * DELTA],
+                hosting_continuous_cap=[b for b, x in zip(buses, m) if x > 0 and abs(x-hosting[b]/1.3) < 1e-6],
+                trust_bound=[b for b, x, ref in zip(buses, m, reference) if abs(x-ref) == radius])
+
+
+def solve(surrogate, hosting, buses, k, beta, radius, *, time_limit=50):
+    c, q, raw, eig = surrogate.coefficients()
+    ref = surrogate.reference
+    upper = np.floor(np.array([hosting[b] for b in buses]) / 1.3 / DELTA + 1e-9).astype(int)
+    lower_band = np.maximum(0, np.ceil((ref-radius)/DELTA)).astype(int)
+    upper_band = np.minimum.reduce([upper, np.floor((ref+radius)/DELTA).astype(int),
+                                    np.full(len(buses), TOTAL//DELTA)])
+    # Collapse obvious infeasibilities before creating a model.
+    if (np.any(lower_band > upper_band) or lower_band.sum() > TOTAL//DELTA
+            or np.sort(upper_band)[-k:].sum() < TOTAL//DELTA
+            or np.count_nonzero(lower_band) > k):
+        return None, dict(status="infeasible_bounds")
+    ref_bill, gradient = surrogate.scenario_affine()
+    with gp.Env(empty=True) as env:
+        env.setParam("OutputFlag", 0)
+        env.start()
+        with gp.Model("w3s1_miqp", env=env) as model:
+            model.Params.Threads = 1
+            model.Params.TimeLimit = max(0.01, time_limit)
+            model.Params.MIPGap = 1e-4
+            model.Params.NonConvex = 0
+            n = model.addMVar(len(buses), vtype=gp.GRB.INTEGER, lb=lower_band, ub=upper_band, name="units")
+            y = model.addMVar(len(buses), vtype=gp.GRB.BINARY, name="open")
+            m = DELTA * n
+            model.addConstr(n.sum() == TOTAL//DELTA, name="team_cap")
+            model.addConstr(y.sum() <= k, name="site_cap")
+            model.addConstr(n >= math.ceil(MIN_SITE/DELTA) * y, name="min_size")
+            model.addConstr(n <= upper * y, name="hosting")
+            expr = c @ m + n @ (q * DELTA**2) @ n
+            if beta > 0:
+                eta = model.addVar(lb=-gp.GRB.INFINITY, name="VaR")
+                z = model.addMVar(len(ref_bill), lb=0, name="excess")
+                model.addConstr(z >= ref_bill + gradient @ (m-ref) - eta, name="risk")
+                expr += beta * (eta + 10 * (surrogate.weights @ z))
+            model.setObjective(expr)
+            if (np.count_nonzero(ref) <= k and np.all(ref/DELTA <= upper_band)
+                    and np.all(ref/DELTA >= lower_band)
+                    and np.all((ref == 0) | (ref >= MIN_SITE))):
+                n.Start = ref/DELTA
+                y.Start = (ref > 0).astype(float)
+            model.optimize()
+            status = {gp.GRB.OPTIMAL: "optimal", gp.GRB.INFEASIBLE: "infeasible",
+                      gp.GRB.TIME_LIMIT: "time_limit"}.get(model.Status, str(model.Status))
+            meta = dict(status=status, runtime_s=model.Runtime, min_eigenvalue=float(eig[0]),
+                        negative_eigenvalues=int(np.count_nonzero(eig < -1e-10)),
+                        psd_correction_frobenius=float(np.linalg.norm(q-raw)),
+                        total_variables=model.NumVars)
+            if not model.SolCount:
+                return None, meta
+            candidate = np.rint(n.X).astype(int) * DELTA
+            assert (candidate.sum() == TOTAL and np.count_nonzero(candidate) <= k
+                    and np.all(candidate <= upper*DELTA) and np.all(abs(candidate-ref) <= radius+1e-6)
+                    and np.all((candidate == 0) | (candidate >= MIN_SITE)))
+            meta.update(objective_million=model.ObjVal, bound_million=model.ObjBound, mip_gap=model.MIPGap,
+                        active=active_constraints(candidate, ref, hosting, buses, k, radius))
+            return candidate, meta
+{
+  "status": "infeasible",
+  "proof": "representative day 5 is infeasible at full award",
+  "day": 5,
+  "field": "L1-301",
+  "field_sha256": "88496fcb42809d3d83cdf9af814bcd85e56a525742f052d47ddd0823ec7452b2",
+  "layout": [
+    [
+      "5358",
+      750
+    ],
+    [
+      "7209",
+      400
+    ],
+    [
+      "6197",
+      350
+    ]
+  ],
+  "runtime_s": 11.330268665915355
+}
+31935b99657475
+610d7e82a3f317
+bc24c8065e0724
+
+2026-12-10T20:08:55.645528Z ERROR codex_core::tools::router: error=failed to parse function arguments: duplicate field `title` at line 1 column 41
+codex
+The repo guidance says to use the finalized 500 MW cap, but the Dec 10 brief, both finalists, and the supplied rival fields use 1,500 MW per team. Is 1,500 MW the intended W3S1 cap for both modeling and the full evaluator gate?
+- Yes, use 1,500 MW for W3S1
+- No, use the finalized 500 MW cap
+exec
+/bin/zsh -lc "rg -n 'W3S1|1,500|1500' notes/* | tail -65; rg -n 'status|L1-' runs/w3s1-miqp/screen/L1*.json" in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+exec
+/bin/zsh -lc "rg --files ercot-connection-game | rg '(batch_evaluation|scor|csv_checker|dcopf).py"'$'"'; cat analysis/week3/w3s1_miqp/README.md; head -100 analysis/week3/w3s1_miqp/campaign.py; ls -la analysis/week3/w3s1_miqp_det" in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ exited 1 in 191ms:
+ercot-connection-game/tests/test_batch_evaluation.py
+ercot-connection-game/tests/test_dcopf.py
+ercot-connection-game/src/ercot_game/batch_evaluation.py
+ercot-connection-game/tools/activsg2000/dcopf.py
+# W3S1 minimum-bill siting
+
+Run from the worktree root with the adjacent checkout's Python environment.
+The adjacent checkout supplies read-only field and bus-screen artifacts.
+Set `W3S1_MAIN` if that checkout has a different name or location.
+
+```sh
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+../ece51032-ercot-team/.venv/bin/python -m analysis.week3.w3s1_miqp.campaign --workers 8
+```
+
+The 1,500 MW study uses the tracked instructor representative release and
+matching scoring rules. The separate 500 MW historical team release is not
+the configuration of this experiment. No submission files are changed.
+
+The pipeline screens full award at finalist B, redispatches sensitivities
+with exact daily storage cycles and no allocation, and verifies final
+competition scores with the unmodified course batch API. It writes content
+keys and field hashes, per-field scores, model coefficients, trajectory,
+gate results, checker output, and a recommendation below
+`runs/w3s1-miqp/`. The numerical solvers may choose different optimal LMP
+duals in degenerate cases.
+"""Run the full-award sequential MIQP study and exact course verification."""
+import argparse
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from dataclasses import dataclass
+from datetime import datetime, time
+import json
+import multiprocessing as mp
+from pathlib import Path
+import sys
+from zoneinfo import ZoneInfo
+
+import numpy as np
+
+from .dispatch import rules
+from .inputs import A, B, OUT, TOTAL, candidate_buses, fields, gate_field, layout_key, read_csv, rival_start, write_bid, BRUTE
+from .jobs import key, official, save_json, save_npz, screen, sensitivities, vector
+from .model import USD_PER_MILLION, Surrogate, solve
+from .report import report, verify
+
+ET = ZoneInfo("America/Indiana/Indianapolis")
+
+
+def exact_full(row):
+    return (row["scope"] == "joint" and row["class_award_mw"] >= 10*TOTAL-.01
+            and row["class_alpha"] >= 1-1e-6)
+
+
+def passing_gate(row):
+    return row["award_mw"] >= TOTAL-.01 and row["alpha"] >= 1-1e-6
+
+
+def rank_points(rank):
+    if not 1 <= rank <= 10:
+        raise ValueError(f"invalid ten-team rank: {rank}")
+    return 5 - (rank-1)//2
+
+
+def summarize(layout, rows, weights):
+    missing = sorted(set(weights)-set(rows))
+    if missing:
+        return dict(key=key(layout), layout=layout, missing=missing, a1=False)
+    weighted = lambda feature: sum(p*feature(rows[s]) for s, p in weights.items())
+    return dict(key=key(layout), layout=layout, missing=[], a1=all(exact_full(r) for r in rows.values()),
+                bill_usd=weighted(lambda r: r["bill_usd"]), rank=weighted(lambda r: r["rank"]),
+                first=weighted(lambda r: r["rank"] == 1), points=weighted(lambda r: rank_points(r["rank"])),
+                worst=max(r["rank"] for r in rows.values()), gap_usd=weighted(lambda r: r["gap_to_top_usd"]),
+                worst_gap_usd=max(r["gap_to_top_usd"] for r in rows.values()),
+                alpha=min(r["alpha"] for r in rows.values()), class_alpha=min(r["class_alpha"] for r in rows.values()))
+
+
+@dataclass
+class Track:
+    start: str
+    k: int
+    beta: float
+    reference: tuple
+    radius: int = 500
+    best: tuple | None = None
+    model: str | None = None
+    done: bool = False
+
+    @property
+    def label(self):
+        return f"{self.start}-K{self.k}-beta{self.beta:g}"
+
+
+def solve_job(job):
+    return solve(*job[0], **job[1])
+
+
+class Campaign:
+    def __init__(self, workers, iteration_limit, deadline):
+        self.buses, self.hosting, self.selection = candidate_buses()
+        rows = read_csv(BRUTE / "bus_metrics_final.csv")
+        self.area = {r["bus_id"]: r["area"] for r in rows}
+        self.fields = fields()
+        self.workers, self.iteration_limit, self.deadline = workers, iteration_limit, deadline
+        self.price_hours = np.asarray(rules().period_weight_hours) / USD_PER_MILLION
+        self.weights, self.screens, self.exact, self.responses, self.trajectory = {}, {}, {}, {}, []
+        self.errors = []
+        self.phase = "full-award screen"
+        self.pool_candidates, self.gate_results = {}, {}
+        self.winner = None
+        self.checker = None
+
+    def jobs(self, pool, function, items):
+        futures = {pool.submit(function, item): label for label, item in items.items()}
+        found = {}
+        for f in as_completed(futures):
+            label = futures[f]
+            try:
+                found[label] = f.result()
+            except Exception as exc:
+                message = f"{function.__name__} {label}: {type(exc).__name__}: {exc}"
+                self.errors.append(message)
+                print(message, flush=True)
+        return found
+
+    def checkpoint(self):
+        save_json(OUT/"campaign.json", dict(
+ls: analysis/week3/w3s1_miqp_det: No such file or directory
+
+ succeeded in 205ms:
+notes/W3S1_bill_MIQP_deterministic_addendum.md:12:- Same assumptions A1-A6 and same constraints as the main brief (notes/W3S1_bill_MIQP_codex_note.md).
+notes/W3S1_bill_MIQP_codex_note.md:1:# W3S1: minimum-bill siting as an optimization problem (Codex implementation note)
+notes/W3S1_bill_MIQP_codex_note.md:3:December 10, 2026. W3S1 is due tonight, 11:59 PM Eastern. Aim to have verified results by about 9:30 PM Eastern.
+notes/W3S1_bill_MIQP_codex_note.md:12:1. A1, full award for everyone: alpha_s = 1 for every site of every team. W3S1 starts from a reset grid with enough generation and transfer capability for the class's 15 GW. The allocation step is not modeled; the evaluator reduces to the 120-hour economic DCOPF dispatch.
+notes/W3S1_bill_MIQP_codex_note.md:14:3. A3, fixed income terms: IT value and site cost are identical for every fully served 1,500 MW team ($92.290B - $37.5B). Our score is a constant minus our ten-year energy bill, and ranking among fully served teams is decided by the bill.
+notes/W3S1_bill_MIQP_codex_note.md:27:subject to sum_b m_b = 1500; L*y_b <= m_b <= U_b*y_b; sum_b y_b <= K; m_b in Delta*Z>=0; y_b binary. lambda(m) is defined by the duals of each hourly DCOPF, so this is a bilevel program (MPEC).
+notes/W3S1_bill_MIQP_codex_note.md:51:- Keeping 1500 MW total: either subtract delta proportionally from m0's sites or use pure +delta; be consistent and note which.
+notes/Saket_Initial_Findings.md:25:| Graded scores included | W2S1, W2S2, W3S1, W3S2 |
+notes/Saket_Initial_Findings.md:119:S = W2S1 + W2S2 + W3S1 + W3S2, in billions of USD
+notes/Saket_Findings_11-19-2026.md:22:- In the **original four fields**, the cheapest tested plan with exactly 500 MW of S1 admission used a **35 MW / 140 MWh battery** and zero generation. It cost **$49M**. A 25 MW / 100 MWh battery had a slightly higher mean W3S1 score, with a minimum award of **499.944 MW**. These smaller plans were evaluated in S1 only.
+notes/post_week_two_submission_two_analysis.md:10:Team 07 received the full 1,500 MW at bus 6161 with a 1,500 MW / 6,000 MWh
+notes/post_week_two_submission_two_analysis.md:33:| Team 07 received the full 1,500 MW | 186 | 338 |
+notes/post_week_two_submission_two_analysis.md:39:The comparison treats awards within 0.01 MW of 1,500 MW as full and compares
+notes/post_week_two_submission_two_analysis.md:41:from randomized cases with a winner awarded about 1,500 MW, zero local
+notes/post_week_two_submission_two_analysis.md:43:combination costs $525M less than Team 07's 1,500 MW battery and reproduces
+notes/post_week_two_submission_two_analysis.md:57:observed rival total. Team 07's own 1,500 MW is removed from both sides.
+notes/post_week_two_submission_two_analysis.md:70:- The paired campaign summary is stored at `runs/week2-s2-single-battery1500/comparison_6197_vs_6161_all_sets.csv`. The 6161 case JSON files in the saved, gap, randomized, and control runs contain the full class scores and site awards used for this comparison.
+notes/game_mechanics_reference.md:446:- W3S1: about $24.836B
+notes/game_mechanics_reference.md:596:W2S1 + W2S2 + W3S1 + W3S2
+notes/OFFICIAL_EVALUATION.md:275:| Reference plan B | 49.67 | billion USD | Final score (sum of W2S1, W2S2, W3S1, W3S2) of one team alone running 1,000 MW off the grid (G = C): 24.84B + 0 + 24.84B + 0; computed analytically (`data/teaching/reference_plan/`). |
+notes/current_state_of_project.md:41:- The previously proposed 1,500 MW and 2,000 MW plans are invalid under the 1,000 MW per-team/per-submission cap.
+notes/current_state_of_project.md:62:- The final score is the sum of four graded rounds: W2S1, W2S2, W3S1, and W3S2.
+notes/current_state_of_project.md:71:4. **“A larger standalone site will always be feasible and useful.”** Disproved for 1,500 MW and 2,000 MW requests, which exceed the released 1,000 MW cap.
+notes/current_state_of_project.md:128:7. **Do not submit 1,500 MW or 2,000 MW counterfactual plans.** They are invalid under the released cap.
+notes/current_state_of_project.md:157:   - include W2S1, W2S2, W3S1, and W3S2
+notes/carter_week1_notes/site_size_and_competition_study.md:12:the 1,500 MW and 2,000 MW plans were created as CSVs but rejected by the
+notes/carter_week1_notes/site_size_and_competition_study.md:14:confirmed that a 1,500 MW request is invalid under the 1,000 MW team cap.
+notes/carter_week1_notes/site_size_and_competition_study.md:57:| Bus | 1,500 MW result | 2,000 MW result |
+notes/carter_week1_notes/week1_strategy_recommendation.md:126:- The 1,500 MW and 2,000 MW site-size requests were rejected by the released
+notes/carter_week1_notes/artifact_index.md:39:| [no_comp_bus1079_1500mw.csv](../analysis/site_size_sweep/no_comp_bus1079_1500mw.csv) | `C:\Users\RZ1M4L\OneDrive - General Motors\Documents\GitHub\ece51032-ercot-team\analysis\site_size_sweep\no_comp_bus1079_1500mw.csv` | Input data-center plan for the standalone preview at bus 1079 requesting 1500 MW. |
+notes/carter_week1_notes/artifact_index.md:43:| [no_comp_bus2054_1500mw.csv](../analysis/site_size_sweep/no_comp_bus2054_1500mw.csv) | `C:\Users\RZ1M4L\OneDrive - General Motors\Documents\GitHub\ece51032-ercot-team\analysis\site_size_sweep\no_comp_bus2054_1500mw.csv` | Input data-center plan for the standalone preview at bus 2054 requesting 1500 MW. |
+notes/carter_week1_notes/artifact_index.md:47:| [no_comp_bus6062_1500mw.csv](../analysis/site_size_sweep/no_comp_bus6062_1500mw.csv) | `C:\Users\RZ1M4L\OneDrive - General Motors\Documents\GitHub\ece51032-ercot-team\analysis\site_size_sweep\no_comp_bus6062_1500mw.csv` | Input data-center plan for the standalone preview at bus 6062 requesting 1500 MW. |
+notes/carter_week1_notes/artifact_index.md:51:| [no_comp_bus6298_1500mw.csv](../analysis/site_size_sweep/no_comp_bus6298_1500mw.csv) | `C:\Users\RZ1M4L\OneDrive - General Motors\Documents\GitHub\ece51032-ercot-team\analysis\site_size_sweep\no_comp_bus6298_1500mw.csv` | Input data-center plan for the standalone preview at bus 6298 requesting 1500 MW. |
+notes/carter_week1_notes/artifact_index.md:55:| [no_comp_bus7414_1500mw.csv](../analysis/site_size_sweep/no_comp_bus7414_1500mw.csv) | `C:\Users\RZ1M4L\OneDrive - General Motors\Documents\GitHub\ece51032-ercot-team\analysis\site_size_sweep\no_comp_bus7414_1500mw.csv` | Input data-center plan for the standalone preview at bus 7414 requesting 1500 MW. |
+runs/w3s1-miqp/screen/L1-313-610d7e82a3f317.json:2:  "status": "infeasible",
+runs/w3s1-miqp/screen/L1-313-610d7e82a3f317.json:5:  "field": "L1-313",
+runs/w3s1-miqp/screen/L1-310-610d7e82a3f317.json:2:  "status": "infeasible",
+runs/w3s1-miqp/screen/L1-310-610d7e82a3f317.json:5:  "field": "L1-310",
+runs/w3s1-miqp/screen/L1-301-610d7e82a3f317.json:2:  "status": "infeasible",
+runs/w3s1-miqp/screen/L1-301-610d7e82a3f317.json:5:  "field": "L1-301",
+runs/w3s1-miqp/screen/L1-305-610d7e82a3f317.json:2:  "status": "infeasible",
+runs/w3s1-miqp/screen/L1-305-610d7e82a3f317.json:5:  "field": "L1-305",
+runs/w3s1-miqp/screen/L1-302-610d7e82a3f317.json:2:  "status": "infeasible",
+runs/w3s1-miqp/screen/L1-302-610d7e82a3f317.json:5:  "field": "L1-302",
+runs/w3s1-miqp/screen/L1-311-610d7e82a3f317.json:2:  "status": "infeasible",
+runs/w3s1-miqp/screen/L1-311-610d7e82a3f317.json:5:  "field": "L1-311",
+
+exec
+/bin/zsh -lc "rg -n 'def |energy_cost|grid_purchase|storage_dispatch|site_fraction' ercot-connection-game/src/ercot_game/batch_evaluation.py | tail -110; cat ercot-connection-game/data/teaching/game_release_representative_v1.json | head -60; git status --short; ls analysis/week3/w3s1_miqp" in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ succeeded in 479ms:
+142:    def __post_init__(self) -> None:
+186:    def weight_for(self, period_index: int) -> float:
+206:    def __post_init__(self) -> None:
+218:    def generator_ids_for(self, team_id: str) -> frozenset[str]:
+221:    def storage_ids_for(self, team_id: str) -> frozenset[str]:
+225:def _normalize_capital_ids(
+255:    energy_cost: float
+300:    site_fraction_by_team: dict[str, dict[str, float]] = field(default_factory=dict)
+323:def load_scoring_rules(
+371:def _unparsed_team_id(path: Path) -> str:
+375:def _full_path_sort_key(path: Path) -> str:
+379:def _collect_paths(
+481:def collect_csv_submissions(
+521:def _collect_evaluation_inputs(
+568:def _score_team(
+578:    energy_cost_enabled: bool | None = None,
+582:    The game sets ``energy_cost_enabled`` per week, independently of the
+588:    charge_energy = _energy_cost_enabled(submission_number, energy_cost_enabled)
+595:    served = it_value = energy_cost = generator_cost = 0.0
+604:            grid_purchase_by_team = getattr(period, "grid_purchase_mw_by_team", None)
+605:            purchases_by_bus = getattr(period, "grid_purchase_mw_by_team_by_bus", None)
+608:            def settlement_price(bus_id: str) -> float:
+619:                energy_cost += sum(
+624:                if grid_purchase_by_team is not None:
+625:                    grid_purchase = grid_purchase_by_team.get(team_id, max(0.0, load - generation))
+627:                    grid_purchase = max(0.0, load - generation)
+633:                energy_cost += grid_purchase * price * weight
+695:    score = it_value - energy_cost - generator_cost - generator_capital - storage_capital - site_cost
+704:        energy_cost=energy_cost,
+714:def capped_lmp(lmp: float, cap: float | None) -> float:
+720:def _energy_cost_enabled(submission_number: int | None, energy_cost_enabled: bool | None) -> bool:
+721:    if energy_cost_enabled is None:
+723:    if not isinstance(energy_cost_enabled, bool):
+724:        raise ValueError("energy_cost_enabled must be a boolean or None")
+725:    return energy_cost_enabled
+728:def _infeasible_score(
+745:        energy_cost=0.0,
+756:def _validate_rules(
+762:    energy_cost_enabled: bool | None = None,
+779:        energy_cost_enabled is None
+790:def _validate_period_mapping(
+809:def _source_indexed_plans(
+860:def _expand_plans_for_horizon(
+874:def _relabel_dispatch_periods(
+902:def _scaled_plan(plan: TeamPlan, alpha_by_site: Mapping[str, float]) -> TeamPlan:
+909:    def alpha(site_id: str) -> float:
+969:    def capped_request_capacity_mw_by_team(self) -> dict[str, float]:
+973:    def total_projected_load_mwh(self) -> float:
+977:    def proportional_fair_utility(self) -> float:
+980:    def __iter__(self):
+1002:def _projection_request_capacity_mw(plan: TeamPlan) -> float:
+1006:def _projection_requested_load_mwh(
+1023:def _projection_utility(
+1039:def _allocation_sites(
+1083:def _utilitarian_allocation(
+1208:        site_fraction_by_team=alpha_by_team,
+1223:def _dispatch_plans(
+1304:def _evaluation_plans(
+1335:def _validate_capital_cost_scope(
+1366:def _validate_site_cost_scope(
+1390:def _validate_site_cost_capacity_scope(
+1408:def evaluate_csv_batch(
+1435:    energy_cost_enabled: bool | None = None,
+1449:    ``energy_cost_enabled`` charges grid purchases at the dispatch LMP when
+1511:    _energy_cost_enabled(submission_number, energy_cost_enabled)
+1517:        energy_cost_enabled=energy_cost_enabled,
+1692:                            energy_cost_enabled=energy_cost_enabled,
+1811:                            energy_cost_enabled=energy_cost_enabled,
+1902:                                    energy_cost_enabled=energy_cost_enabled,
+1937:                        energy_cost_enabled=energy_cost_enabled,
+1999:            "energy_cost_enabled": _energy_cost_enabled(submission_number, energy_cost_enabled),
+2032:    "energy_cost",
+2054:def _service_fraction(
+2066:def _leaderboard_row(
+2082:def _canonical_json_bytes(payload: Any) -> bytes:
+2083:    def json_safe(value: Any) -> Any:
+2108:def _write_canonical_json(path: Path, payload: Any) -> None:
+2112:def _sorted_mapping(payload: Mapping[str, Any] | None) -> dict[str, Any]:
+2118:def _serialized_submission_record(
+2134:def _serialized_period(period: Any) -> dict[str, Any]:
+2154:        "grid_purchase_mw_by_team": _sorted_mapping(getattr(period, "grid_purchase_mw_by_team", None)),
+2178:def _serialized_dispatch_record(record: DispatchRecord) -> dict[str, Any]:
+2202:def _period_audit_payloads(
+2294:def _aggregate_diagnostics(
+2319:def _safe_output_component(value: str) -> str:
+2328:def _truncate_output_component(value: str, max_bytes: int) -> str:
+2333:def _bounded_diagnostic_stem(record: SubmissionRecord) -> str:
+2342:def _diagnostic_filename_with_suffix(stem: str, suffix: str) -> str:
+2347:def _diagnostic_filenames(records: Sequence[SubmissionRecord]) -> dict[str, str]:
+2365:def generator_energy_mwh_by_day(
+2396:def _generator_energy_payload(evaluation: "BatchEvaluation", team_id: str) -> dict[str, Any] | None:
+2422:def _serialized_team_diagnostic(
+2448:                "site_fraction": dict(
+2449:                    sorted(evaluation.projection_diagnostics.site_fraction_by_team.get(score.team_id, {}).items())
+2477:def _output_hashes(root: Path, generated_paths: Sequence[Path] | None = None) -> dict[str, str]:
+2493:def _tracked_generated_paths(root: Path) -> tuple[Path, ...]:
+2525:def _remove_tracked_generated_files(root: Path) -> None:
+2545:def _remove_known_output_path(path: Path) -> None:
+2552:def _clear_classroom_output_namespace(root: Path) -> None:
+2557:def write_batch_outputs(
+2813:def write_classroom_outputs(
+2910:def classroom_team_folder(team_id: str, key: bytes | None = None) -> str:
+2923:def _classroom_aggregate_period(period: Mapping[str, Any]) -> dict[str, Any]:
+2924:    def total_values(values: Mapping[str, Any]) -> float:
+2927:    def total_nested_values(values: Mapping[str, Any]) -> float:
+2941:        "total_grid_purchase_mw": total_values(period.get("grid_purchase_mw_by_team", {})),
+2962:def _classroom_aggregate_projection(diagnostics: Any) -> dict[str, Any] | None:
+2973:def _classroom_team_summary(
+2993:            "site_fraction": dict(sorted(diagnostics.site_fraction_by_team.get(score.team_id, {}).items())),
+3019:def _classroom_public_score(score: TeamScore) -> dict[str, Any]:
+{
+  "release_version": "connection-game-representative-v1",
+  "status": "released",
+  "scenario_package": "data/processed/activsg2000_representative_v1",
+  "scoring_rules": "data/teaching/dispatch_scoring_rules_representative_v1.json",
+  "horizon": 120,
+  "time_step_hours": 1,
+  "representative_days": 5,
+  "planning_horizon_years": 10,
+  "storage_boundary_mode": "daily_exact_cycle",
+  "max_generator_to_connection_ratio": 1.0,
+  "max_team_connection_capacity_mw": 1500.0,
+  "energy_price_cap_per_mwh": 5000.0,
+  "generator_capital_cost_per_mw": 2000000.0,
+  "preview_stride": 1,
+  "solver_backend": "auto",
+  "submission_contract": "site_level_csv_no_time_series_rows",
+  "source_dataset": "ACTIVSg2000-derived representative days of the 2028 scenario year",
+  "weeks": [
+    {
+      "week_id": "week-1",
+      "feedback_only": true,
+      "energy_cost_enabled": false,
+      "submissions": ["week-1-submission-1", "week-1-submission-2"]
+    },
+    {
+      "week_id": "week-2",
+      "feedback_only": false,
+      "energy_cost_enabled": false,
+      "submissions": ["week-2-submission-1", "week-2-submission-2"]
+    },
+    {
+      "week_id": "week-3",
+      "feedback_only": false,
+      "energy_cost_enabled": true,
+      "submissions": ["week-3-submission-1", "week-3-submission-2"]
+    }
+  ],
+  "submission_2": {
+    "base_load": "representative base load plus the hourly net grid withdrawal of every Submission 1 site of every team (site load served minus its private generation and battery net discharge)",
+    "submission_1_sites": "fixed base load; not re-evaluated, re-scored, re-projected or re-dispatched",
+    "csv_contents": "new sites only; a site_id may not repeat one of the same team's Submission 1 site_ids",
+    "scoring": "Submission 1 sites keep their Submission 1 ten-year value"
+  },
+  "final_score": "week-2 submission 1 + week-2 submission 2 + week-3 submission 1 + week-3 submission 2",
+  "validation": {
+    "required_before_release": [
+      "all 120 representative periods pass single-period DCOPF validation",
+      "official eight-team benchmark completes for a Submission 1 and a Submission 2 with carried base load"
+    ]
+  }
+}
+?? analysis/week3/
+?? notes/W3S1_bill_MIQP_codex_note.md
+?? notes/W3S1_bill_MIQP_deterministic_addendum.md
+README.md
+campaign.py
+dispatch.py
+inputs.py
+jobs.py
+model.py
+probe.py
+report.py
+
+exec
+/bin/zsh -lc "sed -n '1408,1493p;1610,1720p;1947,1978p' ercot-connection-game/src/ercot_game/batch_evaluation.py; sed -n '1,100p' analysis/week3/w3s1_miqp/report.py; date" in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ succeeded in 45ms:
+def evaluate_csv_batch(
+    csv_paths: Sequence[str | Path] | str | Path,
+    *,
+    artifact_dir: str | Path,
+    region_to_source_bus: Mapping[str, str] | None = None,
+    bus_ids: set[str] | frozenset[str] | None = None,
+    horizon: int,
+    rules: BatchScoringRules,
+    period_indices: tuple[int, ...] | None = None,
+    source_period_indices: tuple[int, ...] | None = None,
+    source_period_offset: int | None = None,
+    default_generator_cost_per_mwh: float | None = None,
+    dispatch_workers: int = 1,
+    projection_iterations: int = 10,
+    storage_solver: str = "benders",
+    storage_parallel_workers: int | None = None,
+    storage_solver_threads: int = 1,
+    storage_solver_backend: str = "auto",
+    storage_boundary_mode: str | None = None,
+    storage_wall_time_limit_seconds: float | None = 1500.0,
+    storage_max_iterations: int = 200,
+    storage_tighten_feasible_bounds: bool = False,
+    plan_overrides: Mapping[str, TeamPlan] | None = None,
+    capital_cost_scope: CapitalCostScope | None = None,
+    site_cost_connection_count_by_team: Mapping[str, int] | None = None,
+    site_cost_connection_capacity_mw_by_team: Mapping[str, float] | None = None,
+    submission_number: int | None = None,
+    energy_cost_enabled: bool | None = None,
+    reserved_site_ids_by_team: Mapping[str, Iterable[str]] | None = None,
+    allocation_screened_hours: int | None = ALLOCATION_SCREENED_HOURS,
+) -> BatchEvaluation:
+    """Collect and score valid submissions with deterministic failure isolation.
+
+    ``plan_overrides`` changes only the evaluator-facing plans used for
+    dispatch and operational scoring. CSV parsing, accepted/rejected records,
+    and input hashes remain based on the submitted files. ``capital_cost_scope``
+    optionally limits one-time generator/storage construction charges; when it
+    is omitted, all assets in each evaluator-facing plan are charged. The
+    optional site-capacity scope lets a multi-round coordinator charge only
+    newly built connection MW; direct callers default to all plan connections.
+
+    ``energy_cost_enabled`` charges grid purchases at the dispatch LMP when
+    true and never when false; ``None`` (direct API callers only) charges
+    them in every submission except Submission 1.  ``reserved_site_ids_by_team`` rejects files
+    that reuse a team's Submission 1 site IDs (Submission 2 lists new sites
+    only; Submission 1 sites are already in the artifact's base load).
+    """
+    generator_cost = (
+        rules.default_generator_cost_per_mwh
+        if default_generator_cost_per_mwh is None
+        else default_generator_cost_per_mwh
+    )
+    selected_periods = tuple(range(horizon)) if period_indices is None else tuple(period_indices)
+    if not isinstance(dispatch_workers, int) or isinstance(dispatch_workers, bool) or dispatch_workers <= 0:
+        raise ValueError("dispatch_workers must be a positive integer")
+    if not isinstance(projection_iterations, int) or isinstance(projection_iterations, bool) or projection_iterations <= 0:
+        raise ValueError("projection_iterations must be a positive integer")
+    if storage_solver not in {"benders", "monolithic"}:
+        raise ValueError("storage_solver must be 'benders' or 'monolithic'")
+    if storage_solver_backend not in {"auto", "highs", "gurobi"}:
+        raise ValueError("storage_solver_backend must be 'auto', 'highs', or 'gurobi'")
+    effective_storage_boundary_mode = (
+        rules.storage_boundary_mode
+        if storage_boundary_mode is None
+        else storage_boundary_mode
+    )
+    if effective_storage_boundary_mode not in {"half_year_terminal_floor", "daily_exact_cycle"}:
+        raise ValueError(
+            "storage_boundary_mode must be 'half_year_terminal_floor' or 'daily_exact_cycle'"
+        )
+    if storage_parallel_workers is not None and (
+        not isinstance(storage_parallel_workers, int)
+        or isinstance(storage_parallel_workers, bool)
+        or storage_parallel_workers <= 0
+    ):
+        raise ValueError("storage_parallel_workers must be a positive integer or None")
+    if (
+        not isinstance(storage_solver_threads, int)
+        or isinstance(storage_solver_threads, bool)
+        or storage_solver_threads <= 0
+    ):
+        raise ValueError("storage_solver_threads must be a positive integer")
+    if storage_wall_time_limit_seconds is not None and (
+        isinstance(storage_wall_time_limit_seconds, bool)
+        or not isinstance(storage_wall_time_limit_seconds, (int, float))
+        or not math.isfinite(float(storage_wall_time_limit_seconds))
+                    status="infeasible",
+                    failure_reason=str(exc),
+                )
+            )
+            isolation_events.append(
+                FailureIsolationEvent(
+                    attempted_team_ids=attempted_ids,
+                    removed_team_id=None,
+                    outcome="joint_infeasible",
+                    reason=str(exc),
+                )
+            )
+            projection = _utilitarian_allocation(
+                artifact_dir,
+                plans,
+                selected_periods,
+                selected_source_periods,
+                time_step_hours=rules.time_step_hours,
+                workers=dispatch_workers,
+                storage_parallel_workers=storage_parallel_workers,
+                storage_solver_threads=storage_solver_threads,
+                storage_solver_backend=storage_solver_backend,
+                storage_wall_time_limit_seconds=storage_wall_time_limit_seconds,
+                storage_max_iterations=storage_max_iterations,
+                screened_hours=allocation_screened_hours,
+            )
+            if projection is not None:
+                dispatch = projection.dispatch
+                projection_diagnostics = projection.diagnostics
+                # The allocated plans are what was dispatched: each site at
+                # alpha x its capacities (used for the Submission 2 base load).
+                dispatched_plans = projection.projected_plans
+                batch_scope = "joint_projection"
+                dispatch_records.append(
+                    DispatchRecord(
+                        scope="joint_projection",
+                        attempted_team_ids=attempted_ids,
+                        attempted_submission_keys=attempted_submission_keys,
+                        status="feasible",
+                        dispatch=dispatch,
+                    )
+                )
+                isolation_events.append(
+                    FailureIsolationEvent(
+                        attempted_team_ids=attempted_ids,
+                        removed_team_id=None,
+                        outcome="joint_projected",
+                        reason=(
+                            "utilitarian site allocation; team service fractions="
+                            + ",".join(
+                                f"{team_id}:{fraction:.12g}"
+                                for team_id, fraction in sorted(
+                                    projection.service_fraction_by_team.items()
+                                )
+                            )
+                            + "; served capacity MW="
+                            f"{projection.diagnostics.cap_policy.get('total_capacity_mw', 0.0):.12g}; "
+                            "total projected load="
+                            f"{projection.total_projected_load_mwh:.12g}"
+                        ),
+                    )
+                )
+                # Capital is charged on the allocated (alpha-scaled)
+                # capacities, so each team is scored on its projected plan.
+                projected_site_capacity = None
+                if site_cost_connection_capacity_mw_by_team is not None:
+                    projected_site_capacity = {
+                        team_id: capacity
+                        * projection.service_fraction_by_team.get(team_id, 1.0)
+                        for team_id, capacity in site_cost_connection_capacity_mw_by_team.items()
+                    }
+                scores.extend(
+                    replace(
+                        _score_team(
+                            projected_plan,
+                            dispatch,
+                            rules,
+                            submission_key=record_by_team[projected_plan.team_id].submission_key,
+                            capital_cost_scope=capital_cost_scope,
+                            site_cost_connection_count_by_team=site_cost_connection_count_by_team,
+                            site_cost_connection_capacity_mw_by_team=projected_site_capacity,
+                            submission_number=submission_number,
+                            energy_cost_enabled=energy_cost_enabled,
+                        ),
+                        competition_scope="joint_projection",
+                    )
+                    for projected_plan in projection.projected_plans
+                )
+                # Skip discrete team-removal isolation: all valid teams receive
+                # the same joint projected dispatch with team-specific fractions.
+                projection = None
+                recovered = True
+            else:
+                recovered = False
+            if recovered:
+                # Empty the legacy removal loop while preserving the existing
+                # control flow and audit records.
+                attempted_ids = ()
+            # Legacy order-dependent subset recovery is reachable only when
+            # the fair projection has no feasible endpoint.  It is kept for
+            # compatibility, but its records remain ``joint_subset`` or
+            # ``individual_fallback`` and are never labeled as a projection.
+            for removed_team_id in attempted_ids:
+                remainder = tuple(plan for plan in plans if plan.team_id != removed_team_id)
+                if not remainder:
+                    dispatch_records.append(
+                        DispatchRecord(
+                            scope="joint_subset",
+                            attempted_team_ids=(),
+                            attempted_submission_keys=(),
+                            status="not_run",
+                attempted_team_ids=(),
+                attempted_submission_keys=(),
+                status="not_run",
+                failure_reason="no valid submissions",
+            )
+        )
+
+    scores.extend(
+        _infeasible_score(
+            record.team_id,
+            rules,
+            valid=False,
+            reason=record.failure_reason or "submission was rejected",
+            submission_key=record.submission_key,
+        )
+        for record in collection.rejected
+    )
+    ordered = sorted(
+        scores,
+        key=lambda item: (
+            0 if item.valid and item.feasible else 1 if item.valid else 2,
+            -item.score,
+            item.team_id,
+        ),
+    )
+    ranked = tuple(
+        replace(score, rank=rank)
+        for rank, score in enumerate(ordered, start=1)
+    )
+    return BatchEvaluation(
+        rules_version=rules.rules_version,
+        competition_scope=batch_scope,
+"""Produce the compact decision report and verify the exact CSV bytes."""
+import csv
+import hashlib
+import json
+import subprocess
+import sys
+
+import numpy as np
+
+from .inputs import ARTIFACT, HOURS, OUT, RELEASE, TEAM_RELEASE, TEAM_RULES
+from .jobs import save_json
+
+
+def verify(path):
+    from ercot_game.csv_validator import validate_csv_submission
+    args = [str(__import__("pathlib").Path(sys.executable).with_name("ercot-game-check-csv")),
+            "--file", str(path), "--artifact-dir", str(ARTIFACT), "--horizon", str(HOURS), "--json"]
+    process = subprocess.run(args, text=True, capture_output=True, check=False, timeout=30)
+    (OUT/"checker.log").write_text(process.stdout + process.stderr)
+    course = json.loads(process.stdout)
+    older_release = json.loads(TEAM_RELEASE.read_text())
+    older_rules = json.loads(TEAM_RULES.read_text())
+    cap = older_release["max_team_connection_capacity_mw"]
+    assert cap == older_rules["max_team_connection_capacity_mw"]
+    historical = validate_csv_submission(path, artifact_dir=ARTIFACT, horizon=HOURS,
+                                         max_team_connection_capacity_mw=cap).as_json()
+    result = dict(sha256=hashlib.sha256(path.read_bytes()).hexdigest(), course_exit=process.returncode,
+                  course=course, historical_500mw=historical, course_release=RELEASE.name)
+    save_json(OUT/"checker.json", result)
+    if process.returncode or not course["valid"]:
+        raise RuntimeError("recommended CSV failed the instructor CLI checker")
+    return result
+
+
+def split(layout):
+    return ", ".join(f"{bus}×{mw}" for bus, mw in sorted(layout, key=lambda x: (-x[1], x[0])))
+
+
+def fmt(stats, key, decimals=2, scale=1):
+    return f"{stats[key]/scale:,.{decimals}f}" if key in stats else "—"
+
+
+def table_row(row):
+    return (f"| {row['key']} | {split(row['layout'])} | "
+            f"{fmt(row,'bill_usd',3,1e6)} | {fmt(row,'points',3)} | {fmt(row,'rank',3)} | "
+            f"{fmt(row,'first',1,.01)} | {row.get('worst','—')} | {fmt(row,'gap_usd',3,1e6)} | "
+            f"{fmt(row,'worst_gap_usd',3,1e6)} | {'yes' if row['a1'] else 'no'} |")
+
+
+def report(campaign_json, destination):
+    data = json.loads(campaign_json.read_text())
+    winner = data["winner"]
+    pool, exact = data["pool"], data["exact"]
+    trajectory = data["trajectory"]
+    line = ["# W3S1 minimum-bill siting", ""]
+    if winner:
+        row = pool[winner]
+        line += [f"**Recommendation:** {split(row['layout'])} MW, grid only "
+                 f"([recommended.csv](recommended.csv)).", "",
+                 f"Conditional expected bill **${row['bill_usd']/1e9:.4f}B**, expected rank points "
+                 f"**{row['points']:.3f}/5**, P(1st) **{row['first']:.1%}**. "
+                 "Team 07 received its full 1,500 MW in all three robustness fields.", ""]
+        for label in ("A", "B"):
+            finalist = next((r for r in pool.values() if label in r["sources"]), None)
+            if finalist and "bill_usd" in finalist:
+                gain = (finalist["bill_usd"]-row["bill_usd"])/1e6
+                line += [f"- On the same retained fields, finalist {label} cost "
+                         f"${finalist['bill_usd']/1e9:.4f}B. Winner saves ${gain:,.2f}M." if gain >= 0
+                         else f"- On the same retained fields, finalist {label} cost "
+                              f"${finalist['bill_usd']/1e9:.4f}B. Winner costs ${-gain:,.2f}M more."]
+        line += [""]
+    else:
+        line += [f"Status: **{data['phase']}**. No gate-verified recommendation recorded yet."
+                 if data["phase"] != "finished" else
+                 "**No recommendation.** Neither of the two highest-ranked eligible layouts passed all gate checks.", ""]
+    line += [
+        "This is a conditional simulation against fixed rival CSVs, not observed instructor feedback or a "
+        "forecast of the actual class. The W3S1 brief, instructor checker and representative release use "
+        "1,500 MW. The distinct historical team release and its rules specify 500 MW. The bid here is "
+        "not valid under that 500 MW configuration. No files were uploaded.", "",
+        "## Full-award screen", "",
+        "Fields were tested at finalist B by solving the course DCOPF at full award. Infeasibility on one "
+        "representative day proves allocation is required. Kept priors were globally renormalized without "
+        "redistributing mass to removed families. The head-to-head manifest has no copier entries, so the "
+        "three explicit full-bid-copy fields came from the predecessor brute-force campaign.", "",
+        "| Retained field | Prior | Conditional weight |",
+        "|---|---:|---:|",
+    ]
+    for name, weight in data["weights"].items():
+        line.append(f"| {name} | {data['prior_weights'][name]:.4f} | {weight:.4f} |")
+    line += [""]
+    dropped = [name for name, row in data["screening"].items() if row["status"] == "infeasible"]
+    if dropped:
+        line += [f"**Dropped for A1 ({len(dropped)}):** " + ", ".join(
+            f"`{n}` (day {data['screening'][n]['day']})" for n in dropped) + ".", ""]
+    unresolved = sorted(set(data["prior_weights"])-set(data["screening"]))
+    if unresolved:
+        line += ["**Unresolved screen:** " + ", ".join(unresolved) + ".", ""]
+    heading = ["| Layout key | Bus×MW | Bill ($M) | Rank points | Mean rank | P(1st) % | Worst rank | Mean gap to top ($M) | Max gap ($M) | A1 |",
+               "|---|---|---:|---:|---:|---:|---:|---:|---:|---|"]
+Thu Dec 10 15:09:18 EST 2026
+
+exec
+/bin/zsh -lc "MAIN=../ece51032-ercot-team
+awk -F, '"'$4=="5358 7209 6197" && $5=="750 400 350" {print $1,$6,$9,$10,$17,$21,$22}'"' \""'$MAIN/runs/w3s1-headtohead/results.csv" | head -50
+ls -la runs/w3s1-miqp
+cat ercot-connection-game/data/teaching/game_release_representative_v1.json | tail -12
+rg -n '"'threads|workers' ercot-connection-game/tools/activsg2000/dcopf.py | head -70" in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ succeeded in 119ms:
+anchor-5358-750 L0-0 1499.9999999996817 1 0.0  ""7209"": 18.175753  ""6197"": 18.718641}"
+anchor-5358-750 L0-200 1499.9999999996817 1 0.0  ""7209"": 18.175443  ""6197"": 18.710935}"
+anchor-5358-750 L0-201 1499.9999999996817 1 0.0  ""7209"": 18.184512  ""6197"": 18.714233}"
+anchor-5358-750 L0-202 1499.9999999996817 1 0.0  ""7209"": 18.166412  ""6197"": 18.726436}"
+anchor-5358-750 L0-203 1499.9999999996817 1 0.0  ""7209"": 18.1646  ""6197"": 18.680177}"
+anchor-5358-750 L1-302 1499.9999999996817 1.0 55991352.83207703  ""7209"": 19.54587  ""6197"": 18.871716}"
+anchor-5358-750 L1-310 1499.9999999996817 1.0 0.0  ""7209"": 18.227817  ""6197"": 18.665983}"
+anchor-5358-750 L1-311 1499.9999999996817 1.0 0.0  ""7209"": 18.269902  ""6197"": 18.66499}"
+anchor-5358-750 L1-313 1499.9999999996817 1.0 0.0  ""7209"": 18.862129  ""6197"": 18.72309}"
+anchor-5358-750 C1-301-nbr-5279 1499.9999999996817 1.0 542872.443283081  ""7209"": 18.59797  ""6197"": 18.860799}"
+anchor-5358-750 C1-302-nbr-5279 1499.9999999996817 1.0 53563127.8563385  ""7209"": 19.445633  ""6197"": 18.563999}"
+anchor-5358-750 L1-301     1800.09
+anchor-5358-750 L1-305     1800.07
+anchor-5358-750 C1-310-spread-r5 1499.9999999996817 1.0 0.0  ""7209"": 18.169614  ""6197"": 18.466474}"
+anchor-5358-750 C1-311-spread-r5 1499.9999999996817 1.0 0.0  ""7209"": 18.293782  ""6197"": 18.647828}"
+anchor-5358-750 C1-313-spread-r5 1499.9999999996817 1.0 0.0  ""7209"": 18.571823  ""6197"": 18.661953}"
+anchor-5358-750 C2-L0-0-two-5358 1499.9999999996817 1 0.0  ""7209"": 18.080936  ""6197"": 18.629605}"
+anchor-5358-750 C2-L1-301-two-5358 1499.9999999996817 1.0 16074118.94972229  ""7209"": 19.075316  ""6197"": 19.283503}"
+anchor-5358-750 C2-L1-313-two-5358 1499.9999999996817 1.0 0.0  ""7209"": 18.594828  ""6197"": 18.643026}"
+anchor-5358-750 C1-305-nbr-5279     1800.07
+anchor-5358-750 C1-301-nbr-6056 1499.9999999996817 1.0 0.0  ""7209"": 18.539096  ""6197"": 18.882349}"
+anchor-5358-750 C1-302-nbr-6056 1499.9999999996817 1.0 43983364.81788635  ""7209"": 19.716804  ""6197"": 19.377088}"
+anchor-5358-750 C1-301-nbr-6292 1499.9999999996817 1.0 255140.5297088623  ""7209"": 18.64622  ""6197"": 18.778055}"
+anchor-5358-750 C1-302-nbr-6292 1499.9999999996817 1.0 44949378.3888855  ""7209"": 19.453242  ""6197"": 18.565039}"
+anchor-5358-750 C1-305-nbr-6056 1499.9999999996817 1.0 0.0  ""7209"": 18.340736  ""6197"": 18.815763}"
+anchor-5358-750 C1-305-nbr-6292 1499.9999999996817 1.0 0.0  ""7209"": 18.421563  ""6197"": 18.701178}"
+anchor-5358-750 C1-310-spread-r6 1499.9999999996817 1.0 0.0  ""7209"": 18.239002  ""6197"": 18.617354}"
+anchor-5358-750 C1-311-spread-r6 1499.9999999996817 1.0 0.0  ""7209"": 18.447587  ""6197"": 18.678856}"
+anchor-5358-750 C1-313-spread-r6     176.21
+anchor-5358-750 L1-305     3600.07
+anchor-5358-750 L1-301     3600.07
+anchor-5358-750 L1-301     3600.21
+anchor-5358-750 L1-305     3600.22
+anchor-5358-750 C1-305-nbr-5279     3600.08
+anchor-5358-750 C1-305-nbr-5279     3600.13
+anchor-5358-750 C1-313-spread-r6     151.6
+total 848
+drwxr-xr-x@ 13 vardhans  staff     416 Dec 10 15:09 .
+drwxr-xr-x@  4 vardhans  staff     128 Dec 10 15:09 ..
+-rw-r--r--@  1 vardhans  staff    3418 Dec 10 15:07 baseline.log
+drwxr-xr-x@  5 vardhans  staff     160 Dec 10 15:06 bids
+-rw-r--r--@  1 vardhans  staff    1144 Dec 10 15:09 checker.json
+-rw-r--r--@  1 vardhans  staff     379 Dec 10 15:09 checker.log
+-rw-r--r--@  1 vardhans  staff  344193 Dec 10 15:09 codex.log
+-rw-r--r--@  1 vardhans  staff       0 Dec 10 15:01 codex_last_message.md
+-rw-r--r--@  1 vardhans  staff    9737 Dec 10 15:01 codex_prompt.md
+drwxr-xr-x@  5 vardhans  staff     160 Dec 10 15:08 deterministic
+drwxr-xr-x@  5 vardhans  staff     160 Dec 10 15:07 exact
+-rw-r--r--@  1 vardhans  staff    9248 Dec 10 15:05 probe.log
+drwxr-xr-x@ 31 vardhans  staff     992 Dec 10 15:05 screen
+    "submission_1_sites": "fixed base load; not re-evaluated, re-scored, re-projected or re-dispatched",
+    "csv_contents": "new sites only; a site_id may not repeat one of the same team's Submission 1 site_ids",
+    "scoring": "Submission 1 sites keep their Submission 1 ten-year value"
+  },
+  "final_score": "week-2 submission 1 + week-2 submission 2 + week-3 submission 1 + week-3 submission 2",
+  "validation": {
+    "required_before_release": [
+      "all 120 representative periods pass single-period DCOPF validation",
+      "official eight-team benchmark completes for a Submission 1 and a Submission 2 with carried base load"
+    ]
+  }
+}
+803:        solver_threads: int = 1,
+807:        if not isinstance(solver_threads, int) or isinstance(solver_threads, bool) or solver_threads <= 0:
+808:            raise ValueError("solver_threads must be a positive integer")
+831:        self._highs.setOptionValue("parallel", "on" if solver_threads > 1 else "off")
+832:        if solver_threads > 1:
+833:            self._highs.setOptionValue("threads", solver_threads)
+1188:        solver_threads: int = 1,
+1196:        if not isinstance(solver_threads, int) or isinstance(solver_threads, bool) or solver_threads <= 0:
+1197:            raise ValueError("solver_threads must be a positive integer")
+1215:        self._model.Params.Threads = solver_threads
+2598:    parallel_workers: int = 1,
+2599:    solver_threads: int = 1,
+2643:            parallel_workers=parallel_workers,
+2644:            solver_threads=solver_threads,
+2658:    if not isinstance(parallel_workers, int) or parallel_workers <= 0:
+2659:        raise ValueError("parallel_workers must be a positive integer")
+2660:    if not isinstance(solver_threads, int) or isinstance(solver_threads, bool) or solver_threads <= 0:
+2661:        raise ValueError("solver_threads must be a positive integer")
+2738:            max_workers=parallel_workers,
+2741:        if parallel_workers > 1 else None
+2775:                solver_threads=solver_threads,
+2871:    master.setOptionValue("parallel", "on" if solver_threads > 1 else "off")
+2872:    if solver_threads > 1:
+2873:        master.setOptionValue("threads", solver_threads)
+3057:    parallel_workers: int,
+3058:    solver_threads: int,
+3080:    if not isinstance(parallel_workers, int) or parallel_workers <= 0:
+3081:        raise ValueError("parallel_workers must be a positive integer")
+3082:    if not isinstance(solver_threads, int) or isinstance(solver_threads, bool) or solver_threads <= 0:
+3083:        raise ValueError("solver_threads must be a positive integer")
+3172:    executor = ThreadPoolExecutor(max_workers=parallel_workers, thread_name_prefix="dcopf-recourse") if parallel_workers > 1 else None
+3193:                solver_threads=solver_threads,
+3281:    if solver_threads > 1:
+3283:        master.setOptionValue("threads", solver_threads)
+3879:    parallel_workers: int = 1,
+3880:    solver_threads: int = 1,
+3941:        parallel_workers=parallel_workers,
+3942:        solver_threads=solver_threads,
+3971:    parallel_workers: int = 1,
+3972:    solver_threads: int = 1,
+4001:    if not isinstance(parallel_workers, int) or isinstance(parallel_workers, bool) or parallel_workers <= 0:
+4002:        raise ValueError("parallel_workers must be a positive integer")
+4067:                parallel_workers=1,
+4068:                solver_threads=solver_threads,
+4082:    if parallel_workers == 1 or len(block_starts) == 1:
+4085:        with ThreadPoolExecutor(max_workers=min(parallel_workers, len(block_starts))) as executor:
+
+exec
+/bin/zsh -lc 'mkdir -p analysis/week3/w3s1_miqp_det' in /Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp
+ succeeded in 50ms:

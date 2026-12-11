@@ -1,0 +1,247 @@
+{
+  "field": "L1-313",
+  "signature": "2cc321a224e5341c2cb4ef4e8f9977c402f2ffef39b8c9665aceee78490bfe89",
+  "layout": [
+    [
+      "1047",
+      150
+    ],
+    [
+      "1048",
+      50
+    ],
+    [
+      "3041",
+      200
+    ],
+    [
+      "6102",
+      75
+    ],
+    [
+      "6197",
+      150
+    ],
+    [
+      "6254",
+      150
+    ],
+    [
+      "6292",
+      125
+    ],
+    [
+      "7076",
+      125
+    ],
+    [
+      "7079",
+      50
+    ],
+    [
+      "7080",
+      50
+    ],
+    [
+      "7081",
+      50
+    ],
+    [
+      "8057",
+      100
+    ],
+    [
+      "8067",
+      100
+    ],
+    [
+      "8071",
+      125
+    ]
+  ],
+  "scope": "fixed_awards_joint",
+  "backend": "benders",
+  "bill_usd": 1710882147.5438178,
+  "score_usd": 53078979300.29587,
+  "rank": 1,
+  "award_mw": 1499.9999999996817,
+  "alpha": 1.0,
+  "class_award_mw": 11766.363390905062,
+  "top_rival": "rival-08",
+  "top_rival_score_usd": 53057940990.86334,
+  "gap_to_top_usd": 0.0,
+  "margin_to_rival_usd": 21038309.432525635,
+  "teams": [
+    {
+      "team_id": "team07",
+      "rank": 1,
+      "valid": true,
+      "feasible": true,
+      "score": 53078979300.29587,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1710882147.5438178,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-08",
+      "rank": 2,
+      "valid": true,
+      "feasible": true,
+      "score": 53057940990.86334,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1731920456.9763412,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-01",
+      "rank": 3,
+      "valid": true,
+      "feasible": true,
+      "score": 53031650738.17345,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1718210709.6662495,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 40000000.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-05",
+      "rank": 4,
+      "valid": true,
+      "feasible": true,
+      "score": 53015935302.912704,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1773926144.9269872,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-04",
+      "rank": 5,
+      "valid": true,
+      "feasible": true,
+      "score": 52948111028.92522,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1701750418.9144819,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 140000000.0
+    },
+    {
+      "team_id": "rival-02",
+      "rank": 6,
+      "valid": true,
+      "feasible": true,
+      "score": 35537667943.3219,
+      "served_load_mwh": 8805856.231823929,
+      "it_value": 61848649281.94831,
+      "energy_cost": 1180113097.114428,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 25130868241.51199,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-07",
+      "rank": 7,
+      "valid": true,
+      "feasible": true,
+      "score": 31842178388.826714,
+      "served_load_mwh": 7883999.999998321,
+      "it_value": 55373916868.70405,
+      "energy_cost": 1031738479.8773376,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 22500000000.0,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-09",
+      "rank": 8,
+      "valid": true,
+      "feasible": true,
+      "score": 31629365507.526276,
+      "served_load_mwh": 7834041.1535025155,
+      "it_value": 55023026836.64992,
+      "energy_cost": 1036237945.8354093,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 22357423383.28823,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-03",
+      "rank": 9,
+      "valid": true,
+      "feasible": true,
+      "score": 27422659291.219425,
+      "served_load_mwh": 6849753.63589522,
+      "it_value": 48109803197.0125,
+      "energy_cost": 1138760241.7043703,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 19548383664.088703,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-06",
+      "rank": 10,
+      "valid": true,
+      "feasible": true,
+      "score": 24229598570.894173,
+      "served_load_mwh": 5999692.283122303,
+      "it_value": 42139327971.01593,
+      "energy_cost": 787319916.3215628,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 17122409483.800192,
+      "competition_scope": "joint",
+      "failure_reason": null,
+      "submission_key": null,
+      "storage_capital_cost": 0.0
+    }
+  ],
+  "runtime_s": 7.111844125087373
+}

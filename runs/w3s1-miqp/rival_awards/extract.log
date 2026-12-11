@@ -1,0 +1,28 @@
+extracting 21 fields
+L1-313 ok 200
+L1-310 ok 209
+L1-302 ok 218
+C1-302-nbr-5279 ok 221
+L1-301 ok 222
+C1-301-nbr-5279 ok 224
+L1-305 ok 260
+L1-311 ok 277
+C1-301-nbr-6292 ok 206
+C1-302-nbr-6292 ok 204
+C1-302-nbr-6056 ok 198
+C1-301-nbr-6056 ok 200
+C1-310-spread-r5 ok 165
+C1-305-nbr-5279 ok 260
+C1-305-nbr-6292 ok 244
+C1-305-nbr-6056 ok 214
+C1-310-spread-r6 ok 178
+C1-313-spread-r5 ok 179
+C1-311-spread-r5 ok 221
+C1-311-spread-r6 ok 222
+C1-313-spread-r6 fail: line 83, in main
+    evaluate(sys.argv[2], sys.argv[3])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/rival_awards/extract.py", line 39, in evaluate
+    raise RuntimeError(f"{batch.failure_reason}; {batch.rejected_submissions}")
+RuntimeError: DCOPF physically infeasible: 3; ()
+ 266

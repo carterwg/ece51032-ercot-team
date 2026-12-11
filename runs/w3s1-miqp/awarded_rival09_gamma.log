@@ -1,0 +1,5 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+L3-1107-crowding-heavy-storage-full-bid-copies full 573.0218742920551
+L3-1015-crowding-diversified-full-bid-copies full 241.88346695899963
+L3-1014-crowding-replay-full-bid-copies full 198.75779612502083

@@ -1,0 +1,36 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+C1-302-nbr-5279 validated control B relative error -1.1363472489167841e-13 B full
+L0-0 validated control B relative error 8.205414591294779e-05 B full
+C1-301-nbr-5279 validated control B relative error -3.0181436947193476e-12 B full
+C1-301-nbr-6292 validated control B relative error -5.719279299234101e-13 B full
+C1-301-nbr-6056 validated control B relative error 4.804520713316852e-13 B full
+C1-302-nbr-6056 validated control B relative error -1.4198522210873557e-12 B full
+C1-302-nbr-6292 validated control B relative error 6.443799605955112e-14 B full
+C1-305-nbr-6056 validated control B relative error -9.611935911931596e-13 B full
+C1-305-nbr-6292 validated control B relative error 3.2291299546327914e-12 B full
+C1-310-spread-r5 validated control B relative error -2.660042690113873e-13 B full
+C1-310-spread-r6 validated control B relative error 1.679602496044588e-13 B full
+C1-311-spread-r5 validated control B relative error -1.0549382595230362e-13 B full
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/intake.py", line 97, in <module>
+    intake(args.workers)
+    ^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/intake.py", line 93, in main
+    def main():
+        ^^^^^^^
+  File "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/analysis/week3/w3s1_miqp/intake.py", line 67, in intake
+    if not futures:
+                  ^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 299, in wait
+    waiter.event.wait(timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 670, in wait
+    signaled = self._cond.wait(timeout)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py", line 373, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

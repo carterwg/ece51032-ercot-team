@@ -1,0 +1,109 @@
+{
+  "reference": {
+    "our_bid": "A",
+    "course_scope": "joint_projection",
+    "course_bill_usd": 1719703708.4969497,
+    "course_rank": 1,
+    "class_award_mw": 10730.730363336055,
+    "equipment_reconciled_sites": 13,
+    "equipment_details": [
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0002",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0003",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0004",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0005",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0009",
+        "equipment": [
+          "storage_power_mw",
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-01",
+        "site": "w3-s1-0010",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-06",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0001",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0019",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0024",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0026",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      },
+      {
+        "team": "rival-07",
+        "site": "w3-s1-0039",
+        "equipment": [
+          "storage_energy_mwh"
+        ]
+      }
+    ],
+    "source": "rival_awards/fields_awarded/L1-301/awards.json"
+  },
+  "fast_bill_usd": 1719703708.4956372,
+  "fast_rank": 1,
+  "relative_error": -7.632095409628696e-13,
+  "runtime_s": 36.18893020809628
+}

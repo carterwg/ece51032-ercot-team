@@ -1,0 +1,34 @@
+{
+  "scope": "a1_infeasible",
+  "proof": "Gurobi proved a frozen-award representative day infeasible",
+  "field": "C1-301-nbr-5279",
+  "field_sha256": "d3b873f076a44aaaa7c719f14165cfb2ea40c1cd7e327e374a2ee3b9781b2fc8",
+  "layout": [
+    [
+      "1017",
+      150
+    ],
+    [
+      "2061",
+      250
+    ],
+    [
+      "3116",
+      175
+    ],
+    [
+      "7076",
+      500
+    ],
+    [
+      "7081",
+      125
+    ],
+    [
+      "7130",
+      300
+    ]
+  ],
+  "runtime_s": 1.285628458019346,
+  "numerical": "warm"
+}

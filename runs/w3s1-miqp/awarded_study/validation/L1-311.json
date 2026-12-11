@@ -1,0 +1,17 @@
+{
+  "field": "L1-311",
+  "signature": "5da2dd8fad902dc1d18e9b2ba4a805740e2f1867f2efb2f3e8e8b1f8c436495d",
+  "source": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/rival_awards/fields_awarded/L1-311/awards.json",
+  "control": "B",
+  "expected_usd": 1719624332.5732155,
+  "replay_usd": 1719624332.5750194,
+  "relative_error": 1.0489936291975674e-12,
+  "control_status": "full",
+  "b_status": "full",
+  "b_replay_usd": 1719624332.5750194,
+  "b_cut": null,
+  "b_day": null,
+  "status": "validated",
+  "rival_award_mw": 11607.428836942241,
+  "runtime_s": 44.67502829199657
+}

@@ -1,0 +1,247 @@
+{
+  "field": "C2-L0-0-two-3041",
+  "field_sha256": "967c852143f2c0b66cf7071dbe866cd2d866d2d65a6bae1929658a78a3774e7e",
+  "layout": [
+    [
+      "1047",
+      150
+    ],
+    [
+      "1048",
+      50
+    ],
+    [
+      "3041",
+      200
+    ],
+    [
+      "6102",
+      75
+    ],
+    [
+      "6197",
+      150
+    ],
+    [
+      "6254",
+      150
+    ],
+    [
+      "6292",
+      125
+    ],
+    [
+      "7076",
+      125
+    ],
+    [
+      "7079",
+      50
+    ],
+    [
+      "7080",
+      50
+    ],
+    [
+      "7081",
+      50
+    ],
+    [
+      "8057",
+      100
+    ],
+    [
+      "8067",
+      100
+    ],
+    [
+      "8071",
+      125
+    ]
+  ],
+  "scope": "joint_projection",
+  "bill_usd": 3612404587.6040215,
+  "score_usd": 48818028888.56383,
+  "rank": 8,
+  "class_award_mw": 13966.482950373182,
+  "award_mw": 1435.4051668684353,
+  "alpha": 0.6770258343437012,
+  "class_alpha": 0.6770258343437012,
+  "top_rival": "rival-05",
+  "top_rival_score_usd": 53006015023.56444,
+  "margin_to_rival_usd": -4187986135.0006104,
+  "gap_to_top_usd": 4187986135.0006104,
+  "runtime_s": 239.47980266693048,
+  "teams": [
+    {
+      "team_id": "rival-05",
+      "rank": 1,
+      "valid": true,
+      "feasible": true,
+      "score": 53006015023.56444,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1783846424.2752607,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-005.csv",
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-06",
+      "rank": 2,
+      "valid": true,
+      "feasible": true,
+      "score": 52989210062.26517,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1800651385.574527,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-006.csv",
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-07",
+      "rank": 3,
+      "valid": true,
+      "feasible": true,
+      "score": 52977301216.68184,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1812560231.1578476,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-007.csv",
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-04",
+      "rank": 4,
+      "valid": true,
+      "feasible": true,
+      "score": 52881953426.20279,
+      "served_load_mwh": 13139996.674492251,
+      "it_value": 92289838090.8847,
+      "energy_cost": 1724494198.8702924,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37499990509.40361,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-004.csv",
+      "storage_capital_cost": 183399956.40802187
+    },
+    {
+      "team_id": "rival-03",
+      "rank": 5,
+      "valid": true,
+      "feasible": true,
+      "score": 52495920765.23241,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1768940682.607288,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-003.csv",
+      "storage_capital_cost": 525000000.0
+    },
+    {
+      "team_id": "rival-02",
+      "rank": 6,
+      "valid": true,
+      "feasible": true,
+      "score": 51494569399.18315,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1795292048.656543,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 1500000000.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-002.csv",
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-01",
+      "rank": 7,
+      "valid": true,
+      "feasible": true,
+      "score": 49891091656.290955,
+      "served_load_mwh": 13139999.999997212,
+      "it_value": 92289861447.83969,
+      "energy_cost": 1707347703.6405957,
+      "generator_operating_cost": 191422087.90813917,
+      "generator_capital_cost": 3000000000.0,
+      "site_cost": 37500000000.0,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-001.csv",
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "team07",
+      "rank": 8,
+      "valid": true,
+      "feasible": true,
+      "score": 48818028888.56383,
+      "served_load_mwh": 12574149.261767494,
+      "it_value": 88315562647.88635,
+      "energy_cost": 3612404587.6040215,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 35885129171.718506,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/bids/c04bf33f6bf35d/team07_week3_sub1.csv",
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-09",
+      "rank": 9,
+      "valid": true,
+      "feasible": true,
+      "score": 20876446661.658924,
+      "served_load_mwh": 8896122.354513025,
+      "it_value": 62482640755.03908,
+      "energy_cost": 16217717054.239414,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 25388477039.140743,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-009.csv",
+      "storage_capital_cost": 0.0
+    },
+    {
+      "team_id": "rival-08",
+      "rank": 10,
+      "valid": true,
+      "feasible": true,
+      "score": 20871707479.278248,
+      "served_load_mwh": 8896122.354513025,
+      "it_value": 62482640755.03908,
+      "energy_cost": 16217717054.239449,
+      "generator_operating_cost": 0.0,
+      "generator_capital_cost": 0.0,
+      "site_cost": 25388477039.140743,
+      "competition_scope": "joint_projection",
+      "failure_reason": null,
+      "submission_key": "/Users/vardhans/Library/CloudStorage/Box-Box/001_Mybox/ECE51032/Homework/Project_final/ece51032-w3s1-miqp/runs/w3s1-miqp/gate_fields/C2-L0-0-two-3041/team-008.csv",
+      "storage_capital_cost": 4739182.380639605
+    }
+  ]
+}
