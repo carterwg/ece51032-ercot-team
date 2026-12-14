@@ -69,12 +69,14 @@ class PlanningContext:
     prior_site_ids: frozenset[str] = frozenset()
     candidate_buses: tuple[BusFeatures, ...] = ()
     screening_scenario_fingerprint: str | None = None
-    max_team_connection_capacity_mw: float = FINALIZED_CAPACITY_MW
+    max_team_connection_capacity_mw: float | None = None
 
     def __post_init__(self) -> None:
         if not math.isfinite(self.connection_budget_mw) or self.connection_budget_mw <= 0:
             raise ValueError("connection budget must be finite and positive")
         cap = self.max_team_connection_capacity_mw
+        if cap is None:
+            cap = capacity_limit_for_week(self.round.week)
         if not math.isfinite(cap) or cap <= 0:
             raise ValueError("team capacity cap must be finite and positive")
         if self.connection_budget_mw > cap:
