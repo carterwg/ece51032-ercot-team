@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team 07 · W3S2 choices</title>
+<style>
+*{box-sizing:border-box}
+body{font:15px/1.5 system-ui,sans-serif;color:#1a3340;background:#f4f6f5;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1210px;margin:auto;padding:3vw 4vw}
+h1,h2,h3,p{margin:0 0 12px}
+h1{font-size:clamp(26px,4vw,44px);letter-spacing:-.04em;line-height:1.15}
+h2{margin:24px 0 8px;font-size:20px}
+p{max-width:84ch}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:750;color:#12655d}
+nav,.cards,.key{display:flex;flex-wrap:wrap;gap:14px;margin:20px 0}
+label{flex:1;color:#42606b;font-size:13px;font-weight:600}
+select{display:block;max-width:100%;width:100%;font:inherit;font-weight:500;margin-top:4px;border:1px solid #aec2c4;border-radius:5px;padding:10px;background:white;color:#173340}
+article,.scroll{background:white;box-shadow:0 1px 3px #16444413;border:1px solid #d1dfdd;border-radius:10px}
+article{flex:1;min-width:245px;padding:18px}
+article.lead{outline:2px solid #008275}
+h3{font-size:16px}
+b{font-weight:650}
+.num{font-size:32px;font-weight:680;letter-spacing:-1px}
+.muted{font-size:13px;color:#4c656e}
+.bar{display:flex;margin:14px 0;height:12px;border-radius:3px;overflow:hidden}
+dl{display:grid;grid-template-columns:auto max-content;gap:6px;margin-bottom:0;font-size:14px}
+dd{text-align:right;font-weight:630;margin:0}
+.key{gap:16px;margin:10px 0;font-size:13px}
+.key i{display:inline-block;width:10px;height:10px;margin-right:4px;border-radius:2px}
+.w{background:#088174}.m{background:#bcced7}.s{background:#cf5234}.u{background:#e7e9e8}
+.warn{background:#fff0d7;border-radius:6px;padding:12px}
+.scroll{overflow:auto;max-height:510px}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:13px}
+th,td{padding:11px 14px;border-bottom:1px solid #e0e8e9}
+th{position:sticky;top:0;background:#1a3340;color:white;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tr:hover{background:#f1f8f7}
+td em{display:block;font-style:normal;color:#586e79;font-size:12px}
+.win{color:#006656}.bad{color:#ae3b23}
+details{text-align:left;min-width:100px;font-size:12px}
+summary{cursor:pointer;color:#694d26}
+@media(max-width:680px){label{flex-basis:46%}main{padding:24px 14px}.cards{gap:9px}}
+</style>
+<main>
+<p class="kicker">Team 07 &nbsp;•&nbsp; ERCOT &nbsp;•&nbsp; Week 3 submission 2</p>
+<h1>Which 1,500 MW bid wins most often?</h1>
+<p>Every bid faces the same nine rivals over 120 hours. Change the assumed standings to see how the result shifts. All rival bids and prior gaps are modeled. Scenario frequencies do not predict the odds of winning.</p>
+<nav>
+<label>Test set<select id="panel"><option value="holdout">Unseen competition</option><option value="stress">Deliberate stress</option></select></label>
+<label>Starting standings<select id="stand">
+<option value="baseline">Tied with nearest rival</option><option value="w3s2_only">All tied · W3S2 only</option>
+<option value="lead_100000">$100,000 lead</option><option value="lead_500000">$500,000 lead</option><option value="lead_1000000">$1 million lead</option>
+<option value="close_2">Two close challengers</option><option value="close_3">Three close challengers</option><option value="close_4">Four close challengers</option>
+</select></label>
+<label>Rival mix<select id="family"><option value="all">All seven families</option></select></label>
+</nav>
+<p id="note"></p>
+<div class="key"><span><i class="w"></i>Outright first</span><span><i class="m"></i>Tied first, second or third</span><span><i class="s"></i>Fourth or worse</span><span><i class="u"></i>Unresolved</span></div>
+<section class="cards" id="cards" aria-live="polite"></section>
+<p class="muted">The decision score adds one point per outright win and subtracts two for each finish below third. It uses cases solved for all three bids. Other counts include every resolved case. Full service requires every requested MW. Cost covers electricity and storage at full service, excluding the common site cost.</p>
+<h2>Inspect individual outcomes</h2>
+<label><select id="filter" style="width:auto"><option value="all">All cases</option><option value="cut">Any shortfall</option><option value="different">Different winners</option><option value="bad">Any fourth or worse</option><option value="error">Unresolved cases</option></select></label>
+<p class="muted" style="margin-top:8px">Each cell shows overall rank, awarded MW and margin against the strongest rival after prior gaps. Open a shortfall to see the affected buses. Dollar margins are in millions.</p>
+<div class="scroll"><table><thead><tr><th>Case</th><th>8 sites · 1,520 MW</th><th>8 sites · 1,660 MW</th><th>10 sites · 1,655 MW</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="muted" style="margin-top:18px">Rival numbers refer to positions in each randomized scenario. A prior lead increases the minimum gap to every rival. The closest-rival controls exchange its gap with the selected position. The numerical tie tolerance is one cent. Copied portfolios can settle differently under equivalent dispatch schedules.</p>
+</main>
+<script>
+const data=/*CASES*/{};
+const $=id=>document.getElementById(id);
+const names=['8 sites · 1,520 MW storage','8 sites · 1,660 MW storage','10 sites · 1,655 MW storage'];
+for(let i=1;i<=9;i++)$('stand').add(new Option('Rival '+i+' tied with us','nearest_'+i));
+for(const f of new Set(data.holdout.map(r=>r.family)))$('family').add(new Option(f.replace('_',' '),f));
+const fmt=(x,k=0)=>x.toLocaleString('en-US',{minimumFractionDigits:k,maximumFractionDigits:k});
+function rank(x,gaps){
+ if(!x)return null;
+ const dif=x.scores.slice(1).map((s,i)=>x.scores[0]-s+gaps[i]);
+ const margin=Math.min(...dif), place=1+dif.filter(y=>y<-.01).length;
+ return {...x,margin,place,win:margin>.01,tied:Math.abs(margin)<=.01,bad:place>3};
+}
+function draw(){
+ const stress=$('panel').value==='stress', f=$('family').value;
+ $('family').disabled=stress;
+ const cases=data[$('panel').value].filter(r=>stress||f==='all'||r.family===f)
+    .map(r=>({...r,res:r.results.map(x=>rank(x,r.gaps[$('stand').value]))}));
+ const n=cases.length,paired=cases.filter(r=>r.res.every(Boolean));
+ $('note').className=stress?'warn':'';
+ $('note').textContent=stress?'These deliberate tests share one background. They are excluded from the selection score.':
+  n+' scenarios · '+paired.length+' matched. Targets are '+Math.ceil(.95*n)+' outright wins and '+n+' full awards.';
+ const points=names.map((_,i)=>paired.reduce((a,r)=>a+Number(r.res[i].win)-2*Number(r.res[i].bad),0));
+ $('cards').innerHTML=names.map((title,i)=>{
+   const rows=cases.map(r=>r.res[i]).filter(Boolean),k=rows.length;
+   const wins=rows.filter(r=>r.win).length,bad=rows.filter(r=>r.bad).length;
+   const full=rows.filter(r=>r.full);
+   const bar=[wins,k-wins-bad,bad,n-k].map((v,j)=>'<span class="'+['w','m','s','u'][j]+'" style="width:'+v*100/n+'%"></span>').join('');
+   const entries=[['Tied first',rows.filter(r=>r.tied).length],['Fourth or worse',bad],['Full awards',full.length+' / '+n],
+    ['Largest cut',k?fmt(Math.max(...rows.map(r=>1500-r.award)),3)+' MW':'—'],
+    ['Mean cost when full',full.length?'$'+fmt(full.reduce((s,r)=>s+r.costs,0)/full.length/1e9,3)+'B':'—'],
+    ['Unresolved',n-k]];
+   if(!stress)entries.push(['Decision score',paired.length?points[i]+' / '+paired.length:'—']);
+   return '<article class="'+(!stress&&paired.length&&points[i]===Math.max(...points)?'lead':'')+'"><h3>'+title+'</h3><span class="num">'+wins+' / '+n+'</span> outright wins<div class="bar">'+bar+'</div><dl>'+entries.map(([t,v])=>'<dt>'+t+'</dt><dd>'+v+'</dd>').join('')+'</dl></article>';
+ }).join('');
+ const sel=$('filter').value;
+ $('rows').innerHTML=cases.filter(({res})=>sel==='all'||(sel==='cut'&&res.some(x=>x&&!x.full))||(sel==='bad'&&res.some(x=>x&&x.bad))||(sel==='error'&&!res.every(Boolean))||(sel==='different'&&new Set(res.filter(Boolean).map(x=>x.win)).size>1)).map(r=>{
+   const row=r.res.map(x=>!x?'<td>Unresolved</td>':'<td><b class="'+(x.win?'win':x.bad?'bad':'')+'">'+(x.tied?'T1':'#'+x.place)+'</b> · '+fmt(x.award,3)+' MW<em>'+(x.margin>0?'+':'')+fmt(x.margin/1e6,2)+' M</em>'+(x.full?'':'<details><summary>Shortfall</summary>'+x.cuts.join('<br>')+'</details>')+'</td>').join('');
+   return '<tr><td>'+r.name.replaceAll('_',' ')+(stress?'':'<em>'+r.family.replace('_',' ')+'</em>')+'</td>'+row+'</tr>';
+ }).join('')||'<tr><td colspan="4">No matching cases</td></tr>';
+}
+for(const id of ['panel','stand','family','filter'])$(id).onchange=draw;
+draw();
+</script>
+</html>

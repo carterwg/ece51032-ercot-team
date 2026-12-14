@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>W3S2 price comparison</title>
+<style>
+body{background:#f4f7f5;color:#173744;font:16px/1.5 system-ui,sans-serif}main{margin:4vh auto;padding:16px;max-width:860px}small{color:#126659;font-weight:700;letter-spacing:.08em}h1{font-size:clamp(25px,5vw,40px);letter-spacing:-.03em;margin:12px 0}section{border:1px solid #c7d9d2;background:white;border-radius:12px;padding:18px}input,select{padding:7px;border:1px solid #9eb7b1;border-radius:5px;font:inherit;margin:6px 8px}input{width:80px}#result{font-weight:600;margin:16px 0}#rail{position:relative;margin:32px 1px 0;background:linear-gradient(to right,#198272 0 25%,#a3c8c2 25% 75%,#cb894f 75%);height:16px;border-radius:4px}i{position:absolute;background:#14293e;height:34px;width:4px;top:-9px}#labels{display:grid;grid-template-columns:repeat(3,1fr);margin:7px 12.5%;text-align:center;font-size:13px}.table{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right}th,td{padding:8px 10px;border-bottom:1px solid #d5e1e0}th{background:#193c49;color:white;font-weight:500}th:first-child,td:first-child{text-align:left}button{font:inherit;color:#116d65;background:transparent;border:none;cursor:pointer;text-decoration:underline}tr.on{background:#daf0e5}a{color:#00685f}p{max-width:800px}
+</style><main><small>WEEK 3 · SUBMISSION 2 / TEAM 07</small><h1>Where does this bus sit on price?</h1>
+<p>Average LMPs in $/MWh across 39 full awards. Each scenario has equal weight and each hour uses its course billing weight. The line marks the bus’s position from cheapest to most expensive.</p>
+<section><label>Bus <input id="id" value="7079" inputmode="numeric" maxlength="4" oninput="draw()"></label><label>Compare with <select id="mw" onchange="draw()"><option value="0">All buses</option><option value="150">At least 150 MW</option><option value="500">At least 500 MW</option></select></label>
+<div id="result" aria-live="polite"></div><div id="rail"><i id="marker"></i></div><div id="labels"></div>
+<p>The green quarter has the lowest prices. The orange quarter has the highest. Capacity filters use the original standalone peak screen. Prices reflect the nine-site portfolio as dispatched. Moving your load to a different bus could change its price.</p></section>
+<h2>Our nine sites</h2><div class="table"><table><thead><tr><th>Bus</th><th>Load MW</th><th>Weighted LMP</th><th>Paid after storage</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Click a bus to compare its LMP. The last column weights prices by actual electricity purchases, including charging. The portfolio paid $19.74/MWh and rival portfolios collectively paid about $21.20/MWh.</p>
+<p>These are W3S2 simulations. Settlement prices use the course limits of $0 and $5,000/MWh. The grid mean is $20.80/MWh with or without these limits, rounded to cents. The five representative days carry different weights. The peak day represents one day of the year.</p>
+<a href="buses.csv">All 2,000 buses</a> · <a href="benchmarks.csv">Percentiles</a> · <a href="sites.csv">Site bills</a></main>
+<script>
+const data=__DATA__,sites=__SITES__,el=id=>document.getElementById(id),money=n=>'$'+Number(n).toFixed(2);
+function draw(){
+ const b=el('id').value.trim(),n=+el('mw').value,arr=data.filter(r=>r[1]>=n),idx=arr.findIndex(r=>r[0]===b);
+ const q=p=>{const x=p*(arr.length-1),lo=Math.floor(x);return arr[lo][2]+(x-lo)*(arr[lo+1][2]-arr[lo][2])};
+ el('labels').innerHTML=[.25,.5,.75].map((p,i)=>'<span>'+['25th','Median','75th'][i]+'<br>'+money(q(p))+'</span>').join('');
+ el('marker').style.display=idx<0?'none':'block';el('marker').style.left=(100*idx/(arr.length-1))+'%';
+ el('result').textContent=idx<0?(data.some(r=>r[0]===b)?'This bus is outside the selected capacity range.':'Enter a valid bus ID.'):'Bus '+b+' · '+money(arr[idx][2])+'/MWh · rank '+(idx+1)+' of '+arr.length.toLocaleString('en-US')+' · group mean '+money(arr.reduce((s,r)=>s+r[2],0)/arr.length);
+ el('rows').innerHTML=sites.map(r=>'<tr class="'+(b===r.bus?'on':'')+'"><td><button onclick="choose('+r.bus+')">'+r.bus+'</button></td><td>'+r.load+'</td><td>'+money(r.mean_settlement_lmp)+'</td><td>'+money(r.effective_price)+'</td></tr>').join('');
+}
+function choose(b){el('id').value=String(b);el('mw').value='0';draw()}
+draw();
+</script></html>

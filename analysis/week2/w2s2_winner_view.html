@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>W2S2 | Reconstructing the winning sites</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f4f5ef;color:#172f38;margin:0;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1090px;margin:30px auto 64px;padding:0 4%}h1,h2{line-height:1.15;letter-spacing:-.03em}h1{font-size:clamp(26px,4vw,42px);margin:7px 0 9px}h2{font-size:21px;margin:22px 0 9px}
+p{max-width:90ch;margin:8px 0 12px}.eyebrow{font-weight:700;font-size:12px;color:#056b61;letter-spacing:.12em}.subtitle{color:#48626a}
+.panel{background:white;border:1px solid #d7dfde;border-radius:9px;padding:18px 22px}
+.line,.kpis{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.kpis{border-top:1px solid #dae3df;margin-top:16px;padding-top:12px}article{flex:1;min-width:155px;color:#46616b;font-size:13px}article strong{display:block;font-size:26px;letter-spacing:-.04em;color:#143c47}
+button{color:#214450;background:white;cursor:pointer;font:inherit;font-weight:600;border:1px solid #c2d0d3;border-radius:6px;padding:7px 12px}
+button[aria-pressed=true]{background:#075f59;color:white;border-color:#075f59}#options{display:flex;gap:5px;flex-wrap:wrap}
+#bar{width:100%;border-radius:5px;display:flex;overflow:hidden;margin-top:14px;gap:3px}
+.segment{height:32px;color:white;text-align:center;line-height:32px;font-size:13px;font-weight:bold}
+#labels{display:flex;gap:4px 18px;flex-wrap:wrap;margin-top:9px;font-size:13px}
+.dot{display:inline-block;height:10px;width:10px;border-radius:50%;margin-right:5px}
+.tableBox{overflow:auto;background:white;border:1px solid #d8e0df;border-radius:8px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:14px}
+th,td{padding:8px 13px;border-bottom:1px solid #e2e8e5}th{background:#1b3f4a;color:white}
+th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3),th:last-child,td:last-child{text-align:left}
+.note{padding:12px 16px;border-left:4px solid #1a7066;background:#e5ede7;margin:12px 0}.muted{color:#48626a;font-size:13px}.dim{color:#92602d;background:#fff9f2}a{color:#09665b}
+</style>
+<main>
+<div class="eyebrow">TEAM 07 &nbsp; / &nbsp; WEEK 2 SUBMISSION 2</div>
+<h1>How the ten likely sites fit together</h1>
+<p class="subtitle">Rank the 2,000 buses by the extra load each could host in period 109 after Submission 1. Walk down the list until you have ten sites, skipping areas that reach the limit. Change the limit to see which sites move.</p>
+<div class="panel">
+<div class="line"><strong>Maximum sites per area</strong><div id="options"></div></div>
+<div aria-live="polite">
+<div class="kpis" id="cards"></div><div id="bar"></div><div id="labels"></div>
+</div>
+</div>
+<h2>Ten sites at 150 MW each</h2>
+<div class="tableBox"><table><thead><tr><th>Grid rank</th><th>Bus</th><th>Area</th><th>Single-bus MW</th><th>Prior grid MW</th><th>Evidence for 150 MW + 112.5 MW</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="note" id="caption"></div>
+<h2>How strong is the match?</h2>
+<p>Five buses directly show 150 MW of new load and 112.5 MW of storage. Four more have that same pattern after local generation is deducted. At 5131, subtracting 400 MW of load and 400 MW of battery from the published 550 and 512.5 leaves exactly 150 and 112.5.</p>
+<p>The resulting 1,500 MW load and 1,125 MW of four-hour batteries score $53.214861B, matching the published $53.215B. Bus totals combine teams. We inferred the grouping and selection rule after seeing the results. The exact private bid and intent remain unknown.</p>
+<p class="muted">Joint peak capacity allows equal increments of load at the selected buses, with prior net demand fixed, batteries idle and no new competitors. It is a network benchmark before the 1,500 MW team cap. Single-bus limits cannot be added. Prior grid MW refers to net load added in Submission 1.</p>
+<p><a href="likely_sites.csv">Likely sites</a> · <a href="s1_peak.csv">Full bus ranking</a> · <a href="rule_comparison.csv">Other filters</a> · <a href="possible_bus_splits.csv">Possible bus splits</a></p>
+</main>
+<script>
+const d=/*DATA*/{};
+const colors={'North Central':'#18495a',East:'#0c776a',North:'#555996','Far West':'#9a5827',West:'#8a4175','South Central':'#496e2e',South:'#774b3c',Coast:'#555'};
+const el=k=>document.getElementById(k);
+const fmt=(v,n=0)=>Number(v).toLocaleString('en-US',{maximumFractionDigits:n,minimumFractionDigits:n});
+const dot=a=>'<span class="dot" style="background:'+colors[a]+'"></span>';
+function draw(cap){
+ const choice=d.plans.find(x=>+x.sites_per_area===cap),buses=choice.buses.split(' '),counts={};
+ const selected=buses.map(id=>d.buses[id]);
+ for(const r of selected)counts[r.area]=(counts[r.area]||0)+1;
+ const overlap=selected.filter(r=>r.match).length,areas=Object.keys(counts);
+ el('options').innerHTML=[2,3,4,5,6,10].map(t=>'<button aria-pressed="'+(t===cap)+'" onclick="draw('+t+')">'+(t===10?'No limit':t)+'</button>').join('');
+ el('cards').innerHTML=[['Likely sites matched',overlap+' / 10'],['Areas represented',areas.length],['Largest area',fmt(choice.largest_area_at_1500_mw)+' MW'],['Joint peak capacity',fmt(choice.peak_combined_mw,1)+' MW']].map(([k,v])=>'<article>'+k+'<strong>'+v+'</strong></article>').join('');
+ el('bar').innerHTML=areas.map(a=>'<div class="segment" style="width:'+10*counts[a]+'%;background:'+colors[a]+'">'+counts[a]*150+'</div>').join('');
+ el('labels').innerHTML=areas.map(a=>'<span>'+dot(a)+a+' · '+counts[a]*150+' MW</span>').join('');
+ el('body').innerHTML=buses.map(id=>{
+ const r=d.buses[id];return '<tr class="'+(r.match?'':'dim')+'"><td>'+r.rank+'</td><td><b>'+id+'</b> '+r.name+'</td><td>'+dot(r.area)+r.area+'</td><td>'+fmt(r.peak,1)+'</td><td>'+fmt(r.previous,1)+'</td><td>'+(r.match||'Outside likely portfolio')+'</td></tr>'}).join('');
+ el('caption').textContent=cap===3?'The first five buses qualify. Ranks 6–9 are in North Central, which already has three selections. That makes 8043, ranked 10th, the next pick. Bus 2002 fills the final slot just ahead of 3048.':(10-overlap)+' of these ten buses differ from the likely portfolio. At three per area the ranking reproduces all ten.';
+}
+draw(3);
+</script></html>

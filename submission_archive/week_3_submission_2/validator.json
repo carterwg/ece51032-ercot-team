@@ -1,0 +1,17 @@
+{
+  "path": "team07_week3_sub2.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "team07",
+  "submission_id": null,
+  "row_count": 10,
+  "bus_count": 10,
+  "generator_count": 0,
+  "storage_count": 10,
+  "site_count": 10,
+  "horizon": 120,
+  "sha256": "009e2efad8c82904dafa28983a5d9290280e58eb10fd5d7e0f50e2a47db02d76",
+  "load_mw": 1500,
+  "battery_mw": 1505.0,
+  "energy_mwh": 6020.0
+}

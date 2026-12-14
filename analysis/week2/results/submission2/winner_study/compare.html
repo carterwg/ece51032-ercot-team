@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>W2S2 | Reconstructing the winning sites</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f4f5ef;color:#172f38;margin:0;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1090px;margin:30px auto 64px;padding:0 4%}h1,h2{line-height:1.15;letter-spacing:-.03em}h1{font-size:clamp(26px,4vw,42px);margin:7px 0 9px}h2{font-size:21px;margin:22px 0 9px}
+p{max-width:90ch;margin:8px 0 12px}.eyebrow{font-weight:700;font-size:12px;color:#056b61;letter-spacing:.12em}.subtitle{color:#48626a}
+.panel{background:white;border:1px solid #d7dfde;border-radius:9px;padding:18px 22px}
+.line,.kpis{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.kpis{border-top:1px solid #dae3df;margin-top:16px;padding-top:12px}article{flex:1;min-width:155px;color:#46616b;font-size:13px}article strong{display:block;font-size:26px;letter-spacing:-.04em;color:#143c47}
+button{color:#214450;background:white;cursor:pointer;font:inherit;font-weight:600;border:1px solid #c2d0d3;border-radius:6px;padding:7px 12px}
+button[aria-pressed=true]{background:#075f59;color:white;border-color:#075f59}#options{display:flex;gap:5px;flex-wrap:wrap}
+#bar{width:100%;border-radius:5px;display:flex;overflow:hidden;margin-top:14px;gap:3px}
+.segment{height:32px;color:white;text-align:center;line-height:32px;font-size:13px;font-weight:bold}
+#labels{display:flex;gap:4px 18px;flex-wrap:wrap;margin-top:9px;font-size:13px}
+.dot{display:inline-block;height:10px;width:10px;border-radius:50%;margin-right:5px}
+.tableBox{overflow:auto;background:white;border:1px solid #d8e0df;border-radius:8px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:14px}
+th,td{padding:8px 13px;border-bottom:1px solid #e2e8e5}th{background:#1b3f4a;color:white}
+th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3),th:last-child,td:last-child{text-align:left}
+.note{padding:12px 16px;border-left:4px solid #1a7066;background:#e5ede7;margin:12px 0}.muted{color:#48626a;font-size:13px}.dim{color:#92602d;background:#fff9f2}a{color:#09665b}
+</style>
+<main>
+<div class="eyebrow">TEAM 07 &nbsp; / &nbsp; WEEK 2 SUBMISSION 2</div>
+<h1>How the ten likely sites fit together</h1>
+<p class="subtitle">Rank the 2,000 buses by the extra load each could host in period 109 after Submission 1. Walk down the list until you have ten sites, skipping areas that reach the limit. Change the limit to see which sites move.</p>
+<div class="panel">
+<div class="line"><strong>Maximum sites per area</strong><div id="options"></div></div>
+<div aria-live="polite">
+<div class="kpis" id="cards"></div><div id="bar"></div><div id="labels"></div>
+</div>
+</div>
+<h2>Ten sites at 150 MW each</h2>
+<div class="tableBox"><table><thead><tr><th>Grid rank</th><th>Bus</th><th>Area</th><th>Single-bus MW</th><th>Prior grid MW</th><th>Evidence for 150 MW + 112.5 MW</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="note" id="caption"></div>
+<h2>How strong is the match?</h2>
+<p>Five buses directly show 150 MW of new load and 112.5 MW of storage. Four more have that same pattern after local generation is deducted. At 5131, subtracting 400 MW of load and 400 MW of battery from the published 550 and 512.5 leaves exactly 150 and 112.5.</p>
+<p>The resulting 1,500 MW load and 1,125 MW of four-hour batteries score $53.214861B, matching the published $53.215B. Bus totals combine teams. We inferred the grouping and selection rule after seeing the results. The exact private bid and intent remain unknown.</p>
+<p class="muted">Joint peak capacity allows equal increments of load at the selected buses, with prior net demand fixed, batteries idle and no new competitors. It is a network benchmark before the 1,500 MW team cap. Single-bus limits cannot be added. Prior grid MW refers to net load added in Submission 1.</p>
+<p><a href="likely_sites.csv">Likely sites</a> · <a href="s1_peak.csv">Full bus ranking</a> · <a href="rule_comparison.csv">Other filters</a> · <a href="possible_bus_splits.csv">Possible bus splits</a></p>
+</main>
+<script>
+const d={"plans": [{"sites_per_area": "2", "peak_combined_mw": "2848.6892", "mean_single_mw": "2765.8841", "largest_area_at_1500_mw": "300", "buses": "8082 8155 5131 5279 2054 1079 2127 3048 6107 3088"}, {"sites_per_area": "3", "peak_combined_mw": "2821.9595", "mean_single_mw": "2803.7608", "largest_area_at_1500_mw": "450", "buses": "8082 8155 5131 5279 5358 8043 2054 1079 2127 2002"}, {"sites_per_area": "4", "peak_combined_mw": "2830.1306", "mean_single_mw": "2822.9106", "largest_area_at_1500_mw": "600", "buses": "8082 8155 5131 5279 5358 5410 8043 8057 2054 1079"}, {"sites_per_area": "5", "peak_combined_mw": "2835.382", "mean_single_mw": "2828.0347", "largest_area_at_1500_mw": "750", "buses": "8082 8155 5131 5279 5358 5410 5451 8043 8057 2054"}, {"sites_per_area": "6", "peak_combined_mw": "2835.4173", "mean_single_mw": "2830.9496", "largest_area_at_1500_mw": "900", "buses": "8082 8155 5131 5279 5358 5410 5451 5388 8043 8057"}, {"sites_per_area": "7", "peak_combined_mw": "2837.4111", "mean_single_mw": "2832.859", "largest_area_at_1500_mw": "1050", "buses": "8082 8155 5131 5279 5358 5410 5451 5388 5179 8043"}, {"sites_per_area": "8", "peak_combined_mw": "2837.4111", "mean_single_mw": "2832.859", "largest_area_at_1500_mw": "1050", "buses": "8082 8155 5131 5279 5358 5410 5451 5388 5179 8043"}, {"sites_per_area": "9", "peak_combined_mw": "2837.4111", "mean_single_mw": "2832.859", "largest_area_at_1500_mw": "1050", "buses": "8082 8155 5131 5279 5358 5410 5451 5388 5179 8043"}, {"sites_per_area": "10", "peak_combined_mw": "2837.4111", "mean_single_mw": "2832.859", "largest_area_at_1500_mw": "1050", "buses": "8082 8155 5131 5279 5358 5410 5451 5388 5179 8043"}], "buses": {"3048": {"rank": 47, "area": "West", "peak": "2684.722157", "previous": "150.000", "name": "Roscoe 5 2", "match": null}, "2002": {"rank": 46, "area": "North", "peak": "2689.53232", "previous": "500.000", "name": "Savoy 0", "match": "After generation"}, "8057": {"rank": 11, "area": "East", "peak": "2766.273353", "previous": "100.000", "name": "Fairfield 2 0", "match": null}, "6107": {"rank": 53, "area": "South Central", "peak": "2650.750993", "previous": "615.937", "name": "Rockdale 1 0", "match": null}, "8082": {"rank": 1, "area": "East", "peak": "2883.958726", "previous": "500.000", "name": "Franklin 0", "match": "Direct match"}, "5279": {"rank": 4, "area": "North Central", "peak": "2858.293523", "previous": 0, "name": "Temple 1 0", "match": "Direct match"}, "1079": {"rank": 16, "area": "Far West", "peak": "2752.327525", "previous": "600.000", "name": "Odessa 1 8", "match": "After generation"}, "8155": {"rank": 2, "area": "East", "peak": "2875.285852", "previous": "1050.000", "name": "Bremond 0", "match": "After generation"}, "5410": {"rank": 6, "area": "North Central", "peak": "2840.354413", "previous": 0, "name": "", "match": null}, "5388": {"rank": 8, "area": "North Central", "peak": "2787.695689", "previous": 0, "name": "", "match": null}, "5179": {"rank": 9, "area": "North Central", "peak": "2785.367849", "previous": "665.937", "name": "Corsicana 2 0", "match": null}, "8043": {"rank": 10, "area": "East", "peak": "2784.960094", "previous": "0.000", "name": "Fairfield 1 0", "match": "After generation"}, "3088": {"rank": 55, "area": "West", "peak": "2608.007423", "previous": "100.000", "name": "Abilene 1 0", "match": null}, "5358": {"rank": 5, "area": "North Central", "peak": "2847.755455", "previous": "565.937", "name": "Riesel 1 0", "match": "Direct match"}, "2127": {"rank": 28, "area": "North", "peak": "2725.597998", "previous": "100.000", "name": "Miami 0", "match": "Direct match"}, "5131": {"rank": 3, "area": "North Central", "peak": "2861.349349", "previous": 0, "name": "Belton 0", "match": "Inferred shared block"}, "5451": {"rank": 7, "area": "North Central", "peak": "2803.569355", "previous": 0, "name": "", "match": null}, "2054": {"rank": 13, "area": "North", "peak": "2758.547228", "previous": "0.000", "name": "Wichita Falls 1 0", "match": "Direct match"}}};
+const colors={'North Central':'#18495a',East:'#0c776a',North:'#555996','Far West':'#9a5827',West:'#8a4175','South Central':'#496e2e',South:'#774b3c',Coast:'#555'};
+const el=k=>document.getElementById(k);
+const fmt=(v,n=0)=>Number(v).toLocaleString('en-US',{maximumFractionDigits:n,minimumFractionDigits:n});
+const dot=a=>'<span class="dot" style="background:'+colors[a]+'"></span>';
+function draw(cap){
+ const choice=d.plans.find(x=>+x.sites_per_area===cap),buses=choice.buses.split(' '),counts={};
+ const selected=buses.map(id=>d.buses[id]);
+ for(const r of selected)counts[r.area]=(counts[r.area]||0)+1;
+ const overlap=selected.filter(r=>r.match).length,areas=Object.keys(counts);
+ el('options').innerHTML=[2,3,4,5,6,10].map(t=>'<button aria-pressed="'+(t===cap)+'" onclick="draw('+t+')">'+(t===10?'No limit':t)+'</button>').join('');
+ el('cards').innerHTML=[['Likely sites matched',overlap+' / 10'],['Areas represented',areas.length],['Largest area',fmt(choice.largest_area_at_1500_mw)+' MW'],['Joint peak capacity',fmt(choice.peak_combined_mw,1)+' MW']].map(([k,v])=>'<article>'+k+'<strong>'+v+'</strong></article>').join('');
+ el('bar').innerHTML=areas.map(a=>'<div class="segment" style="width:'+10*counts[a]+'%;background:'+colors[a]+'">'+counts[a]*150+'</div>').join('');
+ el('labels').innerHTML=areas.map(a=>'<span>'+dot(a)+a+' · '+counts[a]*150+' MW</span>').join('');
+ el('body').innerHTML=buses.map(id=>{
+ const r=d.buses[id];return '<tr class="'+(r.match?'':'dim')+'"><td>'+r.rank+'</td><td><b>'+id+'</b> '+r.name+'</td><td>'+dot(r.area)+r.area+'</td><td>'+fmt(r.peak,1)+'</td><td>'+fmt(r.previous,1)+'</td><td>'+(r.match||'Outside likely portfolio')+'</td></tr>'}).join('');
+ el('caption').textContent=cap===3?'The first five buses qualify. Ranks 6–9 are in North Central, which already has three selections. That makes 8043, ranked 10th, the next pick. Bus 2002 fills the final slot just ahead of 3048.':(10-overlap)+' of these ten buses differ from the likely portfolio. At three per area the ranking reproduces all ten.';
+}
+draw(3);
+</script></html>

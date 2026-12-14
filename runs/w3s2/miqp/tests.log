@@ -1,0 +1,11 @@
+ImportError while loading conftest 'tests/conftest.py'.
+tests/conftest.py:5: in <module>
+    from team_strategy.context import load_context
+src/team_strategy/__init__.py:3: in <module>
+    from .contracts import Plan, PlanningContext, RoundKey, SiteProposal, Strategy
+src/team_strategy/contracts.py:56: in <module>
+    class PlanningContext:
+src/team_strategy/contracts.py:72: in PlanningContext
+    max_team_connection_capacity_mw: float = FINALIZED_CAPACITY_MW
+                                             ^^^^^^^^^^^^^^^^^^^^^
+E   NameError: name 'FINALIZED_CAPACITY_MW' is not defined

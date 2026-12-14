@@ -1,0 +1,5 @@
+family,bid,solved,full,won,severe,J,max_cut
+dispersed,lp_trim_1520,1,1,1,0,1,0.0
+dispersed,plus1_1508,1,1,1,0,1,0.0
+optimized,lp_trim_1520,1,1,1,0,1,0.0
+optimized,plus1_1508,1,0,0,1,-2,495.5123675627153

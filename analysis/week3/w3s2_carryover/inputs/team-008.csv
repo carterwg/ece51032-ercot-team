@@ -1,0 +1,16 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+inferred-08,inferred-08-001,1081,100,0,0,0
+inferred-08,inferred-08-002,2127,100,0,0,0
+inferred-08,inferred-08-003,3058,100,0,0,0
+inferred-08,inferred-08-004,3088,100,0,0,0
+inferred-08,inferred-08-005,5063,100,0,0,0
+inferred-08,inferred-08-006,5164,100,0,0,0
+inferred-08,inferred-08-007,5204,100,0,0,0
+inferred-08,inferred-08-008,5317,100,0,0,0
+inferred-08,inferred-08-009,5322,100,0,0,0
+inferred-08,inferred-08-010,6254,100,0,0,0
+inferred-08,inferred-08-011,7018,100,0,0,0
+inferred-08,inferred-08-012,7042,100,0,0,0
+inferred-08,inferred-08-013,7186,100,0,0,0
+inferred-08,inferred-08-014,8057,100,0,0,0
+inferred-08,inferred-08-015,8067,100,0,0,0

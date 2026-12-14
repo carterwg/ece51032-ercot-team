@@ -1,19 +1,23 @@
 # ERCOT team project: cloud handoff
 
-**State recorded** December 7, 2026. Update this note when new official feedback or a selected submission changes the state below. This document is for a fresh Codex Cloud workspace and uses tracked project files.
+**State recorded** December 13, 2026. Update this note when new official feedback or a selected submission changes the state below. This document is for a fresh Codex Cloud workspace and uses tracked project files.
 
 ## Where to start
 
-- GitHub repository: `carterwg/ece51032-ercot-team`, working branch **`Saket`**. Check the branch and pull its latest commits before running an analysis. The course code in `ercot-connection-game/` is already tracked in this repository.
+- GitHub repository: `carterwg/ece51032-ercot-team`, final archive on **`main`**. Check the branch and pull its latest commits before running an analysis. The course code in `ercot-connection-game/` is already tracked in this repository.
 - Read [README.md](README.md#current-submission-2-rules) for the latest instructor rules. Use the [1,500 MW release](configs/rounds/week2_release_1500mw.json) for the Week 2 and 3 cap, grid revision, and scoring inputs. Use the [500 MW release](configs/rounds/finalized_release_500mw.json) for historical Week 1 runs.
 - The [bundled course evaluation guide](ercot-connection-game/docs/OFFICIAL_EVALUATION.md) and evaluator describe the earlier carryover and dispatch behavior. Check for the instructor implementation of the latest announcement before running the updated round.
 - Treat public results, reconstructed rivals, and modeled counterfactuals as three different evidence levels. A numerical match to public bus totals does not reveal the original private CSVs.
 
-## Actual result and current task
+## Final submission
+
+Team 07 confirmed that it submitted [Week 3 Submission 2](submission_archive/week_3_submission_2/) with 1,500 MW of load and 1,505 MW / 6,020 MWh of storage on ten new sites. The archive includes the exact CSV, validation, analysis and stress tests. Official W3S2 feedback was unavailable at closeout. The reported 101 first places in 102 scenarios are model results.
+
+## Earlier rounds
 
 Week 1 is practice and excluded from the final game score. The four scored rounds are Week 2 Submissions 1 and 2 and Week 3 Submissions 1 and 2. Weeks 1–2 do not charge for grid energy. Week 3 does. The system resets to the representative base between weeks.
 
-**Current task: Week 2 Submission 2.** The instructor announced that Submission 1's awarded loads, generators, and batteries stay connected. Only new Submission 2 sites may be cut. Both submissions' batteries are dispatched together, with each battery's discharge limited by load at its own site. Private generators run at their full awarded output every hour and incur fuel costs in every hour. The published Submission 1 scores and ranking stand.
+**Week 2 Submission 2 history.** The instructor announced that Submission 1's awarded loads, generators, and batteries stay connected. Only new Submission 2 sites may be cut. Both submissions' batteries are dispatched together, with each battery's discharge limited by load at its own site. Private generators run at their full awarded output every hour and incur fuel costs in every hour. The published Submission 1 scores and ranking stand.
 
 The [revised instructor CSV](analysis/week2/public_results/new_installations_by_bus_w2s1.csv) totals **12,750 MW** of carried grid load before battery dispatch, from **15,000 MW** of load and **2,250 MW** of local generation. Use its `grid_load_mw` column with the [revised-rule campaign runner](analysis/week2/w2s2_revised_battery_campaign.py). The older public CSV copy, carried grid, and Week 2 Submission 2 results remain useful for historical comparisons. Count the local-generation offset once, then dispatch the retained and new batteries together. Submit only new sites with unused IDs.
 
@@ -60,11 +64,11 @@ The W1S1 map exposes average bus LMPs, but Weeks 1–2 do not bill energy. The [
 | [`configs/scoring/dispatch_scoring_rules_500mw.json`](configs/scoring/dispatch_scoring_rules_500mw.json) | Matching score settings. |
 | [`submissions/`](submissions/) | Deliberately selected/archived submission files; inspect before assuming a candidate was submitted. |
 | [`ercot-connection-game/`](ercot-connection-game/) | Full imported instructor evaluator and synthetic scenario package. |
-| [`runs/`](runs/) | Generated raw runs, ignored by Git and absent from a fresh Cloud checkout. |
+| [`runs/`](runs/) | Selected study evidence is tracked. Generated run caches stay local. |
 
 ## Fresh Cloud environment and reproducibility
 
-Use **this GitHub repository and the `Saket` branch** in a Codex Cloud environment. A separate copy of the repo is unnecessary. A named, reusable Cloud environment is useful for work across desktop, web, and mobile; the existing desktop project may also work with the default environment when its GitHub repo is connected. The [official Cloud environment guide](https://learn.chatgpt.com/docs/environments/cloud-environments) describes the setup. During setup, have Codex use Python 3.11 or newer and run the commands below from the team repository root. The environment needs access to the private GitHub repo and Python package installation. It does not need the Mac's Box folder path.
+Use **this GitHub repository and the `main` branch** in a Codex Cloud environment. A separate copy of the repo is unnecessary. A named, reusable Cloud environment is useful for work across desktop, web, and mobile; the existing desktop project may also work with the default environment when its GitHub repo is connected. The [official Cloud environment guide](https://learn.chatgpt.com/docs/environments/cloud-environments) describes the setup. During setup, have Codex use Python 3.11 or newer and run the commands below from the team repository root. The environment needs access to the private GitHub repo and Python package installation. It does not need the Mac's Box folder path.
 
 ```bash
 python3 -m venv .venv
@@ -92,8 +96,8 @@ For a four-hour battery, `storage_energy_mwh = 4 × storage_power_mw`. Generator
 
 ## Working across Cloud tasks
 
-The durable state is Git, not a specific Cloud task's virtual machine. Commit and push any selected CSV, updated interpretation, and compact evidence to `Saket` (or a review branch agreed with the team); check for newer remote changes before pushing. `runs/` and `.venv/` are ignored. Local `Downloads/` files and this chat's screenshots are unavailable in a fresh Cloud task unless committed or reattached. The actual W1S1 feedback values and course announcement from those screenshots are recorded above, while the public CSV/SVG are in Git. Later private instructor feedback or a new official S2 base must be provided to the Cloud task when received. Revisit the original Cloud task to continue its uncommitted work; a new task has its own workspace. See [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud).
+The durable state is Git, not a specific Cloud task's virtual machine. The final W3S2 submission and evidence are on `main`. Check for newer remote changes before pushing. `runs/` and `.venv/` are ignored. Local `Downloads/` files and this chat's screenshots are unavailable in a fresh Cloud task unless committed or reattached. The actual W1S1 feedback values and course announcement from those screenshots are recorded above, while the public CSV/SVG are in Git. Later private instructor feedback or a new official S2 base must be provided to the Cloud task when received. Revisit the original Cloud task to continue its uncommitted work; a new task has its own workspace. See [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud).
 
-Suggested first Cloud prompt:
+Historical Week 2 Cloud prompt:
 
 > Work in `carterwg/ece51032-ercot-team` on branch `Saket`. Read `AGENTS.md`, the current Submission 2 rules in `README.md`, and this handoff. For Week 2 Submission 2, use the revised instructor CSV and evaluator, retaining Submission 1 assets and applying full private generation and joint battery dispatch. Keep the old carryover results labeled as historical. Show the exact candidate CSV and validation result before recommending upload.

@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>W3S2 · Does 1 MW of extra battery help?</title>
+<style>
+body{background:#f4f7f5;color:#173744;font:16px/1.5 system-ui,sans-serif}main{margin:3vh auto;padding:12px;max-width:1080px}small{color:#126659;font-weight:700;letter-spacing:.08em}h1{font-size:clamp(25px,5vw,39px);line-height:1.13;letter-spacing:-.03em;margin:14px 0}h2{font-size:22px;margin-top:28px}section{border:1px solid #c7d9d2;background:white;border-radius:12px;padding:18px}select{padding:7px;border:1px solid #9eb7b1;border-radius:5px;font:inherit;max-width:100%;margin:6px 0}#result{font-weight:500;margin:12px 0}.table{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:7px 9px;border-bottom:1px solid #d5e1e0}th{background:#193c49;color:white;font-weight:500}th:first-child,td:first-child{text-align:left}
+button{font:inherit;color:#116d65;background:transparent;border:none;cursor:pointer;text-decoration:underline}tr.on{background:#daf0e5}a{color:#00685f}p{max-width:900px}strong{font-weight:700}.red{color:#982d1e}.green{color:#00695d}.nums{display:flex;flex-wrap:wrap;gap:10px}.nums div{flex:1;min-width:160px;border-radius:9px;background:#f1f5f1;padding:10px;font-size:14px}.nums b{display:block;font-size:21px}.muted{font-size:14px;color:#455f6b}
+</style>
+<main><small>TEAM 07 &nbsp; / &nbsp; WEEK 3 · SUBMISSION 2</small><h1>Does an extra MW of battery pay for itself?</h1>
+<p>The original plan puts 75 MW of load at each of 2091 and 1041, with 75.75 and 55.75 MW of batteries respectively. Each experiment holds the total load at 1,500 MW. Select a test and compare any two designs on the same rival fields.</p>
+<section>
+<label>Experiment <select id="mode" onchange="reset()"><option value="mixed">14 mixed fields · rival storage capped</option><option value="meeting">6 direct contests at 1061 · rival at 100%</option></select></label><br>
+<label>Reference <select id="a" onchange="draw()"></select></label> &nbsp;
+<label>Alternative <select id="b" onchange="draw()"></select></label>
+<div id="result"></div><div class="nums" id="metrics"></div>
+<p class="muted">Score changes include the value of lost load, the grid bill and battery capital over ten years. A positive change favors the alternative. Comparisons of electricity bills use common full awards only.</p></section>
+<h2>Portfolio outcomes</h2>
+<div class="table"><table><thead><tr><th>Select alternative</th><th>Battery MW</th><th>Full</th><th>Wins</th><th>Avg MW</th><th>Min MW</th><th>Mean score $B</th></tr></thead><tbody id="port"></tbody></table></div>
+<p class="muted">The label gives the new bus and its battery power. A 76 MW battery covers 75 MW of demand. “Both” also raises the battery at 1041 to 76 MW. For smaller additions, the remaining load stays on 2091 with 0.75 MW of extra battery there. All batteries are four-hour units.</p>
+<h2>Each matched scenario</h2>
+<div class="table"><table><thead><tr><th>Field</th><th>Reference MW</th><th>Alternative MW</th><th>Alt. at 1041</th><th>Alt. at target</th><th>Target $/MWh</th><th>Score Δ $M</th><th>Rank change</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p id="context"></p><p>Each simulation reoptimizes allocation and battery dispatch across 120 representative hours. Rankings use a zero lead over our closest competitor and modeled gaps for the other teams. These scenarios do not predict real rival bids.</p>
+<a href="mixed_cases.csv">Mixed cases</a> · <a href="meeting_cases.csv">Same-bus competition</a> · <a href="mixed_pairs.csv">Paired comparisons</a>
+</main><script>
+const data=__DATA__;
+const names={base:'2091 · original',old76:'2091 · 76 MW',siteonly:'1061 · 75.75 MW',match:'1061 · 75 MW',B1061:'1061 · 76 MW',B1065:'1065 · 76 MW',B3022:'3022 · 76 MW',B3128:'3128 · 76 MW',both:'1061 · both at 76 MW',protected_original:'2091 · both at 76 MW',portion:'12 MW at 1065 · 13 MW',portion_even:'12 MW at 1065 · 12 MW',small:'10 MW at 1061 · 11 MW'};
+const el=id=>document.getElementById(id),fmt=(n,d=2)=>n===''?'—':Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const row=(a,c='')=>'<tr class="'+c+'"><td>'+a.join('</td><td>')+'</td></tr>';
+const delta=n=>'<span class="'+(n<0?'red':'green')+'">'+(n>0?'+':'')+fmt(n)+'</span>';
+function reset(){const m=el('mode').value;
+ const opts=Object.keys(names).filter(k=>data[m].summary.some(x=>x.bid===k)).map(k=>'<option value="'+k+'">'+names[k]+'</option>').join('');
+ el('a').innerHTML=opts;el('b').innerHTML=opts;el('a').value=m==='meeting'?'match':'base';el('b').value='B1061';draw()}
+function selectAlt(k){el('b').value=k;draw()}
+function draw(){
+ const m=el('mode').value,z=data[m],a=el('a').value,b=el('b').value;
+ const A=z.cases.filter(r=>r.bid===a),B=z.cases.filter(r=>r.bid===b);
+ const dif=k=>B.map((x,i)=>x[k]-A[i][k]),mean=v=>v.reduce((s,t)=>s+t,0)/v.length;
+ const S=dif('score_m'),both=dif('bill_m').filter((_,i)=>+A[i].full&&+B[i].full);
+ el('result').textContent='Comparing '+names[b]+' with '+names[a]+'. The alternative scored higher in '+S.filter(n=>n>0).length+' of '+S.length+' cases.';
+ el('metrics').innerHTML=[['Mean score change $M',delta(mean(S))],['Mean MW change',delta(mean(dif('award')))],['Common full awards',both.length],['Mean bill saving $M',both.length?delta(-mean(both)):'—']].map(([k,v])=>'<div>'+k+'<b>'+v+'</b></div>').join('');
+ el('port').innerHTML=Object.keys(names).flatMap(k=>z.summary.filter(r=>r.bid===k)).map(r=>row(['<button onclick="selectAlt(\''+r.bid+'\')">'+names[r.bid]+'</button>',fmt(r.total_battery),r.full+'/'+r.n,r.wins+'/'+r.n,fmt(r.mean_award),fmt(r.worst_award),fmt(r.mean_score_m/1000,4)],r.bid===b?'on':'')).join('');
+ el('compare').innerHTML=B.map((r,i)=>row([r.case.replace('holdout_','').replace('same_','').replace('_',' / ')+' · '+r.family.replace('_',' '),fmt(A[i].award),fmt(r.award),fmt(r.old1041_mw),fmt(r.site_mw),fmt(r.site_paid),delta(S[i]),A[i].rank+' → '+r.rank])).join('');
+ el('context').textContent=m==='mixed'?'No new rival directly requested load at the four replacement sites in these 14 fields. The grid can still become congested elsewhere.':'Each row identifies the background and the rival’s request in MW. Two existing groups are reused. The closest rival moved 75, 300 or 500 MW to 1061 with an equal amount of battery. Results are linked stress tests.';
+}
+reset()
+</script></html>

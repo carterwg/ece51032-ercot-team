@@ -1,0 +1,5 @@
+family,bid,solved,full,won,severe,J,max_cut
+optimized,equal_extra_1520,1,0,0,1,-2,675.0
+optimized,proportional_1508,1,0,0,1,-2,569.0583351368662
+storage,equal_extra_1520,1,1,1,0,1,0.0
+storage,proportional_1508,1,1,1,0,1,0.0

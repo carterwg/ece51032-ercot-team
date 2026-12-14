@@ -1,0 +1,13 @@
+{
+  "path": "runs/w3s2/choices/capped_split_1508/team07_week3_sub2.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "team07",
+  "submission_id": null,
+  "row_count": 10,
+  "bus_count": 10,
+  "generator_count": 0,
+  "storage_count": 10,
+  "site_count": 10,
+  "horizon": 120
+}

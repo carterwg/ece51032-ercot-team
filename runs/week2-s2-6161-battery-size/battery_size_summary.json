@@ -1,0 +1,295 @@
+{
+  "0": {
+    "all": {
+      "count": 186,
+      "full": 44,
+      "min_mw": 0.0,
+      "min_case": "expanded__exp_battery_peak_shaving_01",
+      "min_case_rank": 10,
+      "firsts": 56,
+      "avg_rank": 6.43,
+      "ranks": {
+        "1": 56,
+        "2": 4,
+        "3": 6,
+        "4": 2,
+        "5": 3,
+        "6": 4,
+        "7": 5,
+        "8": 7,
+        "9": 14,
+        "10": 85
+      },
+      "score_full_award_busd_mean": 54.79,
+      "score_full_award_busd_median": 54.79
+    },
+    "stress": {
+      "rival01_at_6161_b0": {
+        "award_mw": 989.04,
+        "rank": 8,
+        "first": "rival-02",
+        "score_busd": 36.13
+      },
+      "rival01_at_6161_b1500": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 54.79
+      },
+      "rival01_at_6161_b750": {
+        "award_mw": 1221.68,
+        "rank": 7,
+        "first": "rival-01",
+        "score_busd": 44.62
+      }
+    },
+    "paired_vs_1500": {
+      "n": 186,
+      "mean_score_delta_busd": -27.37,
+      "better_rank": 10,
+      "worse_rank": 126
+    }
+  },
+  "5": {
+    "all": {
+      "count": 186,
+      "full": 54,
+      "min_mw": 0.0,
+      "min_case": "expanded__exp_battery_peak_shaving_04",
+      "min_case_rank": 10,
+      "firsts": 65,
+      "avg_rank": 5.995,
+      "ranks": {
+        "1": 65,
+        "2": 5,
+        "3": 4,
+        "4": 1,
+        "5": 4,
+        "6": 5,
+        "7": 4,
+        "8": 11,
+        "9": 12,
+        "10": 75
+      },
+      "score_full_award_busd_mean": 54.78,
+      "score_full_award_busd_median": 54.78
+    },
+    "stress": {
+      "rival01_at_6161_b0": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 54.78
+      },
+      "rival01_at_6161_b1500": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 54.78
+      },
+      "rival01_at_6161_b750": {
+        "award_mw": 1225.77,
+        "rank": 7,
+        "first": "rival-01",
+        "score_busd": 44.77
+      }
+    },
+    "paired_vs_1500": {
+      "n": 186,
+      "mean_score_delta_busd": -24.79,
+      "better_rank": 10,
+      "worse_rank": 116
+    }
+  },
+  "150": {
+    "all": {
+      "count": 186,
+      "full": 101,
+      "min_mw": 0.0,
+      "min_case": "expanded__exp_battery_peak_shaving_01",
+      "min_case_rank": 10,
+      "firsts": 121,
+      "avg_rank": 3.145,
+      "ranks": {
+        "1": 121,
+        "2": 4,
+        "3": 8,
+        "4": 5,
+        "5": 3,
+        "6": 4,
+        "7": 4,
+        "8": 6,
+        "9": 13,
+        "10": 18
+      },
+      "score_full_award_busd_mean": 54.58,
+      "score_full_award_busd_median": 54.58
+    },
+    "stress": {
+      "rival01_at_6161_b0": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 54.58
+      },
+      "rival01_at_6161_b1500": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 54.58
+      },
+      "rival01_at_6161_b750": {
+        "award_mw": 1357.42,
+        "rank": 2,
+        "first": "rival-01",
+        "score_busd": 49.39
+      }
+    },
+    "paired_vs_1500": {
+      "n": 186,
+      "mean_score_delta_busd": -8.67,
+      "better_rank": 18,
+      "worse_rank": 58
+    }
+  },
+  "751": {
+    "all": {
+      "count": 186,
+      "full": 169,
+      "min_mw": 0.0,
+      "min_case": "expanded__exp_battery_peak_shaving_07",
+      "min_case_rank": 10,
+      "firsts": 152,
+      "avg_rank": 1.656,
+      "ranks": {
+        "1": 152,
+        "2": 14,
+        "3": 6,
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 3,
+        "10": 4
+      },
+      "score_full_award_busd_mean": 53.74,
+      "score_full_award_busd_median": 53.74
+    },
+    "stress": {
+      "rival01_at_6161_b0": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 53.74
+      },
+      "rival01_at_6161_b1500": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 53.74
+      },
+      "rival01_at_6161_b750": {
+        "award_mw": 1500.0,
+        "rank": 2,
+        "first": "rival-01",
+        "score_busd": 53.74
+      }
+    },
+    "paired_vs_1500": {
+      "n": 186,
+      "mean_score_delta_busd": -1.74,
+      "better_rank": 23,
+      "worse_rank": 17
+    }
+  },
+  "1001": {
+    "all": {
+      "count": 186,
+      "full": 177,
+      "min_mw": 0.0,
+      "min_case": "expanded__exp_battery_peak_shaving_07",
+      "min_case_rank": 10,
+      "firsts": 157,
+      "avg_rank": 1.285,
+      "ranks": {
+        "1": 157,
+        "2": 21,
+        "3": 5,
+        "7": 1,
+        "8": 1,
+        "10": 1
+      },
+      "score_full_award_busd_mean": 53.39,
+      "score_full_award_busd_median": 53.39
+    },
+    "stress": {
+      "rival01_at_6161_b0": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 53.39
+      },
+      "rival01_at_6161_b1500": {
+        "award_mw": 1500.0,
+        "rank": 1,
+        "first": "team07",
+        "score_busd": 53.39
+      },
+      "rival01_at_6161_b750": {
+        "award_mw": 1500.0,
+        "rank": 2,
+        "first": "rival-01",
+        "score_busd": 53.39
+      }
+    },
+    "paired_vs_1500": {
+      "n": 186,
+      "mean_score_delta_busd": 0.16,
+      "better_rank": 23,
+      "worse_rank": 7
+    }
+  },
+  "1500": {
+    "all": null,
+    "stress": {
+      "rival01_at_6161_b0": {
+        "award_mw": 1500.0,
+        "rank": 2,
+        "first": "rival-01",
+        "score_busd": 52.69
+      },
+      "rival01_at_6161_b1500": {
+        "award_mw": 1500.0,
+        "rank": 2,
+        "first": "rival-01",
+        "score_busd": 52.69
+      },
+      "rival01_at_6161_b750": {
+        "award_mw": 1500.0,
+        "rank": 2,
+        "first": "rival-01",
+        "score_busd": 52.69
+      }
+    }
+  },
+  "1500 (existing run)": {
+    "all": {
+      "count": 186,
+      "full": 186,
+      "min_mw": 1500.0,
+      "min_case": "expanded__exp_firm_hybrid_adoption_08",
+      "min_case_rank": 1,
+      "firsts": 141,
+      "avg_rank": 1.29,
+      "ranks": {
+        "1": 141,
+        "2": 38,
+        "3": 5,
+        "4": 2
+      },
+      "score_full_award_busd_mean": 52.69,
+      "score_full_award_busd_median": 52.69
+    }
+  }
+}

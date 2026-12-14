@@ -1,0 +1,13 @@
+{
+  "path": "runs/w3s2/choices/lp_trim_1520/team07_week3_sub2.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "team07",
+  "submission_id": null,
+  "row_count": 8,
+  "bus_count": 8,
+  "generator_count": 0,
+  "storage_count": 8,
+  "site_count": 8,
+  "horizon": 120
+}

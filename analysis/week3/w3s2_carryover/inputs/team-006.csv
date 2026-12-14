@@ -1,0 +1,7 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+inferred-06,inferred-06-001,8155,750,0,0,0
+inferred-06,inferred-06-002,5131,150,0,0,0
+inferred-06,inferred-06-003,5179,150,0,0,0
+inferred-06,inferred-06-004,6036,150,0,0,0
+inferred-06,inferred-06-005,6333,150,0,0,0
+inferred-06,inferred-06-006,7422,150,0,0,0

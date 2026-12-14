@@ -1,0 +1,13 @@
+{
+  "path": "runs/w3s2/choices/diversity_north_1495/team07_week3_sub2.csv",
+  "valid": true,
+  "issues": [],
+  "team_id": "team07",
+  "submission_id": null,
+  "row_count": 9,
+  "bus_count": 9,
+  "generator_count": 0,
+  "storage_count": 9,
+  "site_count": 9,
+  "horizon": 120
+}

@@ -1,0 +1,4 @@
+team_id,site_id,bus_id,connection_capacity_mw,generator_capacity_mw,storage_power_mw,storage_energy_mwh
+inferred-04,inferred-04-001,2002,500,0,0,0
+inferred-04,inferred-04-002,6107,500,0,0,0
+inferred-04,inferred-04-003,8082,500,0,0,0

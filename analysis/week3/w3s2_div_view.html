@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choosing W3S2 buses · Team 07</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f2;color:#18323e;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
+main{max-width:1120px;margin:auto;padding:32px 18px 70px}header{border-top:5px solid #007c71;padding-top:16px}
+h1{font-size:clamp(28px,4.5vw,44px);line-height:1.08;letter-spacing:-.04em;margin:10px 0 14px}h2{font-size:23px;line-height:1.2;letter-spacing:-.02em;margin-top:30px;margin-bottom:10px}
+p{margin:9px 0 15px;max-width:915px}.sub{letter-spacing:.12em;color:#246354;font-size:12px;font-weight:bold}.muted,small{color:#445f69;font-size:13px}
+.card,section{background:white;border-radius:12px;border:1px solid #d6dfd9;padding:18px}
+.top{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));margin:18px 0}
+.card{border-top:4px solid #117a6a}.card b{font-size:25px;margin-right:8px}.card span{font-weight:500;color:#49626b;font-size:15px}.card p{margin-bottom:0;font-size:14px}
+button,select{border:1px solid #a7bbb7;border-radius:6px;background:#fff;cursor:pointer;color:#1d404d;padding:8px 11px;font:inherit;font-size:14px}
+button:hover,select:hover{border-color:#11584b}button[aria-pressed=true]{background:#104739;color:white;border-color:#104739}button:focus-visible,select:focus-visible{outline:3px solid #da943b}
+nav{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}table{font-size:14px;width:100%;white-space:nowrap;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{color:white;background:#193c49;text-align:right;font-weight:500}td,th{padding:9px 11px;text-align:right;border-bottom:1px solid #e1e8e4}td:first-child,th:first-child{text-align:left}
+.scroller{overflow:auto}tr.active{background:#e5f3eb;font-weight:600}.badge{font-weight:700;color:#006857;background:#e4f4ec;padding:3px 7px;border-radius:4px}
+.warn{color:#93451e;font-weight:600}.scroller button{padding:3px 7px;font-size:13px}
+.flex{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+a{color:#00695d}details{margin-top:14px}summary{cursor:pointer;color:#11564b;font-weight:600}
+.bar{display:flex;height:32px;overflow:hidden;border-radius:5px;margin:15px 0 6px;color:white;text-align:center;font-size:13px;line-height:32px;font-weight:bold}.seg{min-width:0}
+</style>
+<main><header><div class="sub">TEAM 07 &nbsp; / &nbsp; WEEK 3 · SUBMISSION 2</div>
+<h1>Where should the 1,500 MW go?</h1>
+<p>Three independent screens selected ten buses each at 150 MW per bus. These three sites appeared on both priority lists. The simulations below test how much load each can support in a portfolio.</p></header>
+<div class="top">
+<div class="card"><b>7079</b><span>Coast · all three</span><p>First in the price screen. On the monitored lines, 7076 and 7080 behave much like 7079. Treat them as substitutes.</p></div>
+<div class="card"><b>1047</b><span>Far West · two</span><p>Fifth in both priority screens. Its effect on line b02355 offsets part of the effect of 7079.</p></div>
+<div class="card"><b>7150</b><span>Coast · two</span><p>Fourth electrically and seventh on cost. It can relieve congestion, but its own load was cut in some crowded cases.</p></div></div>
+<section>
+<div class="flex"><strong>Screen membership</strong><select aria-label="Filter the bus table" id="filter" onchange="screenTable(this.value)"><option value="primary">Both priorities</option><option value="electrical">Electrical ten</option><option value="economic">Economic ten</option><option value="areas">Geographic ten</option><option value="all">All buses compared</option></select></div>
+<p class="muted">Numbers show selection order within each top ten. Prices are isolated weighted 20-hour probes. The 250 MW test adds 100 MW of local demand. A dash means no selection or no complete price estimate.</p>
+<div class="scroller"><table><thead><tr><th>Bus · area</th><th>Electrical</th><th>Economic</th><th>Geographic</th><th>150 MW $/MWh</th><th>250 MW $/MWh</th><th>Peak MW</th></tr></thead><tbody id="bus"></tbody></table></div></section>
+<h2>How the layouts performed</h2>
+<p id="expl"></p><nav id="tabs"></nav>
+<div class="scroller"><table><thead><tr><th>Choose a layout</th><th>Storage MW</th><th>First</th><th>4th or worse</th><th>Full</th><th>Mean MW</th><th>Min MW</th><th>Mean score $B</th></tr></thead><tbody id="perf"></tbody></table></div>
+<p class="muted">Every simulation covers 120 periods with nine rivals. Outright first assumes zero lead over our closest competitor and modeled gaps to the others. Full requires 100% of load at every site. Counts describe the simulated fields only.</p>
+<section><div class="flex"><strong id="layout"></strong><small id="kpi"></small></div>
+<div class="bar" id="area" aria-hidden="true"></div><p class="muted" id="labels"></p>
+<div class="scroller"><table><thead><tr><th>Bus · area</th><th>Load MW</th><th>Battery MW</th><th>Times cut</th><th>Mean lost MW</th><th>Full-service $/MWh</th></tr></thead><tbody id="sites"></tbody></table></div>
+<p class="muted">The mean loss includes all scenarios. Effective prices divide site bills by discounted MWh on full awards, including battery charging.</p>
+<details><summary>Inspect individual rival scenarios</summary><div class="scroller"><table><thead><tr><th>Case · rival type</th><th>Rank</th><th>Award MW</th><th>Bill $M</th><th>Cut buses (MW)</th></tr></thead><tbody id="cases"></tbody></table></div></details></section>
+<h2>Compare electricity bills on equal service</h2>
+<div class="flex"><label>Compare the selected layout with <select id="ref" onchange="pair(this.value)"></select></label></div><p id="bill"></p>
+<p class="muted">This comparison uses only cases in which both layouts received 1,500 MW. It excludes storage capital. The score column above includes capital and all partial awards.</p>
+<p><a href="README.md">Methods and results</a> · <a href="overlap.csv">Screen ranks</a> · <a href="development_cases.csv">Development cases</a> · <a href="fresh_cases.csv">Fresh cases</a> · <a href="equal_cases.csv">100% stress cases</a> · <a href="target_cases.csv">Direct competition</a></p>
+</main>
+<script>
+const data=__DATA__;
+const names={areas:"Eight areas",electrical:"Electrical",economic:"Economic",balanced:"Nine sites · 7208",split_1508:"Prior ten · proportional",local_1495:"Prior ten · targeted",core_1495:"Eight sites · 250 at 7150",small_1495:"Eight sites · 100 at 7150",north_1495:"Nine sites · 2091",core:"Eight · proportional",three_cap:"Three per area",overlap:"Combined · equal blocks"};
+const tabs={development:["28 mixed","All layouts faced the same 28 development cases. The final two allocations were refined using these results. The geographic, electrical and economic layouts use equal blocks and 1,508 MW of storage."],fresh:["14 fresh","Four allocations were frozen before the fresh check. Rival storage was capped at each site’s grid-dependent load."],equal:["7 at 100%","Every rival has exactly 1,500 MW of batteries against 1,500 MW of load. These seven new fields are a separate stress test."],pooled:["42 total","Development and fresh results combined for the four finalists. This includes the cases used in sizing, so use the fresh tab to assess generalization."],panel:["First 14","Early tests include the three-per-area rule and the equal-block combination. These scenarios are included in the 28 mixed cases."]};
+const el=k=>document.getElementById(k),nf=(x,n=0)=>x===''?'—':Number(x).toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n});
+const row=(a,cl='')=>'<tr class="'+cl+'"><td>'+a.join('</td><td>')+'</td></tr>';
+const tag=x=>x?'<span class="badge">'+x+'</span>':'—';
+let key='',active='';
+function screenTable(mode){
+ const rows=data.buses.filter(r=>mode==='all'||(mode==='primary'?+r.primary_hits===2:r[mode]));
+ if(mode!=='primary'&&mode!=='all')rows.sort((r,s)=>r[mode]-s[mode]);
+ el('bus').innerHTML=rows.map(r=>row(['<b>'+r.bus+'</b> · '+r.area,tag(r.electrical),tag(r.economic),tag(r.areas),nf(r.lmp150,2),nf(r.lmp250,2),nf(r.peak,1)])).join('');
+}
+function openTab(k){
+ key=k;el('tabs').innerHTML=Object.entries(tabs).map(([id,z])=>'<button aria-pressed="'+(k===id)+'" onclick="openTab(\''+id+'\')">'+z[0]+'</button>').join('');
+ el('expl').textContent=tabs[k][1];
+ show(data[k].summary.some(r=>r.layout===active)?active:data[k].summary[0].layout);
+}
+function show(id){
+ active=id;
+ const z=data[key], s=z.sites.filter(r=>r.layout===id).sort((a,b)=>b.load-a.load);
+ const r=z.summary.find(q=>q.layout===id);
+ const battery=n=>Math.round(z.sites.filter(v=>v.layout===n).reduce((sum,item)=>sum+ +item.power,0));
+ el('perf').innerHTML=z.summary.map(q=>row(['<button aria-pressed="'+(q.layout===id)+'" onclick="show(\''+q.layout+'\')">'+names[q.layout]+'</button>',nf(battery(q.layout)),q.first+'/'+q.n,q.severe,q.full+'/'+q.n,nf(q.mean_award,1),nf(q.min_award,1),nf(q.mean_score_m/1000,3)],q.layout===id?'active':'')).join('');
+ el('layout').textContent=names[id];el('kpi').textContent=r.all_start_tied_wins+' wins if all teams start tied · '+r.n+' cases';
+ const gr={};s.forEach(a=>gr[a.area]=(gr[a.area]||0)+ +a.load);
+ const colors=['#176760','#385287','#974922','#66437a','#28575e','#556924','#86527d','#834a48'];
+ el('area').innerHTML=Object.values(gr).map((v,j)=>'<div class="seg" style="width:'+v/15+'%;background:'+colors[j]+'">'+v+'</div>').join('');
+ el('labels').textContent=Object.entries(gr).map(([k,v])=>k+' '+v+' MW').join('  ·  ');
+ el('sites').innerHTML=s.map(a=>row(['<b>'+a.bus+'</b> · '+a.area,nf(a.load),nf(a.power,3),+a.cuts?'<span class="warn">'+a.cuts+'</span>':0,nf(a.lost_mw_sum/r.n,2),nf(a.full_effective_price,2)])).join('');
+ el('cases').innerHTML=z.cases.filter(a=>a.layout===id).map(a=>row([a.case.split('_').pop()+' · '+a.family.replace('_',' '),a.rank,nf(a.award,2),nf(a.bill/1e6,2),a.cuts||'—'])).join('');
+ const opts=z.summary.map(a=>a.layout).filter(a=>a!==id), ref=opts.includes('local_1495')?'local_1495':opts[0];
+ el('ref').innerHTML=opts.map(v=>'<option value="'+v+'">'+names[v]+'</option>').join('');
+ el('ref').value=ref;pair(ref);
+}
+function pair(ref){
+ const z=data[key].pairs.find(q=>[q.alternative,q.reference].includes(active)&&[q.alternative,q.reference].includes(ref));
+ const delta=z.mean_saving_m*(active===z.alternative?1:-1);
+ el('bill').textContent=+z.common_full?'In '+z.common_full+' common full awards, the selected layout’s ten-year bill averaged $'+nf(Math.abs(delta),2)+' million '+(delta>=0?'less':'more')+' than '+names[ref]+'.':'These layouts had no common full awards.';
+}
+screenTable('primary');active='__PICK__';openTab('fresh');
+</script></html>

@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team 07 · W3S2 cost comparison</title>
+<style>
+body{background:#f5f6f1;font:15px/1.5 system-ui,sans-serif;color:#1a3541;font-variant-numeric:tabular-nums;margin:0}main{max-width:1100px;padding:4vh 5vw;margin:auto}
+h1{font-size:clamp(24px,3vw,38px);letter-spacing:-.04em;margin:4px 0 10px;line-height:1.15}h2{font-size:19px;letter-spacing:-.02em;margin:24px 0 8px}
+.k{color:#126158;font-size:12px;letter-spacing:.12em;font-weight:bold}p{max-width:86ch;margin:10px 0}.muted,label{font-size:13px;color:#475e65}
+select{font:inherit;width:100%;background:white;padding:9px 4px;border-radius:5px;border:1px solid #b8c8c7;color:#183345}
+.flex{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}label,article{flex:1;min-width:200px}article,.sc{background:white;border-radius:9px;border:1px solid #d6deda}article{padding:14px 20px}
+.big{font-size:30px;letter-spacing:-.04em;font-weight:650}.bar{height:9px;background:#e2e9e9;margin:10px 0;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:#0d796d}
+.sc{overflow:auto;max-height:480px}table{width:100%;border-spacing:0;white-space:nowrap;font-size:14px;text-align:right}
+td,th{border-bottom:1px solid #e4e9ea;padding:9px 13px}th{background:#193e4a;color:white;position:sticky;top:0}th:first-child,td:first-child{text-align:left}
+.bad{color:#9d421a;background:#fff5eb}.save{color:#086953;font-weight:600}.note{padding:12px 16px;background:#e4efea;border-left:4px solid #0d796d}.note p{margin:3px 0}
+</style>
+<main><div class="k">TEAM 07 &nbsp; / &nbsp; WEEK 3 SUBMISSION 2</div>
+<h1>Full awards and electricity cost</h1>
+<p>Compare two 1,500 MW bids against the same nine rivals. The main and follow-up panels cap every rival battery at its site's net load. The follow-up tests sizing on the original buses and a move away from 7187 against fresh rivals. In the 49 cases, the proportional 1,508 MW and selective 1,489 MW bids on the original eight buses were added after the first six bids were compared. The stress panel increases one rival to 120%. All ranks assume a zero lead over the nearest rival.</p>
+<div class="flex">
+<label>Competition<select id="panel"><option value="main">49 capped cases</option><option value="refine">25 fresh cases · sizing</option><option value="stress">7 oversized stress cases</option></select></label>
+<label>Reference A<select id="a"></select></label>
+<label>Alternative B<select id="b"></select></label>
+<label>Rival mix<select id="mix"><option value="all">All families</option></select></label></div>
+<div class="flex" id="cards"></div><div class="note" id="detail" aria-live="polite"></div>
+<p class="muted">The bill comparison includes only cases where both bids received the full 1,500 MW. The decision score counts each outright first as +1 and each fourth or worse as −2. Stress cases are excluded from selection. The cases are synthetic and their frequencies depend on the chosen scenarios.</p>
+<h2>Awards by case</h2>
+<div class="sc"><table><thead><tr><th>Case</th><th>A · MW</th><th>B · MW</th><th>A · rank</th><th>B · rank</th><th>B grid saving ($M)</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Battery placement</h2><div class="sc"><table><thead><tr><th>Bus</th><th>A load MW</th><th>A storage MW</th><th>B load MW</th><th>B storage MW</th></tr></thead><tbody id="buses"></tbody></table></div>
+<p class="muted">Storage duration is four hours at rated battery power. Every bid uses zero private generation. The Week 2 portfolio is a hypothetical grouping of the published bus data. All dollars are ten-year present values.</p></main>
+<script>
+const data=/*DATA*/{};
+const names={lp_trim_1500:"Original 8 · 1,500 MW",plus1_1508:"Original 8 · add 1 MW each",prop_1508:"Original 8 · proportional 1,508 MW",select_1489:"Original 8 · 75% at 1041",shift_1515:"Move 7187 · 1,515 MW",lp_trim_1520:"Original 8 · 1,520 MW",w2_ten_1125:"Week 2 style · 1,125 MW",split_1500:"Split 10 · 1,500 MW",split_1508:"Split 10 · 1,508 MW",bypass_1515:"Avoid 7080 · 1,515 MW",flex_1489:"Mixed storage · 1,489 MW"};
+const el=id=>document.getElementById(id), fmt=(n,k=0)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:k,maximumFractionDigits:k});
+function refresh(){
+ const panel=el('panel').value;
+ const valid=Object.keys(Object.values(data.cases[panel])[0]).filter(k=>k!=='family');
+ for(const id of ['a','b']){
+   const select=el(id),chosen=select.value;
+   select.options.length=0;
+   for(const key of valid)select.add(new Option(names[key],key));
+   select.value=valid.includes(chosen)?chosen:id==='a'?'lp_trim_1520':panel==='refine'?'prop_1508':'split_1508';
+ }
+ if(el('a').value===el('b').value)el('b').value=valid.find(k=>k!==el('a').value);
+}
+for(const k of new Set(Object.values(data.cases.main).map(x=>x.family)))el('mix').add(new Option(k.replaceAll('_',' '),k));
+const sum=(xs,fn)=>xs.reduce((s,x)=>s+fn(x),0);
+const dollars=n=>(n<0?'−':'')+'$'+fmt(Math.abs(n)/1e6,2)+'M';
+function draw(){
+ const p=el('panel').value,mix=el('mix').value,a=el('a').value,b=el('b').value,stress=p==='stress';
+ el('mix').disabled=stress;
+ const rs=Object.entries(data.cases[p]).filter(([id,r])=>stress||mix==='all'||mix===r.family);
+ const n=rs.length,both=rs.filter(([id,r])=>r[a].full&&r[b].full);
+ el('cards').innerHTML=[a,b].map((id,i)=>{
+ const v=rs.map(([k,r])=>r[id]),near=sum(v,x=>x.award>=1499?1:0),f=sum(v,x=>x.full),w=sum(v,x=>x.win),s=sum(v,x=>x.fourth_plus);
+ return '<article><b>'+(i?'B':'A')+' · '+names[id]+'</b><br><span class="big">'+f+' / '+n+'</span> full awards<div class="bar"><i style="width:'+100*f/n+'%"></i></div>'+w+' outright firsts · '+s+' fourth or worse<br>'+near+' within 1 MW of target<br>Average award '+fmt(sum(v,x=>x.award)/n,2)+' MW<br>Lowest award '+fmt(Math.min(...v.map(x=>x.award)),2)+' MW'+(stress?'':'<br>Decision score '+(w-2*s)+' / '+n)+'</article>'}).join('');
+ const d=(key)=>sum(both,([id,r])=>r[a][key]-r[b][key])/both.length;
+ el('detail').innerHTML=both.length?'<b>'+both.length+' common full awards</b><p>Average grid bill for A is '+dollars(sum(both,([id,r])=>r[a].grid_bill)/both.length)+' and for B is '+dollars(sum(both,([id,r])=>r[b].grid_bill)/both.length)+'. Average saving with B on grid purchases is '+dollars(d('grid_bill'))+'. Battery capital saving is '+dollars(d('battery_cost'))+'. The combined saving is '+dollars(d('battery_cost')+d('grid_bill'))+'.</p><p>Negative savings mean B costs more.</p>':'No common full awards in this selection.';
+ el('rows').innerHTML=rs.map(([id,r])=>{
+ const x=r[a],y=r[b],s=x.grid_bill-y.grid_bill;
+ const mw=t=>'<td class="'+(t.full?'':'bad')+'">'+fmt(t.award,3)+'</td>';
+ return '<tr><td>'+id.replace(/^(holdout|stress)_/,'')+' · '+r.family.replaceAll('_',' ')+'</td>'+mw(x)+mw(y)+'<td>'+x.rank+'</td><td>'+y.rank+'</td><td class="'+(x.full&&y.full&&s>0?'save':'')+'">'+(x.full&&y.full?fmt(s/1e6,2):'—')+'</td></tr>'}).join('');
+ const buses=[...new Set([...data.bids[a],...data.bids[b]].map(x=>x[0]))].sort();
+ el('buses').innerHTML=buses.map(k=>'<tr><td>'+k+'</td>'+[a,b].map(id=>{const r=data.bids[id].find(x=>x[0]===k);return r?'<td>'+r[1]+'</td><td>'+fmt(r[3],3)+'</td>':'<td>—</td><td>—</td>'}).join('')+'</tr>').join('');
+}
+for(const id of ['a','b','mix'])el(id).onchange=draw;el('panel').onchange=()=>{refresh();draw()};refresh();draw();
+</script></html>

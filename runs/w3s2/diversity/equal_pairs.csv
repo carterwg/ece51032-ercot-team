@@ -1,0 +1,7 @@
+reference,alternative,common_full,alternative_bill_lower,mean_saving_m,score_gain_m,first_gained,first_lost
+local_1495,core_1495,3,2,1.97466,-8.35358,0,0
+local_1495,north_1495,2,1,0.57033,-44.55705,0,0
+local_1495,small_1495,1,0,-10.1355,-523.981,0,1
+core_1495,north_1495,2,1,-0.76021,-36.20346,0,0
+core_1495,small_1495,1,0,-13.39842,-515.62741,0,1
+north_1495,small_1495,0,0,,-479.42395,0,1

@@ -1,0 +1,3 @@
+layout,n,small_wins,large_wins,small_first,large_first,small_full,large_full,both_full,small_award,large_award,score_change_m,larger_won_more_load,larger_won_equal_full,equal_full_score_change_m
+five,47,4,43,4,36,4,19,4,857.6236054422818,1397.2754604091547,18217.1049497455,43,0,-6.97567950343895
+eight,47,6,41,3,38,0,7,0,1176.7351073773916,1474.338828558706,10059.404467479393,41,0,

@@ -1,0 +1,170 @@
+[
+  {
+    "rival": 1,
+    "bus": "7080",
+    "load": 500,
+    "previous_power": 505.0,
+    "new_power": 500
+  },
+  {
+    "rival": 1,
+    "bus": "2054",
+    "load": 500,
+    "previous_power": 505.0,
+    "new_power": 500
+  },
+  {
+    "rival": 1,
+    "bus": "3058",
+    "load": 500,
+    "previous_power": 505.0,
+    "new_power": 500
+  },
+  {
+    "rival": 7,
+    "bus": "7320",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "1087",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "7341",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "3050",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "7079",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "7209",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "1058",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "7204",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "1048",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 7,
+    "bus": "7076",
+    "load": 150,
+    "previous_power": 180.0,
+    "new_power": 150
+  },
+  {
+    "rival": 8,
+    "bus": "4146",
+    "load": 300,
+    "previous_power": 303.0,
+    "new_power": 300
+  },
+  {
+    "rival": 8,
+    "bus": "8057",
+    "load": 300,
+    "previous_power": 303.0,
+    "new_power": 300
+  },
+  {
+    "rival": 8,
+    "bus": "7320",
+    "load": 300,
+    "previous_power": 303.0,
+    "new_power": 300
+  },
+  {
+    "rival": 8,
+    "bus": "8082",
+    "load": 300,
+    "previous_power": 303.0,
+    "new_power": 300
+  },
+  {
+    "rival": 8,
+    "bus": "1079",
+    "load": 300,
+    "previous_power": 303.0,
+    "new_power": 300
+  },
+  {
+    "rival": 9,
+    "bus": "2101",
+    "load": 750,
+    "previous_power": 825.0,
+    "new_power": 750
+  },
+  {
+    "rival": 9,
+    "bus": "6161",
+    "load": 150,
+    "previous_power": 165.0,
+    "new_power": 150
+  },
+  {
+    "rival": 9,
+    "bus": "8060",
+    "load": 150,
+    "previous_power": 165.0,
+    "new_power": 150
+  },
+  {
+    "rival": 9,
+    "bus": "5015",
+    "load": 150,
+    "previous_power": 165.0,
+    "new_power": 150
+  },
+  {
+    "rival": 9,
+    "bus": "7076",
+    "load": 150,
+    "previous_power": 165.0,
+    "new_power": 150
+  },
+  {
+    "rival": 9,
+    "bus": "2054",
+    "load": 150,
+    "previous_power": 165.0,
+    "new_power": 150
+  }
+]

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W3S2 · Battery size and allocation</title>
+<style>
+body{background:#f3f6f5;color:#193641;font:15px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{margin:30px auto;padding:0 4%;max-width:1110px}
+h1,h2{line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(28px,4vw,41px);margin:6px 0}
+h2{font-size:21px;margin:24px 0 9px}
+p{max-width:95ch;margin:.65em 0}.muted,label{font-size:13px;color:#4d676d}
+label{flex:1;min-width:210px;font-weight:550}select{box-sizing:border-box;width:100%;display:block;font:inherit;color:#163f46;background:white;padding:11px;border-radius:5px;border:1px solid #bccaca}
+section{margin:16px 0;display:flex;gap:14px;flex-wrap:wrap}
+.box{overflow:auto;border:1px solid #d4dedf;background:white;border-radius:8px}
+table{font-size:14px;white-space:nowrap;border-collapse:collapse;width:100%;text-align:right}
+th,td{border-bottom:1px solid #dbe4e5;padding:8px 12px}th{background:#193a45;color:white}
+th:first-child,td:first-child{text-align:left}
+.a{background:#e8edf9}.b{background:#d9f4eb}.low{color:#a5441e}.yes{color:#096453}
+.note{padding:14px 18px;background:#e2ecea;border-left:4px solid #0e7663;margin:11px 0}
+#masthead{font-size:12px;letter-spacing:.1em;font-weight:700;color:#096453}
+.perc{min-width:82px;background:linear-gradient(to right,#99d5c4 0 var(--w),#e6f1ee var(--w) 100%);padding:1px 6px;text-align:center;border-radius:4px}
+</style>
+<main>
+<div id="masthead">TEAM 07 &nbsp; / &nbsp; WEEK 3 SUBMISSION 2</div>
+<h1>How much storage buys all 1,500 MW?</h1>
+<p>Same ten sites and connection sizes in every bid. Only our four-hour batteries change. Compare against nine synthetic rivals, with a zero starting lead over the nearest one.</p>
+<section><label>Rival batteries<select id="panel"><option value="exact">Exactly 100% · 14 cases</option><option value="grid">Exactly 100%, no generators · 7 cases</option><option value="mixed">Up to 100% · 49 cases</option></select></label>
+<label>Reference A<select id="a"></select></label><label>Alternative B<select id="b"></select></label></section>
+<p id="about" class="muted"></p>
+<div class="box"><table><thead><tr><th>Storage design</th><th>Full awards</th><th>Mean MW</th><th>Lowest MW</th><th>First</th><th>4th or worse</th><th>Mean score $B</th></tr></thead><tbody id="stats"></tbody></table></div>
+<p class="muted">A is blue, B is green. First means outright cumulative first. Designs marked * were added after the initial comparison. The 1,470 MW targeted bid was also checked in the 49 capped cases. Every frequency depends on the assumed scenarios.</p>
+<div class="note" id="pair" aria-live="polite"></div>
+<h2>How the batteries are distributed</h2>
+<div class="box"><table><thead><tr><th>Bus</th><th>Load MW</th><th>A battery MW</th><th>A ratio</th><th>B battery MW</th><th>B ratio</th></tr></thead><tbody id="sites"></tbody></table></div>
+<h2>Outcomes by rival group</h2>
+<div class="box"><table><thead><tr><th>Case</th><th>A award MW</th><th>B award MW</th><th>A rank</th><th>B rank</th><th>B grid saving $M</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="muted">Dollar figures are ten-year present values. A dash means one or both bids lost load. The grid comparison uses shared full awards only. Each 1 MW of storage saved at full service reduces battery capital cost by $1.4M.</p></main>
+<script>
+const study=/*DATA*/{};
+const titles={split_1508:'1,508 · proportional',split_1500:'1,500 · 100% everywhere',prop_1499:'1,499 · proportional',prop_1470:'1,470 · proportional',prop_1425:'1,425 · proportional',local_1495:'1,495 · 101% outside 1041',local_1499:'1,499 · 100.2% outside 1041 *',local_1470:'1,470 · 101% outside 1041 *',ceiling_1495:'1,495 · 100% outside 1041 *'};
+const context={exact:'All rivals request 1,500 MW of storage for 1,500 MW of new load. Generation stays as modeled. Each rival site has battery power equal to its gross load.',grid:'Every rival has 1,500 MW of batteries and zero new generation. This reuses the first seven layouts from the 14 cases.',mixed:'Each rival site keeps its modeled battery, capped at load minus private generation. This includes the original rival layouts from the 14 cases. The panels overlap and should be read separately.'};
+const el=id=>document.getElementById(id);
+const f=(v,n=2)=>Number(v).toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n});
+const money=v=>(v<0?'−':'')+'$'+f(Math.abs(v)/1e6)+'M';
+const avg=vs=>vs.reduce((a,b)=>a+b,0)/vs.length;
+function reset(){
+ const menu=study[el('panel').value].summary;
+ for(const id of ['a','b']){
+  const o=el(id),v=o.value;o.options.length=0;
+  for(const r of menu)o.add(new Option(titles[r.bid],r.bid));
+  o.value=menu.some(r=>r.bid===v)?v:(id==='a'?'split_1500':'local_1495');
+ }
+ draw();
+}
+function draw(){
+ const p=el('panel').value,a=el('a').value,b=el('b').value,d=study[p];
+ el('about').textContent=context[p];
+ el('stats').innerHTML=d.summary.map(r=>'<tr class="'+(r.bid===a?'a':r.bid===b?'b':'')+'"><td>'+titles[r.bid]+'</td><td><div class="perc" style="--w:'+100*r.full/r.n+'%">'+r.full+' / '+r.n+'</div></td><td>'+f(r.mean_MW)+'</td><td>'+f(r.minimum_MW)+'</td><td>'+r.wins+'</td><td>'+r.fourth_plus+'</td><td>'+f(r.mean_score/1e9,3)+'</td></tr>').join('');
+ const rows=Object.values(d.cases).map(v=>[v[a],v[b]]),both=rows.filter(([x,y])=>+x.full&&+y.full);
+ const diff=(rs,k)=>avg(rs.map(([x,y])=>x[k]-y[k]));
+ el('pair').innerHTML='<strong>Average change in award from A to B is '+f(-diff(rows,'award'))+' MW.</strong> '+(both.length?'Across '+both.length+' common full awards, the average saving with B is '+money(diff(both,'bill'))+' for electricity, '+money(diff(both,'capex'))+' for storage and '+money(diff(both,'bill')+diff(both,'capex'))+' combined.':'There are no common full awards.')+' Negative savings mean B costs more.';
+ el('sites').innerHTML=study.bids[a].map(([bus,c,g,pa],i)=>{const pb=study.bids[b][i][3];return '<tr><td>'+bus+'</td><td>'+c+'</td><td>'+f(pa,3)+'</td><td>'+f(pa/c*100)+'%</td><td>'+f(pb,3)+'</td><td>'+f(pb/c*100)+'%</td></tr>'}).join('');
+ const mw=x=>'<td class="'+(+x.full?'yes':'low')+'">'+f(x.award,3)+'</td>';
+ el('rows').innerHTML=rows.map(([x,y])=>'<tr><td>'+x.scenario.split('_').slice(1).join(' ')+' · '+x.family.replaceAll('_',' ')+'</td>'+mw(x)+mw(y)+'<td>'+x.rank+'</td><td>'+y.rank+'</td><td>'+(+x.full&&+y.full?f((x.bill-y.bill)/1e6):'—')+'</td></tr>').join('');
+}
+el('panel').onchange=reset;el('a').onchange=draw;el('b').onchange=draw;reset();
+</script></html>
