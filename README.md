@@ -16,22 +16,24 @@ for notebook dependencies, inputs, and exports.
 The [ten-team findings](findings/Ten_teams_500_MW_comparison.md) cover the current field of nine opponents.
 Executed reports are also available for the [bus 1001 baseline](notebooks/01_full_generation_baseline.ipynb)
 and [Carter's bus 6141 strategy](notebooks/02_carter_rank1_cg.ipynb).
-See the [strategy findings for team discussion](notes/Saket_Strategy_Discussion.md)
+See the [strategy findings for team discussion](notes/general/Saket_Strategy_Discussion.md)
 for the ten-team corridor, S1 equipment, and S2 carryover results.
 
-- `src/team_strategy/`: team interfaces, full-generation baseline, validation,
-  campaign normalization, and risk–return comparisons.
-- `configs/`, `tests/`, `docs/`, `notebooks/`: shared team development workflow.
-- `runs/`: generated candidate/report bundles (ignored by Git).
-- `submissions/`: deliberately selected submission bundles.
-- `analysis/`: team bus-screening and hosting-capacity results.
-- [`findings/`](findings/README.md): Markdown run records, with scores, grid/private
-  energy, generator runtime, binding lines, and independently checked hourly
-  counterfactuals. Experiment commands update these records automatically.
-- [`notes/`](notes/README.md): Carter's research notes and [Saket's initial 500 MW findings](notes/Saket_Initial_Findings.md).
-- `ercot-connection-game/`: complete course repository, imported as a Git subtree.
-  See its [README](ercot-connection-game/README.md) and
-  [tutorial](ercot-connection-game/docs/student_tutorial/tutorial.pdf).
+## Repository layout
+
+| Folder | What it holds |
+| --- | --- |
+| [`deliverables/`](deliverables/) | Final hand-ins: the [W3S2 deck, report and AI sessions summary](deliverables/w3s2_final/), PDF reports, and the site-ID reproduction bundle (folder and zip) |
+| [`submission_archive/`](submission_archive/README.md) | Every submitted bid by round, with results, rival notes and hashes |
+| [`submissions/`](submissions/README.md) | The exact CSVs submitted each week, with short notes |
+| [`notes/`](notes/README.md) | Research notes, split into `general/`, `week1/`, `week2/` and `week3/` |
+| `analysis/` | Analysis scripts and outputs: `week1/`, `week2/`, `week3/`, plus cross-round studies (`strategy/`, `clustering/`, `garcia_validation/`, audits). `run_database.csv` and `experiment_log.csv` are written by the experiment runner |
+| [`findings/`](findings/README.md) | Markdown run records with scores, energy, binding lines and counterfactuals, updated by experiment commands |
+| `runs/` | Generated campaign outputs (W3S1 brute force, MIQP, head-to-head, W3S2) |
+| `src/team_strategy/`, `src/experiment_runner.py` | Team strategy package and experiment runner |
+| `configs/`, `tests/`, `notebooks/` | Round configs, scenarios and scoring rules; tests; plot notebooks |
+| `docs/` | Team workflow guides, and the course tutorial in `docs/course/` |
+| `ercot-connection-game/` | The course repository, imported as a Git subtree. See its [README](ercot-connection-game/README.md) |
 
 ## Current Submission 2 rules
 

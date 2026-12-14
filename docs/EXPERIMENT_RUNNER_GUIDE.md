@@ -474,9 +474,9 @@ ercot-game-hosting-capacity `
 Repeat `--bus-id` for additional buses or omit it to request the full network.
 The full matrix is a substantially larger optimization run; do not use it as a
 shortcut for a few plan previews. Existing results and methodology are in
-[`analysis/carter_week1_material/hosting_capacity_all_buses.csv`](../analysis/carter_week1_material/hosting_capacity_all_buses.csv),
-[`analysis/carter_week1_material/bus_screening_metrics.csv`](../analysis/carter_week1_material/bus_screening_metrics.csv),
-and [`analysis/headroom_interaction_report.md`](../analysis/headroom_interaction_report.md).
+[`analysis/week1/carter_week1_material/hosting_capacity_all_buses.csv`](../analysis/week1/carter_week1_material/hosting_capacity_all_buses.csv),
+[`analysis/week1/carter_week1_material/bus_screening_metrics.csv`](../analysis/week1/carter_week1_material/bus_screening_metrics.csv),
+and [`analysis/week1/headroom_interaction_report.md`](../analysis/week1/headroom_interaction_report.md).
 The experiment runner does not import these HC outputs into its database.
 
 ### Site-size sweeps
@@ -490,9 +490,9 @@ experiment runner, then compare valid rows by `plan_name`, `score_usd`,
 Keep all candidate totals within the active capacity cap. Invalid oversized
 candidates will be recorded but will have no preview score. The existing
 site-size study and its assumptions/results are in
-[`notes/carter_week1_notes/site_size_and_competition_study.md`](../notes/carter_week1_notes/site_size_and_competition_study.md)
+[`notes/week1/carter_week1_notes/site_size_and_competition_study.md`](../notes/week1/carter_week1_notes/site_size_and_competition_study.md)
 and
-[`analysis/carter_week1_material/site_size_sweep/`](../analysis/carter_week1_material/site_size_sweep/).
+[`analysis/week1/carter_week1_material/site_size_sweep/`](../analysis/week1/carter_week1_material/site_size_sweep).
 
 ### Competition sweeps
 
@@ -523,7 +523,7 @@ in separate directories. To make a comparison fair, vary one factor at a time
 and keep opponent plans, scoring rules, week, and base load fixed. The previous
 competition and crowding assumptions/results are documented in the site-size
 study and
-[`notes/carter_week1_notes/crowding_study.md`](../notes/carter_week1_notes/crowding_study.md).
+[`notes/week1/carter_week1_notes/crowding_study.md`](../notes/week1/carter_week1_notes/crowding_study.md).
 These joint results are not automatically appended to the runner's database.
 
 ### Generator studies

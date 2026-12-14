@@ -67,4 +67,4 @@ See [score_waterfall_data.csv](score_waterfall_data.csv) and [score_waterfalls.s
 
 ## Sources
 
-Primary source inventory, Git revisions, source hashes, evidence labels, and known worktree caveats are in [provenance.json](provenance.json). Key narratives include `CLOUD_HANDOFF.md`, `notes/saket_findings_after_w1s1_results.md`, `notes/Saket Week 2 S1 Findings 1.5 gw.md`, `notes/Saket_Week_2_Submission_2_Findings.md`, and the instructor's recovered hosting-capacity methodology note. No source submissions, configs, or prior outputs were modified.
+Primary source inventory, Git revisions, source hashes, evidence labels, and known worktree caveats are in [provenance.json](provenance.json). Key narratives include `CLOUD_HANDOFF.md`, `notes/week1/saket_findings_after_w1s1_results.md`, `notes/week2/Saket_Week_2_S1_Findings_1.5GW.md`, `notes/week2/Saket_Week_2_Submission_2_Findings.md`, and the instructor's recovered hosting-capacity methodology note. No source submissions, configs, or prior outputs were modified.

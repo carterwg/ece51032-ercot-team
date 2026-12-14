@@ -20,8 +20,8 @@ These studies follow the decisions that led to the submitted file. Earlier recom
 
 ### Network and prices
 
-- [Planning goals](../../notes/W3S2_strategy_plan.md), [hourly generation headroom](../../runs/w3s2-headroom/hourly_generation_headroom.csv) and [2,000-bus siting screen](../../runs/w3s2-siting/report.md)
-- [Carryover bus totals](../../analysis/week3/w3s2_carryover/official_bus_totals.csv), [inferred team assignments](../../analysis/week3/w3s2_carryover/inputs/) and [early dispatch checks](../../notes/W3S2_method.md)
+- [Planning goals](../../notes/week3/W3S2_strategy_plan.md), [hourly generation headroom](../../runs/w3s2-headroom/hourly_generation_headroom.csv) and [2,000-bus siting screen](../../runs/w3s2-siting/report.md)
+- [Carryover bus totals](../../analysis/week3/w3s2_carryover/official_bus_totals.csv), [inferred team assignments](../../analysis/week3/w3s2_carryover/inputs/) and [early dispatch checks](../../notes/week3/W3S2_method.md)
 - [Geographic, electrical and economic diversification](../../runs/w3s2/diversity/README.md), [electrical detail](../../runs/w3s2/diversity/electrical/README.md) and [economic detail](../../runs/w3s2/diversity/economic/README.md)
 - [LMP comparison](../../runs/w3s2/diversity/lmp/compare.html), [low-price site substitutions](../../runs/w3s2/low_price_swap/README.md) and [correlated corridors](../../runs/w3s2/low_price_swap/corridors/README.md)
 - [West corridor around 3038](../../runs/w3s2/west_corridor/README.md), [competition near 1041](../../runs/w3s2/farwest/README.md) and [shifts from 2113](../../runs/w3s2/shift2113/README.md)
@@ -29,8 +29,8 @@ These studies follow the decisions that led to the submitted file. Earlier recom
 
 ### Battery sizing and allocation
 
-- [Initial 1,520 MW study](../../notes/W3S2_results.md) and [interactive comparison](../../notes/W3S2_comparison.html)
-- [Capped rivals](../../notes/W3S2_capped_rivals.md), [one additional MW per site](../../runs/w3s2/plus1/comparison.md) and [smaller batteries](../../notes/W3S2_battery_threshold.md)
+- [Initial 1,520 MW study](../../notes/week3/W3S2_results.md) and [interactive comparison](../../notes/week3/W3S2_comparison.html)
+- [Capped rivals](../../notes/week3/W3S2_capped_rivals.md), [one additional MW per site](../../runs/w3s2/plus1/comparison.md) and [smaller batteries](../../notes/week3/W3S2_battery_threshold.md)
 - [Moving storage between regions](../../runs/w3s2/placement/README.md), [1,495 MW redistribution](../../runs/w3s2/rebalance/README.md) and [nine-site sizing](../../runs/w3s2/trim/README.md)
 - [1,500 versus 1,505 MW](../../runs/w3s2/battery_1500_1505/README.md) and [selective 75% coverage](../../runs/w3s2/select75/README.md)
 

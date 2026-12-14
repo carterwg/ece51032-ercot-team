@@ -21,7 +21,7 @@ Week 1 is practice and excluded from the final game score. The four scored round
 
 The [revised instructor CSV](analysis/week2/public_results/new_installations_by_bus_w2s1.csv) totals **12,750 MW** of carried grid load before battery dispatch, from **15,000 MW** of load and **2,250 MW** of local generation. Use its `grid_load_mw` column with the [revised-rule campaign runner](analysis/week2/w2s2_revised_battery_campaign.py). The older public CSV copy, carried grid, and Week 2 Submission 2 results remain useful for historical comparisons. Count the local-generation offset once, then dispatch the retained and new batteries together. Submit only new sites with unused IDs.
 
-The selected Week 2 Submission 2 bid is one 1,500 MW site at bus `6161` with a 1,500 MW / 6,000 MWh battery and zero local generation. The exact CSV passed the course checker and the unused-site-ID check. The analysis records 186 full awards in the original 186 cases and 338 in all 348, including added rival stress tests. [Final CSV](submissions/week2/team07_week2_sub2.csv) · [6161 vs. 6197 comparison](notes/Saket_Week_2_Submission_2_Findings.md#matched-comparison-of-buses-6161-and-6197)
+The selected Week 2 Submission 2 bid is one 1,500 MW site at bus `6161` with a 1,500 MW / 6,000 MWh battery and zero local generation. The exact CSV passed the course checker and the unused-site-ID check. The analysis records 186 full awards in the original 186 cases and 338 in all 348, including added rival stress tests. [Final CSV](submissions/week2/team07_week2_sub2.csv) · [6161 vs. 6197 comparison](notes/week2/Saket_Week_2_Submission_2_Findings.md#matched-comparison-of-buses-6161-and-6197)
 
 ### Historical Week 1 results
 
@@ -49,16 +49,16 @@ The editable [ten-team S1 runner](analysis/w1s1_public_reconstruction/run_my_ten
 
 Before the rule update, one conditional W1S2 simulation carried the **reconstructed** S1 hourly net withdrawals into the base and let rivals repeat their S1 methods. In that field, only about **99 MW** of new class load was admitted. Repeating our G97/P99 S1 plan received zero. A new single C500/G500/no-storage site at `6141` received **500 MW** and scored **$17.259B**. See the [repeat field](analysis/w1s1_public_reconstruction/results/s2_repeat.json) and [G500 candidate](analysis/w1s1_public_reconstruction/results/s2_g500_6141.json). The [five-site study](analysis/w1s1_public_reconstruction/results/s2_five_site_location_report.md) documented the site-ID bug before the fix.
 
-The W1S1 map exposes average bus LMPs, but Weeks 1–2 do not bill energy. The [post-result note](notes/saket_findings_after_w1s1_results.md) contains a labeled Week-3-style hourly-LMP counterfactual; do not apply a simple map-average LMP as an actual Week 1 charge.
+The W1S1 map exposes average bus LMPs, but Weeks 1–2 do not bill energy. The [post-result note](notes/week1/saket_findings_after_w1s1_results.md) contains a labeled Week-3-style hourly-LMP counterfactual; do not apply a simple map-average LMP as an actual Week 1 charge.
 
 ## Repository map
 
 | Path | Purpose |
 | --- | --- |
 | [`analysis/w1s1_public_reconstruction/`](analysis/w1s1_public_reconstruction/) | Committed public files, reconstruction scripts, counterfactual runners, compact result JSON/CSV. |
-| [`analysis/carter_week1_material/bus_screening_metrics.csv`](analysis/carter_week1_material/bus_screening_metrics.csv) | Earlier bus screening; a standalone screen, not a guarantee of multi-team admission or score. |
-| [`analysis/carter_week1_material/hosting_capacity_all_buses.csv`](analysis/carter_week1_material/hosting_capacity_all_buses.csv) | Standalone hosting-capacity estimates on the earlier base. |
-| [`notes/saket_findings_after_w1s1_results.md`](notes/saket_findings_after_w1s1_results.md) | Detailed interpretation, numeric results, caveats, and reproduction commands. |
+| [`analysis/week1/carter_week1_material/bus_screening_metrics.csv`](analysis/week1/carter_week1_material/bus_screening_metrics.csv) | Earlier bus screening; a standalone screen, not a guarantee of multi-team admission or score. |
+| [`analysis/week1/carter_week1_material/hosting_capacity_all_buses.csv`](analysis/week1/carter_week1_material/hosting_capacity_all_buses.csv) | Standalone hosting-capacity estimates on the earlier base. |
+| [`notes/week1/saket_findings_after_w1s1_results.md`](notes/week1/saket_findings_after_w1s1_results.md) | Detailed interpretation, numeric results, caveats, and reproduction commands. |
 | [`configs/rounds/week2_release_1500mw.json`](configs/rounds/week2_release_1500mw.json) | Week 2 and 3 cap, grid revision, and scoring inputs. The carryover description predates the latest instructor update. |
 | [`configs/rounds/finalized_release_500mw.json`](configs/rounds/finalized_release_500mw.json) | Historical Week 1 team release and 500 MW cap. |
 | [`configs/scoring/dispatch_scoring_rules_500mw.json`](configs/scoring/dispatch_scoring_rules_500mw.json) | Matching score settings. |
@@ -84,7 +84,7 @@ To rerun the editable ten-team S1 scenario, edit only `OUR_SUBMISSION_CSV` in [t
 .venv/bin/python analysis/w1s1_public_reconstruction/run_my_ten_team_s1.py
 ```
 
-The [post-result note](notes/saket_findings_after_w1s1_results.md#scope-and-reproduction) has the baseline and W1S2 commands. They regenerate data under ignored `runs/`, which can be compute-intensive. Prefer the committed compact result files for initial reading. The course engine evaluates 120 representative hourly periods (five weighted days), not a single-hour proxy.
+The [post-result note](notes/week1/saket_findings_after_w1s1_results.md#scope-and-reproduction) has the baseline and W1S2 commands. They regenerate data under ignored `runs/`, which can be compute-intensive. Prefer the committed compact result files for initial reading. The course engine evaluates 120 representative hourly periods (five weighted days), not a single-hour proxy.
 
 For an actual submission, use the exact seven-column header:
 

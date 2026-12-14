@@ -16,4 +16,4 @@ of the official load at every bus. [Official bus results](new_installations_by_b
 
 The two scored rounds total **$107.480B**, tied for first with two other
 teams. Week 2 class totals ranged from $62.073B to $107.480B, with a
-$99.274B median. [Comparison with the pre-submission tests](../../notes/post_week_two_submission_two_analysis.md)
+$99.274B median. [Comparison with the pre-submission tests](../../notes/week2/post_week_two_submission_two_analysis.md)

@@ -52,4 +52,4 @@ The original nine-rival assignment used only load and generation from
 the SVG. Some of its battery assignments conflict with the official
 storage totals, so it remains useful as a historical hypothesis.
 [Official bus results](new_installations_by_bus_w2s2.csv) ·
-[Earlier nine-rival hypothesis](../../notes/Saket_Week_2_Submission_2_Findings.md#official-w2s2-results-and-nine-rival-reconstruction)
+[Earlier nine-rival hypothesis](../../notes/week2/Saket_Week_2_Submission_2_Findings.md#official-w2s2-results-and-nine-rival-reconstruction)

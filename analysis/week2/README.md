@@ -2,7 +2,7 @@
 
 [Week 2 Submission 2 scenarios and results](results/submission2/README.md)
 
-[Saket's findings](../../notes/Saket%20Week%202%20S1%20Findings%201.5%20gw.md)
+[Saket's findings](../../notes/week2/Saket_Week_2_S1_Findings_1.5GW.md)
 summarize these conditional simulations. The saved tables cover the bus screen,
 grid-only site splitting, mixed-rival line siting, the 198 MW threshold at
 `b02389`, and the bus 5033 equipment studies. The matched inputs are described

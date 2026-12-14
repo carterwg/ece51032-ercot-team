@@ -52,7 +52,7 @@ Relevant paths:
 - Course evaluator: `ercot-connection-game/src/ercot_game/`
 - Representative input: `ercot-connection-game/data/processed/activsg2000_representative_v1/`
 - Team strategy framework: `src/team_strategy/`
-- Prior competitive studies: `analysis/week1_competition_sweep_report.md`, `analysis/week1_followup_sweep_report.md`, `findings/Ten_teams_500_MW_comparison.md`, and the battery findings in `findings/`
+- Prior competitive studies: `analysis/week1/week1_competition_sweep_report.md`, `analysis/week1/week1_followup_sweep_report.md`, `findings/Ten_teams_500_MW_comparison.md`, and the battery findings in `findings/`
 - Archived real Team 7 W1S1 submission: `submissions/week1/team07_week1_sub1.csv`
 - Current Week 2 submission folder: `submissions/week2/` contains only a placeholder note, no selected CSV.
 
@@ -89,7 +89,7 @@ python -m ercot_game.batch_cli run --submissions-dir <one-folder-per-team> --art
 - Team 7's instructor-reported result was rank 3 of 9, about $17.930B, with all 500 MW allocated.
 - The public bus-level installation file has aggregate post-allocation capacities and no ownership, site IDs, or hourly generation/storage dispatch.
 
-The most repeatable patterns in the aggregate—99 buses with 4.548 MW load/no assets, 23 with 19.998 MW and 1 MW generator, and large shared totals at 5131/6197—can inform scenarios, but cannot identify which team chose which bus. An older aggregate audit in `analysis/aggregate_week1_s1_hosting/` predates clarification of column meanings; use the later professor-confirmed interpretation recorded in `notes/saket_findings_after_w1s1_results.md` and `CLOUD_HANDOFF.md`. Even with that clarification, post-allocation capacities do not reveal hourly withdrawal.
+The most repeatable patterns in the aggregate—99 buses with 4.548 MW load/no assets, 23 with 19.998 MW and 1 MW generator, and large shared totals at 5131/6197—can inform scenarios, but cannot identify which team chose which bus. An older aggregate audit in `analysis/week1/aggregate_week1_s1_hosting/` predates clarification of column meanings; use the later professor-confirmed interpretation recorded in `notes/week1/saket_findings_after_w1s1_results.md` and `CLOUD_HANDOFF.md`. Even with that clarification, post-allocation capacities do not reveal hourly withdrawal.
 
 ### Inferred and synthetic opponent evidence
 

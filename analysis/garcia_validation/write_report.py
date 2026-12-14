@@ -147,7 +147,7 @@ def main():
       '`08b997d522143bb537ca6bb4014311e8689d5212` under `analysis/garcia_validation/sources/`. '
       'Earlier eleven-team explorations remain separate under `analysis/garcia_validation/exploratory_eleven_team/` '
       'and do not contribute to these findings. These commands evaluate locally and do not upload a course submission.\n')
-    (ROOT/'notes/Garcia_Official_Validation_11-21-2026.md').write_text('\n'.join(parts))
+    (ROOT/'notes/week1/Garcia_Official_Validation_11-21-2026.md').write_text('\n'.join(parts))
 
 
 if __name__=='__main__':main()

@@ -9,7 +9,7 @@ zero to the game score. Scoring starts with Week 2.
 | [Week 1 Submission 2](week_1_submission_2/) | Practice | 500/500 MW, $17.023B, tied for first with seven rivals |
 | [Week 2 Submission 1](week_2_submission_1/) | Scored | 1,500/1,500 MW, $54.790B |
 | [Week 2 Submission 2](week_2_submission_2/) | Scored | 1,500/1,500 MW, $52.690B, tied for second with two rivals |
-| [Week 3 Submission 1](../submissions/week3/team07_week3_sub1.csv) | Scored | [Submitted layout and analysis](../notes/W3S1_final_submission_report.md) |
+| [Week 3 Submission 1](../submissions/week3/team07_week3_sub1.csv) | Scored | [Submitted layout and analysis](../notes/week3/W3S1_final_submission_report.md) |
 | [Week 3 Submission 2](week_3_submission_2/) | Scored | Submitted 1,500 MW at ten sites with 1,505 MW of storage. Official results pending at closeout. |
 
 **Game score after Week 2 was $107.480B**, tied for first with two other

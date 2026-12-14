@@ -45,7 +45,7 @@ def render():
     names = list(json.loads((OUT / "holdout/bids.json").read_text()))
     assert names == ["lp_trim_1520", "lp_trim_1660", "split_1655"]
     assert names == list(json.loads((OUT / "stress/bids.json").read_text()))
-    (OUT.parents[1] / "notes" / "W3S2_comparison.html").write_text(
+    (OUT.parents[1] / "notes" / "week3" / "W3S2_comparison.html").write_text(
         template.replace("/*CASES*/{}", json.dumps(data, separators=(",", ":"), allow_nan=False))
     )
 

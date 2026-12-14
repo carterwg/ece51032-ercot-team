@@ -10,3 +10,4 @@ runs/*
 /findings/*
 /analysis/strategy/battery-s1-500mw/summary.json
 /analysis/strategy/ten-teams-500mw/cells.json
+.ruff_cache/

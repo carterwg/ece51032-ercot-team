@@ -114,5 +114,5 @@ Cross-check single-site screening against full 120-period official batch, includ
 - Uploaded team ZIP snapshot dated November 19, 2026 (`ece51032-ercot-team-main.zip`).
 - Scenario: `ercot-connection-game/data/processed/activsg2000_representative_v1/`.
 - Rules: `configs/scoring/dispatch_scoring_rules_500mw.json`.
-- Screening HC input: `analysis/carter_week1_material/hosting_capacity_all_buses.csv`.
+- Screening HC input: `analysis/week1/carter_week1_material/hosting_capacity_all_buses.csv`.
 - The instructor evaluator was **not** run here: the `highspy` Python dependency is missing from this environment. It is an explicit blocker rather than a validated competition result.

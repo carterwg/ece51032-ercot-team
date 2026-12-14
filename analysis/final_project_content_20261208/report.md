@@ -79,7 +79,7 @@ Week 3 has no verified plan or results in the reviewed materials and is intentio
 
 ## Sources and reproducibility
 
-- Team repository state and strategy caveats: [CLOUD_HANDOFF.md](../../CLOUD_HANDOFF.md), [post-W1S1 findings](../../notes/saket_findings_after_w1s1_results.md), and [official evaluation notes](../../notes/OFFICIAL_EVALUATION.md).
-- W1 evidence: [actual W1S1 CSV](../../submissions/week1/team07_week1_sub1.csv), [competition sweep report](../week1_competition_sweep_report.md), and [follow-up sweep report](../week1_followup_sweep_report.md).
-- W2S1/W2S2 methods and outputs: [Week 2 findings](<../../notes/Saket Week 2 S1 Findings 1.5 gw.md>), [W2S2 scenario report](../week2/results/submission2/README.md), and [final S2 findings](../../notes/Saket_Week_2_Submission_2_Findings.md).
+- Team repository state and strategy caveats: [CLOUD_HANDOFF.md](../../CLOUD_HANDOFF.md), [post-W1S1 findings](../../notes/week1/saket_findings_after_w1s1_results.md), and [official evaluation notes](../../notes/general/OFFICIAL_EVALUATION.md).
+- W1 evidence: [actual W1S1 CSV](../../submissions/week1/team07_week1_sub1.csv), [competition sweep report](../week1/week1_competition_sweep_report.md), and [follow-up sweep report](../week1/week1_followup_sweep_report.md).
+- W2S1/W2S2 methods and outputs: [Week 2 findings](../../notes/week2/Saket_Week_2_S1_Findings_1.5GW.md), [W2S2 scenario report](../week2/results/submission2/README.md), and [final S2 findings](../../notes/week2/Saket_Week_2_Submission_2_Findings.md).
 - The figures are generated from saved sources by [build_presentation_figures.py](./build_presentation_figures.py); input hashes and computed summaries are recorded in [figure_manifest.json](./figure_manifest.json). Reproduce from the team repository root with `python .\analysis\final_project_content_20261208\build_presentation_figures.py`. No new simulation was run.

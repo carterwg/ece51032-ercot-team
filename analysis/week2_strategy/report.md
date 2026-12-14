@@ -29,7 +29,7 @@
 
 This report analyzes exactly the **150 completed Week 2 Submission 1 scenarios** in the prepared catalog. Each scenario is one nine-team competition case. The catalog's rival plans are **hypothetical inputs**, not observed submissions; no private rival plans are inferred or claimed. The catalog is designed and conditional, not a random sample of actual future competitors.
 
-No Submission 2 input or output was inspected. No base-load builder, new evaluator run, or simulation was used. The team repository's [CLOUD_HANDOFF.md](../../../ece51032-ercot-team/CLOUD_HANDOFF.md) was read as requested; it belongs to a separate project and describes a 500 MW configuration. That limit and its configuration were not used here. The verified 1,500 MW project snapshots below govern this analysis.
+No Submission 2 input or output was inspected. No base-load builder, new evaluator run, or simulation was used. The team repository's [CLOUD_HANDOFF.md](../../CLOUD_HANDOFF.md) was read as requested; it belongs to a separate project and describes a 500 MW configuration. That limit and its configuration were not used here. The verified 1,500 MW project snapshots below govern this analysis.
 
 ### Verified source and run
 

@@ -50,7 +50,7 @@ The Week 2 1,500 MW prescreen fixed a 300 MW request to make the location search
 
 **What it did not establish.** A single-bus hosting estimate does not equal a feasible portfolio, a guaranteed allocation, or a team-specific award. Public W1/W2 bus summaries do not disclose the private team/site bids or hourly withdrawals.
 
-Sources: [Part 1 directional tests](../../findings/Part1_directional_tests.md), [Part 1 grouping and interactions](../../findings/Part1_groups_and_interactions.md), and [Week 2 S1 findings](../../notes/Saket%20Week%202%20S1%20Findings%201.5%20gw.md).
+Sources: [Part 1 directional tests](../../findings/Part1_directional_tests.md), [Part 1 grouping and interactions](../../findings/Part1_groups_and_interactions.md), and [Week 2 S1 findings](../../notes/week2/Saket_Week_2_S1_Findings_1.5GW.md).
 
 ### 2. Week 1 Submission 1: candidate screen and competitive resource tests
 
@@ -69,7 +69,7 @@ Sources: [Part 1 directional tests](../../findings/Part1_directional_tests.md), 
 
 These are controlled repetitions against identical plans, not a realistic distribution of rival strategies. Their strongest transferable lesson was that resource value depends on whether it changes the binding allocation, and that oversizing adds cost when it does not.
 
-Sources: [initial full-evaluator sweep](../../analysis/week1_competition_sweep_report.md) and [follow-up sweep](../../analysis/week1_followup_sweep_report.md).
+Sources: [initial full-evaluator sweep](../week1/week1_competition_sweep_report.md) and [follow-up sweep](../week1/week1_followup_sweep_report.md).
 
 ### 3. Week 1 S1 sizing and the submitted 6141 build
 
@@ -79,11 +79,11 @@ Sources: [initial full-evaluator sweep](../../analysis/week1_competition_sweep_r
 
 **Result and choice.** The selected 97 MW generator + 99 MW / 396 MWh battery cost $332.6M. It received exactly 500 MW in 32/36 fields and at least 499.9 MW in all 36; its minimum was 499.901525 MW. The cheaper 96 MW + 100 MW / 400 MWh build cost $332.0M but reached only 499.894922 MW in the tightest tested field, just below the adopted threshold. This was a hard near-full admission criterion over the tested fields, not a search for highest expected score.
 
-The tracked [W1S1 CSV](../../submissions/week1/team07_week1_sub1.csv) confirms the 500 MW site at 6141 with 97 MW generation and 99 MW / 396 MWh storage. Instructor feedback, summarized in [the retrospective findings](../../notes/saket_findings_after_w1s1_results.md), reports full 500 MW allocation, rank 3 of 9, and approximately $17.930B. That outcome validates the allocation target in the observed round but not the premise that the selected build was score-optimal.
+The tracked [W1S1 CSV](../../submissions/week1/team07_week1_sub1.csv) confirms the 500 MW site at 6141 with 97 MW generation and 99 MW / 396 MWh storage. Instructor feedback, summarized in [the retrospective findings](../../notes/week1/saket_findings_after_w1s1_results.md), reports full 500 MW allocation, rank 3 of 9, and approximately $17.930B. That outcome validates the allocation target in the observed round but not the premise that the selected build was score-optimal.
 
 The retrospective report reconstructs rival plans from public bus totals and published scores, then tests counterfactuals. It finds that a 1 MW generator at 6141 would have scored about $18.252B and ranked first in one calibrated reconstruction, despite missing the 499.9 MW cutoff by 0.158 MW. That is a conditional sensitivity result, not an actual alternative submission or a proven historical rival roster. The analysis shows that the original robust threshold traded score against a small amount of admission risk.
 
-Sources: [1 MW local search](../../findings/Battery_S1_1MW_local_search.md), [targeted sizing](../../findings/Battery_S1_targeted_optimization.md), and [post-result reconstruction](../../notes/saket_findings_after_w1s1_results.md).
+Sources: [1 MW local search](../../findings/Battery_S1_1MW_local_search.md), [targeted sizing](../../findings/Battery_S1_targeted_optimization.md), and [post-result reconstruction](../../notes/week1/saket_findings_after_w1s1_results.md).
 
 ### 4. Week 1 Submission 2 and 500 MW multi-round strategy experiments
 
@@ -106,7 +106,7 @@ A second ignored archive, `runs/week2_strategy/`, has four one-row leaderboards 
 
 **500 MW multi-round campaigns.** A separate, older 500 MW strategy study compared 24 policy/layout summaries over 96 matched fields and 384 accepted scored rounds (four rounds per campaign); an additional matched comparison covered six S1 builds over 216 campaigns/864 scored rounds. The hosting-ranked layouts began at 1079 (then 1079/2054 and a five-bus set); the signed-PTDF layouts began at 6141 and diversified through 5395, 6342, 5451, and 6004. Grid-only, generation, storage, and equipment policies were compared over four repeated rival fields. The 97/99 hybrid was the least-cost build in its 36-field near-full category, while a 225 MW generator at 2054 led the separate campaign comparison’s mean and worst-case scores. These were scenario studies under hypothetical opponents, not the observed class result. The 500 MW campaign results are not valid evidence for interpreting actual Week 2 after the capacity limit changed to 1,500 MW; their multi-round totals are not single-submission scores.
 
-Sources: [500 MW campaign comparison](../../findings/Ten_teams_500_MW_comparison.md), [evaluator controls](../../findings/Ten_teams_evaluator_controls.md), [matched S1 comparison](../../findings/Battery_S1_peer_campaign_comparison.md), and [post-W1 reconstruction](../../notes/saket_findings_after_w1s1_results.md).
+Sources: [500 MW campaign comparison](../../findings/Ten_teams_500_MW_comparison.md), [evaluator controls](../../findings/Ten_teams_evaluator_controls.md), [matched S1 comparison](../../findings/Battery_S1_peer_campaign_comparison.md), and [post-W1 reconstruction](../../notes/week1/saket_findings_after_w1s1_results.md).
 
 ### 5. Week 2 S1: move from equipment to portfolio location
 
@@ -123,7 +123,7 @@ Sources: [500 MW campaign comparison](../../findings/Ten_teams_500_MW_comparison
 
 **Observed class outcome.** The exact user-provided file `Downloads/team07_week2_sub1.csv` confirms the plan. The user reported approximately $54.790B and tied rank 1 of 10. No official Team 7 score/rank file was located, so the score/rank remains user-reported rather than independently verified here.
 
-Sources: [Week 2 experiment index](../week2/README.md), [Week 2 S1 findings](../../notes/Saket%20Week%202%20S1%20Findings%201.5%20gw.md), [frozen candidate](../week2/results/five_bus_search/final-5358/verified_2011_5015_5179_5358_8155.csv), and [verification record](../week2/results/five_bus_search/final-5358/verified_bid.json).
+Sources: [Week 2 experiment index](../week2/README.md), [Week 2 S1 findings](../../notes/week2/Saket_Week_2_S1_Findings_1.5GW.md), [frozen candidate](../week2/results/five_bus_search/final-5358/verified_2011_5015_5179_5358_8155.csv), and [verification record](../week2/results/five_bus_search/final-5358/verified_bid.json).
 
 ### 6. Week 2 S2: multi-site storage alternatives and the 6161 candidate
 
@@ -144,7 +144,7 @@ This is the strongest saved evidence for selecting 6161 over the saved split-sit
 
 The candidate file [`1x1500_bus_6161.csv`](../week2/results/submission2/candidates/1x1500_bus_6161.csv) contains a 1,500 MW site with 1,500 MW battery power and 6,000 MWh energy. It matches the plan the user described, but it is a candidate, not proof of the uploaded CSV. The official S2 upload and Team 7’s private score/rank were not found.
 
-Sources: [S2 study index and scenario details](../week2/results/submission2/README.md), [candidate progression and stress results](../../notes/Saket_Week_2_Submission_2_Findings.md), and [186-case comparison](../week2/results/submission2/single_site_186/comparison_summary.json).
+Sources: [S2 study index and scenario details](../week2/results/submission2/README.md), [candidate progression and stress results](../../notes/week2/Saket_Week_2_Submission_2_Findings.md), and [186-case comparison](../week2/results/submission2/single_site_186/comparison_summary.json).
 
 ### 7. Separate 1,500 MW workspace: catalog S1 and synthetic S2 analyses
 

@@ -1,6 +1,6 @@
 # Week 2 Submission 2 scenario results
 
-The [research notes](../../../../notes/Saket_Week_2_Submission_2_Findings.md)
+The [research notes](../../../../notes/week2/Saket_Week_2_Submission_2_Findings.md)
 trace the decision from one large site through the site splits and the final
 single-site screen. All awards and ranks here are simulation results. Each
 field has nine modeled rivals requesting 1,500 MW apiece. Their site locations,
